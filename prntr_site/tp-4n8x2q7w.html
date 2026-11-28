@@ -13,7 +13,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="config.js"></script>
-  <script src="signals.js" defer></script>
+  
   <style>
     .optin { display: grid; gap: 0.7rem; margin-top: 1rem; }
     .optin label { font-size: 0.85rem; color: var(--mute); }
@@ -110,10 +110,23 @@
       <p class="small mute">Two minutes. I read every application myself.</p>
     </div>
     <div class="box center">
-      <h2>Get my signals</h2>
-      <p>Every trade my bot takes, the moment it confirms: NQ, BTC, ETH, oil, gold, silver and natural gas. Market, long or short, entry, stop, target and the chart.</p>
-      <p><b><span id="sigPrice">$197</span> / month</b> · cancel any time</p>
-      <div class="row-btns"><a class="btn btn-main" id="signalsBuy" href="#" role="button">Get the signals</a></div>
+      <h2>Get my signals, and me</h2>
+      <p><b><span class="sigPrice">$147</span> / month</b> · cancel any time</p>
+      <ul class="sig-perks">
+        <li><b>Every signal</b> the moment my bot confirms it: NQ, BTC, ETH, oil, gold, silver and natural gas. Long or short, entry, stop, target and the chart.</li>
+        <li><b>Me, in the Discord.</b> Ask me anything: a setup, your entry, your position size, your exchange. I answer personally.</li>
+        <li><b>Help whenever you need it</b>, from your first trade to managing an open one.</li>
+      </ul>
+      <div class="row-btns"><a class="btn btn-main" data-sig="signals_month_147" href="#" role="button">Get the signals</a></div>
+      <div class="sig-more" hidden>
+        <span class="mute">Prefer shorter?</span>
+        <span class="sig-opt" hidden><a href="#" data-sig="signals_2wk_89">2 weeks $89</a></span>
+        <span class="sig-opt" hidden><a href="#" data-sig="signals_week_49">1 week $49</a></span>
+        <span class="sig-opt" hidden><a href="#" data-sig="signals_day_14">1 day $14</a></span>
+        <br><span class="mute">Save more:</span>
+        <span class="sig-opt" hidden><a href="#" data-sig="signals_3mo_397">3 months $397</a></span>
+        <span class="sig-opt" hidden><a href="#" data-sig="signals_year_1297">1 year $1,297</a></span>
+      </div>
     </div>
     <div class="box center">
       <h2>Learn it at your own pace</h2>
@@ -165,5 +178,6 @@
 (function(){var m=(new URLSearchParams(location.search).get('mc')||'').replace(/\D/g,'');if(!m)return;
 document.querySelectorAll('a[href*="apply.html"],a[href*="course.html"]').forEach(function(a){
 if(/\.pdf$/.test(a.getAttribute('href')))return;var u=new URL(a.getAttribute('href'),location.href);u.searchParams.set('mc',m);a.href=u.toString();});})();</script>
+<script src="signals.js"></script>
 </body>
 </html>
