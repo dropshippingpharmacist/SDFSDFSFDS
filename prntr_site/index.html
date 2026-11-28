@@ -154,7 +154,7 @@
       </div>
       <div class="box price">
         <b>PRNTR Signals</b>
-        <div class="amt">$197 <span>/ month · cancel any time</span></div>
+        <div class="amt"><span id="sigPrice" style="font-size:inherit;color:inherit">$197</span> <span>/ month · cancel any time</span></div>
         <p>Every signal from my bot the moment it confirms: oil, gold, silver and the other metals, BTC, ETH, NQ and natural gas. Market, long or short, entry, stop, target and a chart.</p>
         <a class="btn btn-main" id="signalsBuy" href="#" role="button">Get the signals</a>
       </div>
@@ -527,7 +527,7 @@
     border-radius:20px;padding:44px 12px 12px;margin:auto 0;box-shadow:0 20px 60px rgba(0,0,0,.5)">
     <button type="button" id="whopClose" aria-label="Close checkout" style="position:absolute;top:8px;right:10px;border:0;
       background:#eef0f4;color:#111;width:34px;height:34px;border-radius:50%;font-size:20px;line-height:1;cursor:pointer">×</button>
-    <div style="position:absolute;top:14px;left:16px;font:700 14px system-ui,sans-serif;color:#111">PRNTR Signals · $197 / month</div>
+    <div id="whopTitle" style="position:absolute;top:14px;left:16px;font:700 14px system-ui,sans-serif;color:#111">PRNTR Signals · $197 / month</div>
     <div id="whopCheckout" style="min-height:420px"></div>
     <p id="whopFallback" hidden style="font:14px system-ui,sans-serif;color:#333;text-align:center;margin:12px 0 4px">
       Checkout didn't load. <a id="whopFallbackLink" href="#" target="_blank" rel="noopener">Open it on Whop</a></p>
@@ -538,11 +538,16 @@
   var btn = document.getElementById('signalsBuy'), modal = document.getElementById('whopModal');
   if (!btn || !modal) return;
   var mounted = false;
-  var PLAN = (PRNTR.signalsPlan || '').trim();
+  var PLAN = (PRNTR.signalsPlan || '').trim(), OLD = 'plan_qZhOsWsXKotvW';    // OLD = the $199/month plan
   function planId() { return PLAN; }
-  if (!PLAN) {                                   // not in config.js yet: the plan the bot made in Whop (funnelx)
+  function price(n) { document.getElementById('sigPrice').textContent = '$' + n;
+    document.getElementById('whopTitle').textContent = 'PRNTR Signals · $' + n + ' / month'; }
+  function useOld() { if (!PLAN) { PLAN = OLD; price(199); } }
+  if (!PLAN) {                                   // not in config.js yet: the $197 plan the bot made in Whop (funnelx),
+    var t0 = setTimeout(useOld, 6000);           // else the existing $199 plan, shown as $199
     fetch('https://excellentnqtct-va.onrender.com/api/public/plans').then(function (r) { return r.json(); })
-      .then(function (d) { var p = d && d.signals_month_197; if (p && p.plan) PLAN = p.plan; }).catch(function () {});
+      .then(function (d) { clearTimeout(t0); var p = d && d.signals_month_197; if (p && p.plan) { PLAN = p.plan; price(197); } else useOld(); })
+      .catch(function () { clearTimeout(t0); useOld(); });
   }
   function fallback() {
     document.getElementById('whopFallbackLink').href = 'https://whop.com/checkout/' + planId();
@@ -557,7 +562,7 @@
   function close() { modal.style.display = 'none'; document.body.style.overflow = ''; }
   btn.addEventListener('click', function (e) {
     e.preventDefault();
-    if (!planId()) { alert('Checkout is loading, tap again in a few seconds.'); return; }
+    if (!planId()) useOld();
     modal.style.display = 'flex'; document.body.style.overflow = 'hidden';
     if (mounted) return;
     var timer = setTimeout(function () { if (!document.querySelector('#whopCheckout iframe')) fallback(); }, 12000);
