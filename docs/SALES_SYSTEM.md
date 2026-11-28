@@ -52,7 +52,7 @@ full price (terms page). When someone buys, mark them **won** on /pipeline with 
 
 | Piece | Where | Status |
 |---|---|---|
-| Private playbook link (only sent in DMs) | `prntr_site/pb-p0g7iee5f4agg4.html` (+ `-read.html`, `.pdf`) | built, `noindex`, not linked anywhere public |
+| Private playbook link (only sent in DMs) | `prntr_site/tp-4n8x2q7w.html` (the free trade plan; the old `pb-p0g7iee5f4agg4` playbook links redirect to it) | built, `noindex`, not linked anywhere public |
 | Public "get the playbook" page | `prntr_site/guide.html`: "Comment PRINTER / DM me PRINTER" | built (old `playbook.html` and `checklist.html` forward here) |
 | Homepage for the bio | `prntru.com` (`prntr_site/index.html`): video, results, testimonials, "Start your application" | live |
 | Application + routing | `apply.html` → the bot's `POST /api/apply` | built: every application is now saved (before, none were) |

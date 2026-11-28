@@ -5,7 +5,7 @@ DMs the playbook to everyone who comments, and the DM becomes the conversation t
 
 - The studio already ends every Reel caption with that line (Ideas page → Settings → "Reel comment keyword").
 - The playbook lives on a **private link** that is only sent in the DM (not on the website, not in the bio, not in
-  Discord): `prntru.com/pb-p0g7iee5f4agg4.html?src=ig` (they enter their email there and get the web page + PDF;
+  Discord): `prntru.com/tp-4n8x2q7w.html?src=ig` (they enter their email there and get the web page + PDF;
   the email lands in your list at the bot's `/api/leads.csv`).
 - Never promise income in a DM ("you'll make $X"). Instagram and TikTok flag it, and it attracts the wrong people.
 
@@ -44,7 +44,7 @@ DMs the playbook to everyone who comments, and the DM becomes the conversation t
 > Hey {first_name}! 🙌 Here's the playbook you asked for: how I trade memecoins without getting rugged, use leverage
 > without getting liquidated, and turn the wins into income. Start with Part 0, it takes an hour 👇
 >
-> [Button: **Get the free playbook**] → `https://prntru.com/pb-p0g7iee5f4agg4.html?src=ig`
+> [Button: **Get the free trade plan**] → `https://prntru.com/tp-4n8x2q7w.html?src=ig`
 
 **Message 2, 3 minutes later:**
 > Quick question so I can point you to the part that'll help you most: how long have you been trading?
