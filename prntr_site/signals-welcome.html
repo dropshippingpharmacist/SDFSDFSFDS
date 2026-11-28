@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Welcome to PRNTR Signals · PRNTR.AI</title>
+  <meta name="robots" content="noindex">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js"></script>
+</head>
+<body>
+<div class="container">
+  <div class="topbar"><a href="index.html"><img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/banner.jpg?v=1777219122" alt="PRNTR.AI"></a></div>
+  <section class="box" id="ok" hidden>
+    <h1 style="font-size:2rem">You're in 🎉</h1>
+    <p>Welcome to <b>PRNTR Signals</b>. Check your email: Whop sent your receipt and how to get into the signals.</p>
+    <p>Then:</p>
+    <ol>
+      <li>Log in to <a href="https://whop.com/hub" target="_blank" rel="noopener">whop.com</a> with the same email.</li>
+      <li>Open PRNTR Signals and join the signals channel.</li>
+      <li>Turn notifications on so you see each signal the moment it's sent.</li>
+    </ol>
+    <p class="small mute">Every signal has the market, long or short, entry, stop and target. Size every trade so a loss is one you're fine with.</p>
+  </section>
+  <section class="box" id="no" hidden>
+    <h1 style="font-size:2rem">Your payment didn't go through</h1>
+    <p>No money was taken. You can try again with another card.</p>
+    <a class="btn btn-main" href="index.html#pricing">Back to checkout</a>
+  </section>
+  <section class="box" id="wait" hidden>
+    <h1 style="font-size:2rem">Confirming your payment…</h1>
+    <p>It's still processing. Whop will email you as soon as it's confirmed.</p>
+  </section>
+</div>
+<script>
+  var st = new URLSearchParams(location.search).get('status');
+  document.getElementById(st === 'succeeded' ? 'ok' : (st === 'failed' || st === 'canceled') ? 'no' : 'wait').hidden = false;
+</script>
+</body>
+</html>
