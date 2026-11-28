@@ -42,8 +42,7 @@
 
   <section class="box center">
     <h2>And for free</h2>
-    <p>The free Discord has the closed-trade recaps (wins and losses) and breakdowns. The playbook is free too: <b>DM me PRINTER</b> on Instagram.</p>
-    <div class="row-btns"><a class="btn" id="discordLink" href="#" target="_blank" rel="noopener">Join the free Discord</a></div>
+    <p>The playbook is free: <b>DM me PRINTER</b> on Instagram.</p>
   </section>
 
   <section class="box center">
@@ -61,7 +60,6 @@
   (function () {
     var a = {}; try { a = JSON.parse(sessionStorage.getItem('prntr_app') || '{}'); } catch (e) {}
     if (a.name) document.getElementById('title').textContent = a.name.split(' ')[0] + ", you're invited";
-    document.getElementById('discordLink').href = PRNTR.discord;
     // a direct Instagram DM (ig.me opens the chat with the account); the handle comes from config.js
     document.getElementById('dmLink').href = 'https://ig.me/m/' + PRNTR.instagram;
     document.querySelectorAll('.ig-link').forEach(function (x) { x.href = 'https://instagram.com/' + PRNTR.instagram; });

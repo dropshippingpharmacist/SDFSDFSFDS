@@ -244,7 +244,7 @@
   <section class="box glow center">
     <h2>Not ready yet? Get the free playbook</h2>
     <p>How I size a leveraged trade, where the stop goes, and how I avoid getting liquidated. Free.</p>
-    <p><b>Comment PRINTER</b> on any of my reels or <b>DM me PRINTER</b> on <a class="ig-link ig-handle" href="#" target="_blank" rel="noopener">@instagram</a> and I'll send it to you. Or join the <a href="#" id="discordLink" target="_blank" rel="noopener">free Discord</a>.</p>
+    <p><b>Comment PRINTER</b> on any of my reels or <b>DM me PRINTER</b> on <a class="ig-link ig-handle" href="#" target="_blank" rel="noopener">@instagram</a> and I'll send it to you.</p>
   </section>
 
   <!-- TESTIMONIALS -->
@@ -377,7 +377,6 @@
     function cmd(fn, args) { f.contentWindow.postMessage(JSON.stringify({ event: 'command', func: fn, args: args || [] }), '*'); }
     b.onclick = function () { cmd('unMute'); cmd('setVolume', [100]); cmd('playVideo'); b.hidden = true; };
   })();
-  document.getElementById('discordLink').href = PRNTR.discord;
   document.querySelectorAll('.plan').forEach(function (a) {
     var u = (PRNTR.signals || {})[a.dataset.plan];
     if (u && u.indexOf('[') !== 0) { a.href = u; a.target = '_blank'; a.rel = 'noopener'; }

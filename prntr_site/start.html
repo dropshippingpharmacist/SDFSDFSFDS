@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Start Here · PRNTR.AI</title>
-  <meta name="description" content="Where to start with PRNTR: the free guide, the free Discord, and the mentorship when you're ready.">
+  <meta name="description" content="Where to start with PRNTR: the free guide and the mentorship when you're ready.">
   <meta property="og:title" content="Start here · PRNTR.AI">
-  <meta property="og:description" content="Where to start with PRNTR: the free guide, the free Discord, and the mentorship when you're ready.">
+  <meta property="og:description" content="Where to start with PRNTR: the free guide and the mentorship when you're ready.">
   <meta property="og:image" content="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/banner.jpg?v=1777219122">
   <meta name="twitter:card" content="summary_large_image">
   <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -20,13 +20,7 @@
 
   <span class="eyebrow">START HERE</span>
   <h1 style="font-size:2rem;" id="startTitle">Where to start</h1>
-  <p class="lead" id="startLead">Two free ways in, and the mentorship when you're ready.</p>
-
-  <section class="box">
-    <h2>Join the free Discord</h2>
-    <p>See every new Grade A signal announced in the lobby, ask questions and learn with the community.</p>
-    <div class="row-btns"><a href="#" id="discordLink" class="btn btn-main" target="_blank" rel="noopener">Join free</a></div>
-  </section>
+  <p class="lead" id="startLead">The free playbook, and the mentorship when you're ready.</p>
 
   <section class="box">
     <h2>Get the free playbook</h2>
@@ -54,7 +48,6 @@
   document.querySelectorAll('.ig-handle').forEach(function (e) { e.textContent = '@' + PRNTR.instagram; });
   document.querySelectorAll('.spots-n').forEach(function (e) { e.textContent = PRNTR.spotsPerMonth; });
 
-  document.getElementById('discordLink').href = PRNTR.discord;
   document.querySelectorAll('.plan').forEach(function (a) {
     var u = (PRNTR.signals || {})[a.dataset.plan];
     if (u && u.indexOf('[') !== 0) { a.href = u; a.target = '_blank'; a.rel = 'noopener'; } else { a.removeAttribute('href'); a.classList.add('soon'); }
