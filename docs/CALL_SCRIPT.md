@@ -19,7 +19,7 @@ and let them decide. If you can't, you say so. That honesty is what makes people
 | Offer | Pay in full | 2 payments | 3 payments |
 |---|---|---|---|
 | 1-on-1, 90 days | $2,997 `plan_vjcaQPnt6QhXy` | 2 × $1,597 `plan_mnFXkM79at3WF` | 3 × $1,097 `plan_yboVpKOkPQl5H` |
-| Group, 90 days | $1,997 `plan_ZiFZ4U6VMKX14` | 2 × $1,097 `plan_5b8Y55jHB9eHX` | 3 × $747 `plan_Sz8KBk8JbvF5d` |
+| Group, 2 months | $5,000 `plan_GeF5PzofNeQYv` | Group, 6 months | $10,000 `plan_Fa3rSmZepSYgK` |
 | Course | $997 `plan_aavYuuldKpAHf` | 2 × $547 `plan_kuML1BzRcltD7` | |
 | Signals | $199 / month `plan_qZhOsWsXKotvW` | | |
 
