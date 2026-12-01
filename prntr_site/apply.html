@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Apply · PRNTR.AI Mentorship</title>
-  <meta name="description" content="Apply for the PRNTR.AI 1-on-1 leverage trading mentorship.">
+  <meta name="description" content="Apply for the PRNTR mentorship: group or 1-on-1. Meme coins as a business, plus leverage.">
   <meta property="og:title" content="Apply · PRNTR.AI Mentorship">
-  <meta property="og:description" content="Apply for the PRNTR.AI 1-on-1 leverage trading mentorship.">
+  <meta property="og:description" content="Apply for the PRNTR mentorship: group or 1-on-1. Meme coins as a business, plus leverage.">
   <meta property="og:image" content="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/banner.jpg?v=1777219122">
   <meta name="twitter:card" content="summary_large_image">
   <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -35,12 +35,16 @@
         <input name="heard" placeholder="Which video or post brought you here? (optional)" maxlength="200">
         <label class="smsok"><input type="checkbox" name="sms_ok" value="1"> PRNTR may call and text me about my application and call reminders, including with automated technology and artificial or prerecorded voices. Msg &amp; data rates may apply. Reply STOP or say "stop calling" to opt out. Not a condition of purchase.</label>
         <p class="hint">By applying you agree to the <a href="terms.html" target="_blank">terms</a> and <a href="privacy.html" target="_blank">privacy policy</a>.</p></div>
+      <div class="q" data-k="plan"><h3>Which are you applying for?</h3><p class="hint">Not sure? Pick that, and we'll work it out on the call.</p>
+        <button type="button" class="opt" data-v="Group mentorship">Group mentorship</button>
+        <button type="button" class="opt" data-v="1-on-1 mentorship">1-on-1 mentorship</button>
+        <button type="button" class="opt" data-v="Not sure yet">Not sure yet</button></div>
       <div class="q" data-k="stage"><h3>Which describes you best?</h3>
         <button type="button" class="opt" data-v="New to trading">New to trading</button>
         <button type="button" class="opt" data-v="Trading under a year">Trading under a year</button>
         <button type="button" class="opt" data-v="Trading 1+ years, not yet profitable">Trading 1+ years, not yet profitable</button>
         <button type="button" class="opt" data-v="Profitable, want to scale">Profitable, want to scale</button></div>
-      <div class="q" data-k="struggle"><h3>What's your biggest struggle with trading right now?</h3><p class="hint">Be honest. This is what we'll work on.</p><textarea name="struggle" required></textarea></div>
+      <div class="q" data-k="struggle"><h3>What's your biggest struggle right now, with meme coins or trading?</h3><p class="hint">Be honest. This is what we'll work on.</p><textarea name="struggle" required></textarea></div>
       <div class="q" data-k="goal"><h3>What's your goal, and why now?</h3><textarea name="goal" required></textarea></div>
       <div class="q" data-k="invest"><h3>What can you invest in getting this right?</h3><p class="hint">Options start under $1,000, with payment plans.</p>
         <button type="button" class="opt" data-v="Under $1,000" data-n="500">Under $1,000</button>
@@ -133,6 +137,11 @@
       var timer = new Promise(function (res) { setTimeout(function () { res(qualified); }, 6000); });
       Promise.race([Promise.all([main, extra]).then(function (v) { return v[0]; }), timer]).then(go);
     }
+    // ?plan=group or ?plan=1on1 from a link: pre-selects the choice (they can still change it)
+    var planQ = (new URLSearchParams(location.search).get('plan') || '').toLowerCase();
+    var planV = planQ === 'group' ? 'Group mentorship' : (planQ === '1on1' || planQ === '1-on-1') ? '1-on-1 mentorship' : '';
+    if (planV && !ans.plan) ans.plan = planV;
+    if (ans.plan) document.querySelectorAll('.q[data-k="plan"] .opt').forEach(function (b) { b.classList.toggle('sel', b.dataset.v === ans.plan); });
     show(0);
   })();
 </script>

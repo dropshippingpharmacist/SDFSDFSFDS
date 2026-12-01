@@ -3,534 +3,372 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>PRNTR.AI · 1-on-1 Leverage Trading Mentorship</title>
-  <meta name="description" content="90 days working directly with a former doctor who turned $7K into over $1M, using the same rules his signal bot trades.">
-  <meta property="og:title" content="PRNTR.AI · 1-on-1 Leverage Trading Mentorship">
-  <meta property="og:description" content="90 days working directly with a former doctor who turned $7K into over $1M, using the same rules his signal bot trades.">
+  <title>PRNTR · Meme Coins as a Business</title>
+  <meta name="description" content="A group mentorship on running meme coins as a business: copy trading, FOMO, KOL connections, X and Telegram, narratives, charts, leverage and the bot. By application.">
+  <meta property="og:title" content="PRNTR · Meme coins as a business, not a casino">
+  <meta property="og:description" content="I turned $7K into $1M on a meme coin, then built it into a business. The mentorship teaches the whole thing. By application.">
   <meta property="og:image" content="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/banner.jpg?v=1777219122">
   <meta name="twitter:card" content="summary_large_image">
   <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="config.js"></script>
 </head>
-<body>
-<div id="modal" class="modal" onclick="this.style.display='none'"><img id="modalImg" alt=""></div>
+<body class="v2">
+<div id="lb" class="lb" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+  <button type="button" class="lb-x" aria-label="Close">×</button>
+  <button type="button" class="lb-nav lb-prev" aria-label="Previous">‹</button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button type="button" class="lb-nav lb-next" aria-label="Next">›</button>
+</div>
 <div class="container">
-  <div class="topbar"><a href="index.html"><img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/banner.jpg?v=1777219122" alt="PRNTR.AI"></a><span><a href="#pricing" class="btn">Options</a> <a href="apply.html" class="btn btn-main">Apply</a></span></div>
+  <div class="topbar"><a href="index.html"><img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/banner.jpg?v=1777219122" alt="PRNTR.AI"></a><span><a href="apply.html" class="btn btn-main">Apply</a></span></div>
 
-  <div class="spots">1-on-1 mentorship · <b><span class="spots-n">5</span> new students a month</b></div>
+  <!-- HERO -->
+  <header class="hero">
+    <span class="eyebrow">MEME COIN MENTORSHIP · BY APPLICATION</span>
+    <h1>Meme coins as a business, not a casino.</h1>
+    <p class="lead">I turned $7K into $1M on a meme coin. Then I built it into a business: copy trading, KOL connections, X and Telegram, leverage, and a bot that trades my rules. The mentorship teaches all of it.</p>
+    <div class="row-btns left"><a href="apply.html" class="btn btn-main">Apply and see if we're a good fit</a></div>
+    <p class="small mute">My results, not typical. Most people who trade meme coins lose money.</p>
+  </header>
 
-  <span class="eyebrow">1-ON-1 LEVERAGE TRADING MENTORSHIP</span>
-  <h1>Trade leverage like a business, not a casino.</h1>
-  <p class="lead">90 days 1-on-1 with a former doctor who turned $7K into over $1M. Learn the exact rules my signal bot trades: where the entry goes, where the stop goes, how big the position is, and how to stop giving your gains back.</p>
-  <p class="small mute">My result, not typical. Past results don't guarantee future results, and most leveraged traders lose money.</p>
-
-  <div class="stepline">Step 1 · Watch this short video</div>
-  <div class="vsl"><iframe id="vslLanding" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="Watch first"></iframe><button class="sound" id="soundBtn" type="button">🔊 Tap for sound</button></div>
-  <div class="stepline">Step 2 · Apply</div>
-  <p class="mute small">Two minutes. If it looks like a fit, you'll pick a time and we'll talk about where you are and whether I can help.</p>
-  <div class="row-btns" style="justify-content:flex-start"><a href="apply.html" class="btn btn-main">Start your application</a></div>
-
-  <!-- SIGNAL TRACKER -->
-  <section class="tracker" id="tracker" hidden>
-    <h2>Past signals</h2>
-    <p class="center mute small">Every closed signal, wins and losses, from the moment it was sent.</p>
-    <p class="center mute small" id="tkSince"></p>
-    <div class="tk-sum">
-      <div class="tk-sum-head"><b>All signals</b><span id="allSub">Loading…</span></div>
-      <div class="tk-stats">
-        <div class="tk-stat"><span>Win rate</span><b id="allRate">–</b></div>
-        <div class="tk-stat"><span>Won</span><b id="allWon">–</b></div>
-        <div class="tk-stat"><span>Lost</span><b id="allLost">–</b></div>
-        <div class="tk-stat"><span>Total on margin</span><b id="allTotal">–</b></div>
+  <!-- CREDIBILITY: Luke Belmar + FOMO ranks -->
+  <section class="cred" id="known">
+    <figure class="luke">
+      <img src="proof/v2/luke_belmar_dm.jpg" alt="Luke Belmar (495K followers on Instagram): How was the last bull run bro. You disappeared and came back lol. I tweeted about you a few years ago hahaha" width="982" height="1600" data-zoom data-group="known" data-cap="Luke Belmar (495K followers on Instagram): How was the last bull run bro. You disappeared and came back lol. I tweeted about you a few years ago hahaha">
+      <figcaption><span class="kick">Known in the space</span><b>Luke Belmar</b> · 495K followers<q>I tweeted about you a few years ago.</q></figcaption>
+    </figure>
+    <div class="rank-card">
+      <div class="rank-head"><span class="kick">FOMO leaderboard</span><span class="mute small">Traders ranking · my account</span></div>
+      <div class="ranks">
+        <button type="button" class="rank" data-zoom-target="fomo_rank_7d.jpg">
+          <span class="chip">7 days</span><span class="rk"><i>#</i>545</span><span class="pl">+$3,060.48</span>
+        </button>
+        <button type="button" class="rank" data-zoom-target="fomo_rank_30d.jpg">
+          <span class="chip">30 days</span><span class="rk"><i>#</i>358</span><span class="pl">+$6,645.70</span>
+        </button>
       </div>
-    </div>
-    <div class="tk-sum">
-      <div class="tk-sum-head"><b>Last 30 days</b><span id="tkSub">Loading…</span></div>
-      <div class="tk-stats">
-        <div class="tk-stat"><span>Win rate</span><b id="tkRate">–</b></div>
-        <div class="tk-stat"><span>Won</span><b id="tkWon">–</b></div>
-        <div class="tk-stat"><span>Lost</span><b id="tkLost">–</b></div>
-        <div class="tk-stat"><span>Total on margin</span><b id="tkTotal">–</b></div>
+      <div class="rank-shots">
+        <img src="proof/v2/fomo_rank_7d.jpg" alt="FOMO leaderboard, 7d: your rank #545, +$3,060.48" width="1169" height="528" loading="lazy" decoding="async" data-zoom data-group="ranks" data-cap="FOMO leaderboard, 7d: your rank #545, +$3,060.48">
+        <img src="proof/v2/fomo_rank_30d.jpg" alt="FOMO leaderboard, 30d: your rank #358, +$6,645.70" width="1169" height="546" loading="lazy" decoding="async" data-zoom data-group="ranks" data-cap="FOMO leaderboard, 30d: your rank #358, +$6,645.70">
       </div>
-    </div>
-    <div class="tk-feed" id="tkFeed"><div class="tk-empty">Loading the latest signals…</div></div>
-    <div class="row-btns" id="tkMoreWrap" hidden><button type="button" class="btn" id="tkMore">Show more signals</button></div>
-    <p class="small mute" id="tkNote" style="margin-top:0.8rem;"></p>
-  </section>
-
-  <!-- DOCTOR STORY -->
-  <section class="box glow doctor center">
-    <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/doctor.jpg?v=1780088757" alt="The founder in his white coat" data-zoom>
-    <h3>From the white coat to full-time trader</h3>
-    <p>I spent years in pharmacy school, wearing the white coat and grinding 14-hour clinical rotations. Deep down I knew a 9-5 would never set me free.</p>
-    <p>So I took my last $7,000, basically my rent money, and placed the trade that changed my life. In 72 hours it became $1,000,000. I didn't sleep. I walked away from medicine and never went back. It's not a trade I'd tell anyone to copy: it's why I built rules instead.</p>
-    <p>Since then I've turned what I did into rules, and the rules into a bot that watches crypto, forex, stocks, indices, commodities and metals around the clock. It only sends a trade when every check passes, the moment it confirms. Most of the time it does nothing. That's the point, and it's what I teach.</p>
-    <img class="proof-img" src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/1m.jpg?v=1778517296" alt="Proof of the $1M account" data-zoom>
-  </section>
-
-  <!-- WHERE IT TOOK ME -->
-  <section class="celebs">
-    <h2>Where it took me</h2>
-    <div class="box" style="margin-bottom:1rem;">
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/Screenshot_2026-04-26_at_10.21.16_AM.png?v=1777213316" alt="Luke Belmar's message" data-zoom>
-      <p><b>Luke Belmar</b> messaged me on Instagram, curious where I'd gone after I made my $1.1M in crypto.</p>
-    </div>
-    <div class="grid-2">
-      <div class="box"><img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/mike.jpg?v=1780017712" alt="With Mike Tyson's son" data-zoom><p>Trading <b>allowed me to meet Mike Tyson's son.</b></p></div>
-      <div class="box"><img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/Screenshot_2026-04-26_at_10.22.27_AM.png?v=1777213379" alt="Leo Cousineau's message" data-zoom><p>I helped <b>Leo Cousineau</b>. This is what he sent me.</p></div>
+      <p class="nt">Screenshots of my own "Your rank" card. My results, not typical.</p>
     </div>
   </section>
 
-  <!-- THE MENTORSHIP -->
-  <section class="box">
-    <h2>The 90-day mentorship</h2>
-    <p class="center mute">Most leveraged traders don't lose because they can't read a chart. They lose on entries they chased, stops they moved and positions that were too big. The mentorship fixes those three things, with the same rules my signal bot trades.</p>
+  <!-- THE JOURNEY -->
+  <section id="story">
+    <h2>The journey</h2>
+    <p class="center mute">How a pharmacy student ended up running meme coins like a business.</p>
+    <ol class="timeline">
+    <li class="ch">
+      <span class="dot">0</span>
+      <div class="ch-body">
+        <span class="kick">Before crypto</span>
+        <h3>The white coat</h3>
+        <p>I spent years in pharmacy school, wearing the white coat and grinding 14-hour clinical rotations. Deep down I knew a 9-5 would never set me free.</p>
+        
+        <div class="ch-shots"><img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/doctor.jpg?v=1780088757" alt="In my white coat" loading="lazy" data-zoom data-group="story" data-cap="In my white coat"><img src="proof/v2/life_34.jpg" alt="Graduation day with my family" width="731" height="1400" loading="lazy" decoding="async" data-zoom data-group="story" data-cap="Graduation day with my family"></div>
+      </div>
+    </li>
+    <li class="ch">
+      <span class="dot">1</span>
+      <div class="ch-body">
+        <span class="kick">Chapter 1</span>
+        <h3>I started with $7K. A meme coin called GM made it $1M.</h3>
+        <p>I took $7,000, basically my rent money, and put it into a meme coin called GM. In about three days it was a $1,000,000 position. I didn't sleep. It's not a trade I'd tell anyone to copy: it's the reason I went and learned what actually worked.</p>
+        <p class="nt">My results, not typical. Past results don't guarantee future results; most people who trade meme coins or leverage lose money.</p>
+        <div class="ch-shots"><img src="proof/v2/wallet_989k.jpg" alt="$989,322.64 wallet balance" width="1170" height="1427" loading="lazy" decoding="async" data-zoom data-group="story" data-cap="$989,322.64 wallet balance"><img src="proof/v2/wallet_551k_chart.jpg" alt="$551,235.11 wallet balance, all-time chart showing +42,267%" width="1170" height="804" loading="lazy" decoding="async" data-zoom data-group="story" data-cap="$551,235.11 wallet balance, all-time chart showing +42,267%"></div>
+      </div>
+    </li>
+    <li class="ch">
+      <span class="dot">2</span>
+      <div class="ch-body">
+        <span class="kick">Chapter 2</span>
+        <h3>I parlayed it into copy trading, and perfected it</h3>
+        <p>One lucky trade isn't a business. So I studied why it worked, and turned copy trading into a process I could repeat, with rules for what to copy, how much and when to stop.</p>
+        
+        <div class="ch-shots"><img src="proof/v2/fomo_profile_b.jpg" alt="One of my FOMO profiles: 552 trades, top trades +$1,785.70, +$1,473.63, +$865.21, +$599.14 (name, handle, bio and follower counts hidden)" width="1600" height="365" loading="lazy" decoding="async" data-zoom data-group="story" data-cap="One of my FOMO profiles: 552 trades, top trades +$1,785.70, +$1,473.63, +$865.21, +$599.14 (name, handle, bio and follower counts hidden)" class="wide"><img src="proof/v2/fomo_profile_a.jpg" alt="Another FOMO profile: 390 trades, top trades +$1,769.42, +$1,691.46, +$1,241.30, +$1,076.70, +$917.32 (name, handle, bio and follower counts hidden)" width="1600" height="358" loading="lazy" decoding="async" data-zoom data-group="story" data-cap="Another FOMO profile: 390 trades, top trades +$1,769.42, +$1,691.46, +$1,241.30, +$1,076.70, +$917.32 (name, handle, bio and follower counts hidden)" class="wide"></div>
+      </div>
+    </li>
+    <li class="ch">
+      <span class="dot">3</span>
+      <div class="ch-body">
+        <span class="kick">Chapter 3</span>
+        <h3>Connections, a name, a brand</h3>
+        <p>The calls got noticed. I built real connections with KOLs, channel owners and developers on X and Telegram, and my name became a brand people trust. These are the people I talk to every week.</p>
+        
+        <div class="ch-shots"><img src="proof/v2/call_robloxians.jpg" alt="ROBLOXIANS: called at $143.6K market cap, peaked at $6.4M (44x peak multiple)" width="1190" height="686" loading="lazy" decoding="async" data-zoom data-group="story" data-cap="ROBLOXIANS: called at $143.6K market cap, peaked at $6.4M (44x peak multiple)"><img src="proof/v2/tg_dogen.jpg" alt="DŌGEN: &quot;You are the real one… the honest Ansem in this space.&quot;" width="865" height="396" loading="lazy" decoding="async" data-zoom data-group="story" data-cap="DŌGEN: &quot;You are the real one… the honest Ansem in this space.&quot;"><img src="proof/v2/x_ape_capital.jpg" alt="Ape Capital, 80.2K followers on X" width="1198" height="1108" loading="lazy" decoding="async" data-zoom data-group="story" data-cap="Ape Capital, 80.2K followers on X"></div>
+      </div>
+    </li>
+    <li class="ch">
+      <span class="dot">4</span>
+      <div class="ch-body">
+        <span class="kick">Chapter 4</span>
+        <h3>Then I moved into leverage trading</h3>
+        <p>Meme coin money is lumpy. Leverage, traded with structure, gave me a second engine: a setup with a fixed stop and a fixed size, decided before the trade starts. That became the PRNTR Press.</p>
+        <p class="nt">My results, not typical. Past results don't guarantee future results; most people who trade meme coins or leverage lose money.</p>
+        <div class="ch-shots"><img src="proof/v2/pnl_jupiter_wbtc.jpg" alt="Jupiter WBTC-PERP short: +68.86%, PnL +$40,365.06" width="600" height="330" loading="lazy" decoding="async" data-zoom data-group="story" data-cap="Jupiter WBTC-PERP short: +68.86%, PnL +$40,365.06"><img src="proof/v2/pnl_bitunix_avax.jpg" alt="Bitunix AVAXUSDT short at 50x: +88.73%" width="1035" height="1005" loading="lazy" decoding="async" data-zoom data-group="story" data-cap="Bitunix AVAXUSDT short at 50x: +88.73%"><img src="proof/v2/pnl_blofin_btc_a.jpg" alt="BloFin BTCUSDT sell at 20x: +41.03% (+1,538.72 USDT)" width="1560" height="960" loading="lazy" decoding="async" data-zoom data-group="story" data-cap="BloFin BTCUSDT sell at 20x: +41.03% (+1,538.72 USDT)"></div>
+      </div>
+    </li>
+    <li class="ch">
+      <span class="dot">5</span>
+      <div class="ch-body">
+        <span class="kick">Chapter 5</span>
+        <h3>Now a bot takes my trades</h3>
+        <p>I turned my rules into a bot that watches the markets around the clock and only acts when every check passes. Most of the time it does nothing. That's the point: it follows my rules when I'm not at the screen.</p>
+        
+        <div class="ch-shots"><img src="proof/v2/tg_terminator.jpg" alt="The Terminator: &quot;You setup the auto trade signals on that bot?&quot;" width="836" height="534" loading="lazy" decoding="async" data-zoom data-group="story" data-cap="The Terminator: &quot;You setup the auto trade signals on that bot?&quot;"><img src="proof/v2/pnl_positions.jpg" alt="Open perp positions: ETH, SOL at 8.43x, BTC at 20.75x (unrealised PnL at the time)" width="739" height="1600" loading="lazy" decoding="async" data-zoom data-group="story" data-cap="Open perp positions: ETH, SOL at 8.43x, BTC at 20.75x (unrealised PnL at the time)"></div>
+      </div>
+    </li>
+    </ol>
+  </section>
 
-    <div class="loop">
-      <div class="phase"><b class="w">1 · The setup</b>The PRNTR Press, step by step: a clean range (the Box), the fake breakout that clears the stops (the Final Fake-Out), the higher low (the Launch Pad), and the line that has to close twice (the Trigger Line and the Double Close). You learn to spot it, grade it, and skip the ones that don't pass.</div>
-      <div class="phase"><b class="w">2 · The order, the stop and the size</b>A limit order on the retest instead of chasing the candle, a stop where the idea is wrong, a target several times bigger, and a clock that cancels the order if price never comes back. Then the maths: a fixed risk per trade, the right position size at any leverage, and staying far from liquidation.</div>
-      <div class="phase"><b class="w">3 · Managing it and keeping it</b>What 3 years of tested trades say about moving your stop to breakeven, taking profit early and holding to target. Your journal, your weekly review, when not to trade, and how you pay yourself from a winning month instead of giving it back.</div>
+  <!-- WHY A BUSINESS -->
+  <section class="box why2" id="why">
+    <h2>Why treat it like a business</h2>
+    <p>Meme coins have a bad rep, and most of it is earned: people gamble, chase and get rugged. Treated as a business, it's a different game. Compared with dropshipping or sports betting:</p>
+    <div class="vs">
+      <div><b>No suppliers</b><span>No stock, no shipping, no refunds, no customer service.</span></div>
+      <div><b>No ad spend</b><span>No ad account to fund or get banned. Your reach is your network.</span></div>
+      <div><b>No house edge</b><span>No sportsbook setting the odds against you. It's you and the information you use.</span></div>
     </div>
-
-    <h3 class="center" style="margin-top:0.8rem;">How every trade works</h3>
-    <svg class="loopdiag" viewBox="0 0 520 250" role="img" aria-label="Every trade: the setup, then a limit order with the stop and size set, then you leave it alone, then you review it, then back to waiting for the next setup">
-      <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2AABE3"/></marker></defs>
-      <g font-family="Inter, sans-serif" text-anchor="middle">
-        <rect x="10" y="20" width="170" height="70" rx="16" fill="rgba(42,171,227,0.12)" stroke="#2AABE3"/>
-        <text x="95" y="50" fill="#fff" font-size="14" font-weight="800">1 · The setup</text><text x="95" y="70" fill="#B9C3D6" font-size="11">every rule passes, or no trade</text>
-        <rect x="340" y="20" width="170" height="70" rx="16" fill="rgba(42,171,227,0.12)" stroke="#2AABE3"/>
-        <text x="425" y="50" fill="#fff" font-size="14" font-weight="800">2 · The order</text><text x="425" y="70" fill="#B9C3D6" font-size="11">limit, stop, size, target</text>
-        <rect x="340" y="160" width="170" height="70" rx="16" fill="rgba(33,146,136,0.18)" stroke="#219288"/>
-        <text x="425" y="190" fill="#fff" font-size="14" font-weight="800">3 · Leave it alone</text><text x="425" y="210" fill="#B9C3D6" font-size="11">no moving the stop</text>
-        <rect x="10" y="160" width="170" height="70" rx="16" fill="rgba(89,60,225,0.18)" stroke="#593CE1"/>
-        <text x="95" y="190" fill="#fff" font-size="14" font-weight="800">4 · Review</text><text x="95" y="210" fill="#B9C3D6" font-size="11">journal it, win or loss</text>
-        <path d="M184 55 L336 55" stroke="#2AABE3" stroke-width="2" fill="none" marker-end="url(#ar)"/>
-        <text x="260" y="46" fill="#B9C3D6" font-size="11">wait for the retest</text>
-        <path d="M425 94 L425 156" stroke="#2AABE3" stroke-width="2" fill="none" marker-end="url(#ar)"/>
-        <path d="M336 195 L184 195" stroke="#2AABE3" stroke-width="2" fill="none" marker-end="url(#ar)"/>
-        <text x="260" y="186" fill="#B9C3D6" font-size="11">target or stop</text>
-        <path d="M95 156 L95 94" stroke="#2AABE3" stroke-width="2" fill="none" marker-end="url(#ar)"/>
-      </g>
-    </svg>
-    <p class="center small mute">The loss is decided before you enter. Most of the work is waiting, and skipping the trades that don't pass.</p>
-
-    <h3 style="margin-top:1rem;">How the 90 days run</h3>
-    <div class="phases">
-      <div class="phase"><b class="w">Weeks 1–4 · Foundations</b>Your exchange set up properly, risk per trade, position size and leverage, the journal. The Box and the Final Fake-Out on real charts, and the bot's signals at minimum size so you see the rules play out live.</div>
-      <div class="phase"><b class="w">Weeks 5–8 · The PRNTR Press, live</b>Grading setups yourself and checking your read against the bot's. Placing the order on the retest, managing open trades, and reviewing every one of your trades with me on our calls, wins and losses.</div>
-      <div class="phase"><b class="w">Weeks 9–12 · Your system</b>Your own written plan: which markets, what risk, how many trades, when you stop for the day, how you scale up and how you pay yourself. Prop-firm accounts if they suit you. You finish able to run it without me.</div>
-    </div>
-
-    <h3 style="margin-top:1.2rem;">What you get</h3>
-    <ul class="check">
-      <li>A private 1-on-1 call with me every two weeks</li>
-      <li>Direct chat with me between calls</li>
-      <li>The full PRNTR Method course, with the workbook and slides: every step of the setup on real charts</li>
-      <li>Every signal my bot sends, for every market, for the full 90 days</li>
-      <li>Your own dashboard of your trades and win rate</li>
-      <li>14 days to decide: if it isn't what I described, full refund</li>
+    <p class="classy">Most people teaching this online don't go in depth and don't show proof. Everything here is backed by real screenshots. <a href="#receipts">See the receipts</a></p>
+    <ul class="check cols">
+      <li>Copy trading</li>
+      <li>Wallet selection: the wallets I follow</li>
+      <li>KOL connections</li>
+      <li>Front-running narratives</li>
+      <li>Every chain, every day</li>
+      <li>X monetization</li>
+      <li>Building and selling Telegram channels</li>
     </ul>
-    <div class="row-btns"><a href="apply.html" class="btn btn-main">Apply for a call</a></div>
+    <p class="small mute">To be straight with you: it isn't easier or safer than a store. Most meme coins go to zero. What a business approach gives you is rules, records and accountability. No income is promised.</p>
+    <div class="row-btns"><a href="apply.html" class="btn btn-main">Apply and see if we're a good fit</a></div>
   </section>
 
-  <!-- PRICING: every way to work with PRNTR, each leading to its Whop checkout (owner 2026-11-24) -->
-  <section class="box" id="pricing">
-    <h2>Ways to work with me</h2>
-    <div class="price-grid three">
-      <div class="box price glow">
-        <b>1-on-1 Mentorship · 90 days</b>
-        <div class="amt">Apply <span>· a call first</span></div>
-        <p>Everything below, worked through with me on private calls: the PRNTR Press, my reviews of your trades, chat between calls, and every signal for the 90 days.</p>
-        <a href="apply.html" class="btn btn-main">Apply for a call</a>
-      </div>
-      <div class="box price">
-        <b>The PRNTR Course</b>
-        <div class="amt">Self-paced <span>· lifetime access</span></div>
-        <p><b>The PRNTR Press</b>, self-paced: the exact setup my signal bot trades on NQ, BTC, ETH, oil and metals, risk and position size, grading and managing the trade. No calls.</p>
-        <a class="btn btn-main" href="https://whop.com/checkout/plan_aavYuuldKpAHf" target="_blank" rel="noopener">Get the course</a>
-        <a class="plan-alt" href="course.html">What's inside</a>
-      </div>
-      <div class="box price">
-        <b>PRNTR Signals</b>
-        <div class="amt"><span class="sigPrice" style="font-size:inherit;color:inherit">$147</span> <span>/ month · cancel any time</span></div>
-        <ul class="sig-perks">
-          <li><b>Every signal</b> the moment my bot confirms it: NQ, BTC, ETH, oil, gold, silver and natural gas. Long or short, entry, stop, target and the chart.</li>
-          <li><b>Me, in the Discord.</b> Ask me anything: a setup, your entry, your position size, your exchange. I answer personally.</li>
-          <li><b>Help whenever you need it</b>, from your first trade to managing an open one.</li>
-        </ul>
-        <a class="btn btn-main" data-sig="signals_month_147" href="#" role="button">Get the signals</a>
-        <div class="sig-more" hidden>
-          <span class="mute">Prefer shorter?</span>
-          <span class="sig-opt" hidden><a href="#" data-sig="signals_2wk_89">2 weeks $89</a></span>
-          <span class="sig-opt" hidden><a href="#" data-sig="signals_week_49">1 week $49</a></span>
-          <span class="sig-opt" hidden><a href="#" data-sig="signals_day_14">1 day $14</a></span>
-          <br><span class="mute">Save more:</span>
-          <span class="sig-opt" hidden><a href="#" data-sig="signals_3mo_397">3 months $397</a></span>
-          <span class="sig-opt" hidden><a href="#" data-sig="signals_year_1297">1 year $1,297</a></span>
-        </div>
-      </div>
+  <!-- RECEIPTS -->
+  <section id="receipts">
+    <h2>The receipts</h2>
+    <p class="center mute small">Tap any screenshot to see it full size. My private account names are hidden on every image.</p>
+
+    <h3 class="wall-h">Calls <span>@RickBurpBot call cards</span></h3>
+    <p class="mute small">Called at the market cap on the card; "peaked" is the highest market cap it reached after the call. A peak multiple, not profit.</p>
+    <div class="wall calls">
+<figure class="shot call"><img src="proof/v2/call_robloxians.jpg" alt="ROBLOXIANS: called at $143.6K market cap, peaked at $6.4M (44x peak multiple)" width="1190" height="686" loading="lazy" decoding="async" data-zoom data-group="calls" data-cap="ROBLOXIANS: called at $143.6K market cap, peaked at $6.4M (44x peak multiple)"><figcaption><b>ROBLOXIANS</b> called at $143.6K market cap, peaked at $6.4M <span class="x">44x peak multiple</span></figcaption></figure>
+<figure class="shot call"><img src="proof/v2/call_charles.jpg" alt="CHARLES: called at $7.0K market cap, peaked at $199.1K (28x peak multiple)" width="1190" height="686" loading="lazy" decoding="async" data-zoom data-group="calls" data-cap="CHARLES: called at $7.0K market cap, peaked at $199.1K (28x peak multiple)"><figcaption><b>CHARLES</b> called at $7.0K market cap, peaked at $199.1K <span class="x">28x peak multiple</span></figcaption></figure>
+<figure class="shot call"><img src="proof/v2/call_hoodcat.jpg" alt="HOODCAT: called at $7.5K market cap, peaked at $210.6K (28x peak multiple)" width="1190" height="686" loading="lazy" decoding="async" data-zoom data-group="calls" data-cap="HOODCAT: called at $7.5K market cap, peaked at $210.6K (28x peak multiple)"><figcaption><b>HOODCAT</b> called at $7.5K market cap, peaked at $210.6K <span class="x">28x peak multiple</span></figcaption></figure>
+<figure class="shot call"><img src="proof/v2/call_mai.jpg" alt="MAI: called at $7.5K market cap, peaked at $129.8K (17.3x peak multiple)" width="1190" height="686" loading="lazy" decoding="async" data-zoom data-group="calls" data-cap="MAI: called at $7.5K market cap, peaked at $129.8K (17.3x peak multiple)"><figcaption><b>MAI</b> called at $7.5K market cap, peaked at $129.8K <span class="x">17.3x peak multiple</span></figcaption></figure>
+<figure class="shot call"><img src="proof/v2/call_retire.jpg" alt="RETIRE: called at $282.4K market cap, peaked at $1.6M (5.7x peak multiple)" width="1190" height="686" loading="lazy" decoding="async" data-zoom data-group="calls" data-cap="RETIRE: called at $282.4K market cap, peaked at $1.6M (5.7x peak multiple)"><figcaption><b>RETIRE</b> called at $282.4K market cap, peaked at $1.6M <span class="x">5.7x peak multiple</span></figcaption></figure>
     </div>
-    <p class="small mute">Checkout is on Whop. Education only, not financial advice; results are never guaranteed.</p>
+
+    <h3 class="wall-h">Trades <span>P&amp;L cards, leverage as shown on the card</span></h3>
+    <div class="wall pnl">
+<figure class="shot"><img src="proof/v2/pnl_jupiter_wbtc.jpg" alt="Jupiter · WBTC-PERP short: +68.86% · PnL +$40,365.06" width="600" height="330" loading="lazy" decoding="async" data-zoom data-group="pnl" data-cap="Jupiter · WBTC-PERP short: +68.86% · PnL +$40,365.06"><figcaption><b>Jupiter · WBTC-PERP short</b> <span>+68.86% · PnL +$40,365.06</span></figcaption></figure>
+<figure class="shot"><img src="proof/v2/pnl_wbtc_short.jpg" alt="WBTC short · 4.61x: +$69,371.21 (+7.75%)" width="1170" height="287" loading="lazy" decoding="async" data-zoom data-group="pnl" data-cap="WBTC short · 4.61x: +$69,371.21 (+7.75%)" class="wide"><figcaption><b>WBTC short · 4.61x</b> <span>+$69,371.21 (+7.75%)</span></figcaption></figure>
+<figure class="shot"><img src="proof/v2/pnl_bitunix_avax.jpg" alt="Bitunix · AVAXUSDT short · 50x: +88.73%" width="1035" height="1005" loading="lazy" decoding="async" data-zoom data-group="pnl" data-cap="Bitunix · AVAXUSDT short · 50x: +88.73%"><figcaption><b>Bitunix · AVAXUSDT short · 50x</b> <span>+88.73%</span></figcaption></figure>
+<figure class="shot"><img src="proof/v2/pnl_bitunix_pengu.jpg" alt="Bitunix · PENGUUSDT short · 50x: +71.11%" width="1035" height="1005" loading="lazy" decoding="async" data-zoom data-group="pnl" data-cap="Bitunix · PENGUUSDT short · 50x: +71.11%"><figcaption><b>Bitunix · PENGUUSDT short · 50x</b> <span>+71.11%</span></figcaption></figure>
+<figure class="shot"><img src="proof/v2/pnl_bitunix_btc.jpg" alt="Bitunix · BTCUSDT short · 30x: +60.02%" width="1035" height="1005" loading="lazy" decoding="async" data-zoom data-group="pnl" data-cap="Bitunix · BTCUSDT short · 30x: +60.02%"><figcaption><b>Bitunix · BTCUSDT short · 30x</b> <span>+60.02%</span></figcaption></figure>
+<figure class="shot"><img src="proof/v2/pnl_blofin_kava.jpg" alt="BloFin · KAVAUSDT buy · 20x: +46.95% (+78.95 USDT)" width="1560" height="960" loading="lazy" decoding="async" data-zoom data-group="pnl" data-cap="BloFin · KAVAUSDT buy · 20x: +46.95% (+78.95 USDT)"><figcaption><b>BloFin · KAVAUSDT buy · 20x</b> <span>+46.95% (+78.95 USDT)</span></figcaption></figure>
+<figure class="shot"><img src="proof/v2/pnl_blofin_btc_a.jpg" alt="BloFin · BTCUSDT sell · 20x: +41.03% (+1,538.72 USDT)" width="1560" height="960" loading="lazy" decoding="async" data-zoom data-group="pnl" data-cap="BloFin · BTCUSDT sell · 20x: +41.03% (+1,538.72 USDT)"><figcaption><b>BloFin · BTCUSDT sell · 20x</b> <span>+41.03% (+1,538.72 USDT)</span></figcaption></figure>
+<figure class="shot"><img src="proof/v2/pnl_blofin_giga.jpg" alt="BloFin · GIGAUSDT buy · 20x: +18.64% (+98.86 USDT)" width="1560" height="960" loading="lazy" decoding="async" data-zoom data-group="pnl" data-cap="BloFin · GIGAUSDT buy · 20x: +18.64% (+98.86 USDT)"><figcaption><b>BloFin · GIGAUSDT buy · 20x</b> <span>+18.64% (+98.86 USDT)</span></figcaption></figure>
+<figure class="shot"><img src="proof/v2/pnl_blofin_btc_b.jpg" alt="BloFin · BTCUSDT sell · 9x: +16.10% (+930.94 USDT)" width="1560" height="960" loading="lazy" decoding="async" data-zoom data-group="pnl" data-cap="BloFin · BTCUSDT sell · 9x: +16.10% (+930.94 USDT)"><figcaption><b>BloFin · BTCUSDT sell · 9x</b> <span>+16.10% (+930.94 USDT)</span></figcaption></figure>
+<figure class="shot"><img src="proof/v2/pnl_blofin_turbo.jpg" alt="BloFin · TURBOUSDT sell · 10x: +12.88% (+296.57 USDT)" width="1560" height="960" loading="lazy" decoding="async" data-zoom data-group="pnl" data-cap="BloFin · TURBOUSDT sell · 10x: +12.88% (+296.57 USDT)"><figcaption><b>BloFin · TURBOUSDT sell · 10x</b> <span>+12.88% (+296.57 USDT)</span></figcaption></figure>
+<figure class="shot"><img src="proof/v2/pnl_positions.jpg" alt="Open perps · ETH, SOL 8.43x, BTC 20.75x: open positions, unrealised PnL at the time" width="739" height="1600" loading="lazy" decoding="async" data-zoom data-group="pnl" data-cap="Open perps · ETH, SOL 8.43x, BTC 20.75x: open positions, unrealised PnL at the time"><figcaption><b>Open perps · ETH, SOL 8.43x, BTC 20.75x</b> <span>open positions, unrealised PnL at the time</span></figcaption></figure>
+    </div>
+
+    <h3 class="wall-h">Wallets <span>wallet balance, not profit</span></h3>
+    <div class="wall wallets">
+<figure class="shot tall"><img src="proof/v2/wallet_989k.jpg" alt="$989,322.64 wallet balance" width="1170" height="1427" loading="lazy" decoding="async" data-zoom data-group="wallets" data-cap="$989,322.64 wallet balance"><figcaption><b>$989,322.64</b> <span>wallet balance</span></figcaption></figure>
+<figure class="shot tall"><img src="proof/v2/wallet_551k_chart.jpg" alt="$551,235.11 wallet balance · all-time chart, +42,267% shown" width="1170" height="804" loading="lazy" decoding="async" data-zoom data-group="wallets" data-cap="$551,235.11 wallet balance · all-time chart, +42,267% shown"><figcaption><b>$551,235.11</b> <span>wallet balance · all-time chart, +42,267% shown</span></figcaption></figure>
+<figure class="shot tall"><img src="proof/v2/wallet_551k.jpg" alt="$551,203.87 wallet balance · all-time view" width="739" height="1600" loading="lazy" decoding="async" data-zoom data-group="wallets" data-cap="$551,203.87 wallet balance · all-time view"><figcaption><b>$551,203.87</b> <span>wallet balance · all-time view</span></figcaption></figure>
+<figure class="shot tall"><img src="proof/v2/wallet_583k.jpg" alt="$583,979.99 wallet balance" width="739" height="1600" loading="lazy" decoding="async" data-zoom data-group="wallets" data-cap="$583,979.99 wallet balance"><figcaption><b>$583,979.99</b> <span>wallet balance</span></figcaption></figure>
+<figure class="shot tall"><img src="proof/v2/wallet_544k.jpg" alt="$544,501.40 hardware wallet balance (3,320 SOL)" width="739" height="1600" loading="lazy" decoding="async" data-zoom data-group="wallets" data-cap="$544,501.40 hardware wallet balance (3,320 SOL)"><figcaption><b>$544,501.40</b> <span>hardware wallet balance (3,320 SOL)</span></figcaption></figure>
+    </div>
+    <p class="nt">My results, not typical. Past results don't guarantee future results; most people who trade meme coins or leverage lose money.</p>
   </section>
 
-  <!-- FIT -->
+  <!-- THE NETWORK -->
+  <section id="network">
+    <h2>The network</h2>
+    <p class="center mute">KOLs, channel owners and traders I talk to. Real DMs, shared with their names and their public follower counts.</p>
+    <div class="wall net">
+<figure class="shot net"><img src="proof/v2/tg_dogen.jpg" alt="DŌGEN, DŌGEN&#x27;S CALLS · 1,457 subscribers: &quot;You are the real one… the honest Ansem in this space.&quot;" width="865" height="396" loading="lazy" decoding="async" data-zoom data-group="network" data-cap="DŌGEN, DŌGEN&#x27;S CALLS · 1,457 subscribers: &quot;You are the real one… the honest Ansem in this space.&quot;"><figcaption><b>DŌGEN</b> <span class="meta">DŌGEN&#x27;S CALLS · 1,457 subscribers</span><q>You are the real one… the honest Ansem in this space.</q></figcaption></figure>
+<figure class="shot net"><img src="proof/v2/x_ape_capital.jpg" alt="Ape Capital (@JasonCryptoFTW), 80.2K followers on X: Friends since the 2021 cycle." width="1198" height="1108" loading="lazy" decoding="async" data-zoom data-group="network" data-cap="Ape Capital (@JasonCryptoFTW), 80.2K followers on X: Friends since the 2021 cycle."><figcaption><b>Ape Capital (@JasonCryptoFTW)</b> <span class="meta">80.2K followers on X</span><span>Friends since the 2021 cycle.</span></figcaption></figure>
+<figure class="shot net"><img src="proof/v2/tg_jason_b.jpg" alt="JasonCryptoApe, Ape Capital: &quot;He&#x27;s very solid on low caps… been hitting insane low caps very accurate.&quot;" width="843" height="1276" loading="lazy" decoding="async" data-zoom data-group="network" data-cap="JasonCryptoApe, Ape Capital: &quot;He&#x27;s very solid on low caps… been hitting insane low caps very accurate.&quot;"><figcaption><b>JasonCryptoApe</b> <span class="meta">Ape Capital</span><q>He&#x27;s very solid on low caps… been hitting insane low caps very accurate.</q></figcaption></figure>
+<figure class="shot net"><img src="proof/v2/tg_madapes_channel.jpg" alt="MadApes Calls, 77,909 subscribers: One of the call channels I trade alongside." width="859" height="1552" loading="lazy" decoding="async" data-zoom data-group="network" data-cap="MadApes Calls, 77,909 subscribers: One of the call channels I trade alongside."><figcaption><b>MadApes Calls</b> <span class="meta">77,909 subscribers</span><span>One of the call channels I trade alongside.</span></figcaption></figure>
+<figure class="shot net"><img src="proof/v2/tg_titan_madapes.jpg" alt="T1T4N · MadApes, @mad_apes: &quot;Called when you showed. Props.&quot;" width="860" height="1549" loading="lazy" decoding="async" data-zoom data-group="network" data-cap="T1T4N · MadApes, @mad_apes: &quot;Called when you showed. Props.&quot;"><figcaption><b>T1T4N · MadApes</b> <span class="meta">@mad_apes</span><q>Called when you showed. Props.</q></figcaption></figure>
+<figure class="shot net"><img src="proof/v2/tg_onepeter_b.jpg" alt="OnePeter, 12.2K followers on FOMO: &quot;Yoo boosted my fomo back up a bit. Made 5k off that.&quot;" width="854" height="904" loading="lazy" decoding="async" data-zoom data-group="network" data-cap="OnePeter, 12.2K followers on FOMO: &quot;Yoo boosted my fomo back up a bit. Made 5k off that.&quot;"><figcaption><b>OnePeter</b> <span class="meta">12.2K followers on FOMO</span><q>Yoo boosted my fomo back up a bit. Made 5k off that.</q></figcaption></figure>
+<figure class="shot net"><img src="proof/v2/kol_onepeter_fomo.jpg" alt="Peter (@Onepeterrr), 12.2K followers on FOMO · follows me: FOMO profile header." width="1600" height="146" loading="lazy" decoding="async" data-zoom data-group="network" data-cap="Peter (@Onepeterrr), 12.2K followers on FOMO · follows me: FOMO profile header." class="wide"><figcaption><b>Peter (@Onepeterrr)</b> <span class="meta">12.2K followers on FOMO · follows me</span><span>FOMO profile header.</span></figcaption></figure>
+<figure class="shot net"><img src="proof/v2/kol_penguinxbt_fomo.jpg" alt="penguinxbt, 4.6K followers on FOMO · follows me: FOMO profile header." width="1600" height="178" loading="lazy" decoding="async" data-zoom data-group="network" data-cap="penguinxbt, 4.6K followers on FOMO · follows me: FOMO profile header." class="wide"><figcaption><b>penguinxbt</b> <span class="meta">4.6K followers on FOMO · follows me</span><span>FOMO profile header.</span></figcaption></figure>
+<figure class="shot net"><img src="proof/v2/tg_eric_channel.jpg" alt="Eric Cryptoman, Eric Cryptomans Journal · 30,401 subscribers: His public channel." width="846" height="1541" loading="lazy" decoding="async" data-zoom data-group="network" data-cap="Eric Cryptoman, Eric Cryptomans Journal · 30,401 subscribers: His public channel."><figcaption><b>Eric Cryptoman</b> <span class="meta">Eric Cryptomans Journal · 30,401 subscribers</span><span>His public channel.</span></figcaption></figure>
+<figure class="shot net"><img src="proof/v2/tg_eric.jpg" alt="Eric Cryptoman, DM: &quot;I think they both moon.&quot; &quot;Likewise mate.&quot;" width="830" height="608" loading="lazy" decoding="async" data-zoom data-group="network" data-cap="Eric Cryptoman, DM: &quot;I think they both moon.&quot; &quot;Likewise mate.&quot;"><figcaption><b>Eric Cryptoman</b> <span class="meta">DM</span><q>I think they both moon.&quot; &quot;Likewise mate.</q></figcaption></figure>
+<figure class="shot net"><img src="proof/v2/tg_lexa.jpg" alt="Lexa Protagonist, Lexapro&#x27;s Feed · 13,088 subscribers: &quot;I appreciate the work you do!&quot;" width="854" height="617" loading="lazy" decoding="async" data-zoom data-group="network" data-cap="Lexa Protagonist, Lexapro&#x27;s Feed · 13,088 subscribers: &quot;I appreciate the work you do!&quot;"><figcaption><b>Lexa Protagonist</b> <span class="meta">Lexapro&#x27;s Feed · 13,088 subscribers</span><q>I appreciate the work you do!</q></figcaption></figure>
+<figure class="shot net"><img src="proof/v2/tg_lexa_profile.jpg" alt="Lexa Protagonist, Lexapro&#x27;s Feed · 13,088 subscribers: Telegram profile." width="806" height="1489" loading="lazy" decoding="async" data-zoom data-group="network" data-cap="Lexa Protagonist, Lexapro&#x27;s Feed · 13,088 subscribers: Telegram profile."><figcaption><b>Lexa Protagonist</b> <span class="meta">Lexapro&#x27;s Feed · 13,088 subscribers</span><span>Telegram profile.</span></figcaption></figure>
+<figure class="shot net"><img src="proof/v2/tg_unccoco_channel.jpg" alt="Unc Coco Journal, 7,333 subscribers: His public channel." width="857" height="1539" loading="lazy" decoding="async" data-zoom data-group="network" data-cap="Unc Coco Journal, 7,333 subscribers: His public channel."><figcaption><b>Unc Coco Journal</b> <span class="meta">7,333 subscribers</span><span>His public channel.</span></figcaption></figure>
+<figure class="shot net"><img src="proof/v2/tg_smitty.jpg" alt="Smitty (coco), DM: &quot;Bro can u get me back in the alpha.&quot;" width="858" height="1314" loading="lazy" decoding="async" data-zoom data-group="network" data-cap="Smitty (coco), DM: &quot;Bro can u get me back in the alpha.&quot;"><figcaption><b>Smitty (coco)</b> <span class="meta">DM</span><q>Bro can u get me back in the alpha.</q></figcaption></figure>
+<figure class="shot net"><img src="proof/v2/tg_cryptochief.jpg" alt="Crypto Chief, DM: &quot;Bro always send me shit like this. I&#x27;ll ape. I trust you.&quot;" width="850" height="576" loading="lazy" decoding="async" data-zoom data-group="network" data-cap="Crypto Chief, DM: &quot;Bro always send me shit like this. I&#x27;ll ape. I trust you.&quot;"><figcaption><b>Crypto Chief</b> <span class="meta">DM</span><q>Bro always send me shit like this. I&#x27;ll ape. I trust you.</q></figcaption></figure>
+<figure class="shot net"><img src="proof/v2/tg_suffy_b.jpg" alt="Suffy, DM: &quot;Nice hunting bro 🔥&quot;" width="853" height="436" loading="lazy" decoding="async" data-zoom data-group="network" data-cap="Suffy, DM: &quot;Nice hunting bro 🔥&quot;"><figcaption><b>Suffy</b> <span class="meta">DM</span><q>Nice hunting bro 🔥</q></figcaption></figure>
+<figure class="shot net"><img src="proof/v2/tg_suffy_a.jpg" alt="Suffy, DM: Asking how to find who&#x27;s behind a wallet." width="859" height="494" loading="lazy" decoding="async" data-zoom data-group="network" data-cap="Suffy, DM: Asking how to find who&#x27;s behind a wallet."><figcaption><b>Suffy</b> <span class="meta">DM</span><span>Asking how to find who&#x27;s behind a wallet.</span></figcaption></figure>
+<figure class="shot net"><img src="proof/v2/tg_kvon.jpg" alt="kvon, DM: &quot;We&#x27;ve been in CAH together since week 1. U printing mad today.&quot;" width="849" height="495" loading="lazy" decoding="async" data-zoom data-group="network" data-cap="kvon, DM: &quot;We&#x27;ve been in CAH together since week 1. U printing mad today.&quot;"><figcaption><b>kvon</b> <span class="meta">DM</span><q>We&#x27;ve been in CAH together since week 1. U printing mad today.</q></figcaption></figure>
+<figure class="shot net"><img src="proof/v2/tg_terminator.jpg" alt="The Terminator, DM: &quot;You setup the auto trade signals on that bot?&quot;" width="836" height="534" loading="lazy" decoding="async" data-zoom data-group="network" data-cap="The Terminator, DM: &quot;You setup the auto trade signals on that bot?&quot;"><figcaption><b>The Terminator</b> <span class="meta">DM</span><q>You setup the auto trade signals on that bot?</q></figcaption></figure>
+<figure class="shot net"><img src="proof/v2/tg_terminator_profile.jpg" alt="The Terminator, TERMINATOR&#x27;S BANGERS · 1,397 subscribers: Telegram profile." width="789" height="716" loading="lazy" decoding="async" data-zoom data-group="network" data-cap="The Terminator, TERMINATOR&#x27;S BANGERS · 1,397 subscribers: Telegram profile."><figcaption><b>The Terminator</b> <span class="meta">TERMINATOR&#x27;S BANGERS · 1,397 subscribers</span><span>Telegram profile.</span></figcaption></figure>
+<figure class="shot net"><img src="proof/v2/tg_dogen_profile.jpg" alt="DŌGEN, DŌGEN&#x27;S CALLS · 1,457 subscribers: Telegram profile." width="804" height="924" loading="lazy" decoding="async" data-zoom data-group="network" data-cap="DŌGEN, DŌGEN&#x27;S CALLS · 1,457 subscribers: Telegram profile."><figcaption><b>DŌGEN</b> <span class="meta">DŌGEN&#x27;S CALLS · 1,457 subscribers</span><span>Telegram profile.</span></figcaption></figure>
+<figure class="shot net"><img src="proof/v2/tg_jason_a.jpg" alt="JasonCryptoApe, Ape Capital: Linking up in a private group." width="858" height="1441" loading="lazy" decoding="async" data-zoom data-group="network" data-cap="JasonCryptoApe, Ape Capital: Linking up in a private group."><figcaption><b>JasonCryptoApe</b> <span class="meta">Ape Capital</span><span>Linking up in a private group.</span></figcaption></figure>
+<figure class="shot net"><img src="proof/v2/tg_onepeter_a.jpg" alt="OnePeter, DM: Voice notes back and forth." width="857" height="896" loading="lazy" decoding="async" data-zoom data-group="network" data-cap="OnePeter, DM: Voice notes back and forth."><figcaption><b>OnePeter</b> <span class="meta">DM</span><span>Voice notes back and forth.</span></figcaption></figure>
+    </div>
+    <p class="center mute small">Their words, my friends. Not paid testimonials; addresses and private links hidden.</p>
+  </section>
+
+  <!-- CURRICULUM -->
+  <section class="box" id="curriculum">
+    <h2>The curriculum</h2>
+    <p class="center mute">Everything PRNTR covers, in one mentorship. Tap a module to open it.</p>
+    <div class="mods2">
+      <details class="mod" open><summary><span class="mn">01</span><b>Foundations</b></summary><p>Set it up like a business from day one: your capital, your limits and your security. The exact setup is inside the program.</p></details>
+      <details class="mod" open><summary><span class="mn">02</span><b>Reading charts</b></summary><p>Read a meme coin chart on DEX Screener and DEXTools the way I do, and tell real momentum from fluff. My checklist is inside the program.</p></details>
+      <details class="mod"><summary><span class="mn">03</span><b>Front-running narratives</b></summary><p>Spot the next narrative before the crowd does, so you are early instead of exit liquidity. How I find them is inside the program.</p></details>
+      <details class="mod"><summary><span class="mn">04</span><b>FOMO trading</b></summary><p>Trade on FOMO with a plan for getting in and getting out. My exact entries and exits are inside the program.</p></details>
+      <details class="mod"><summary><span class="mn">05</span><b>Wallet selection</b></summary><p>The exact type of wallet I follow, and how I find them. Inside the program.</p></details>
+      <details class="mod"><summary><span class="mn">06</span><b>Copy trading</b></summary><p>Copy trade with rules instead of hope: what to copy, how much, and when to stop. The full system is inside the program.</p></details>
+      <details class="mod"><summary><span class="mn">07</span><b>Every chain, every day</b></summary><p>Know where the money is moving across chains, every day. Which chains and why is inside the program.</p></details>
+      <details class="mod"><summary><span class="mn">08</span><b>KOL connections</b></summary><p>Build real relationships with KOLs and developers, like the network on this page. How I built mine is inside the program.</p></details>
+      <details class="mod"><summary><span class="mn">09</span><b>Making money as a KOL, honestly</b></summary><p>Turn your reach into income without burning your followers, with every paid promotion disclosed (#ad).</p></details>
+      <details class="mod"><summary><span class="mn">10</span><b>X monetization</b></summary><p>Grow an X account and earn through X&#x27;s own creator programs (Creator Revenue Sharing for eligible verified creators, and Subscriptions). We never buy or sell X accounts.</p></details>
+      <details class="mod"><summary><span class="mn">11</span><b>Telegram</b></summary><p>Build a Telegram channel, a community and the connections that come with it.</p></details>
+      <details class="mod"><summary><span class="mn">12</span><b>Building and selling Telegram channels</b></summary><p>Grow a Telegram channel into a business with an audience, a brand and revenue, and learn how channel businesses are sold.</p></details>
+      <details class="mod"><summary><span class="mn">13</span><b>Leverage trading</b></summary><p>The PRNTR Press: the structure setup I trade with leverage, and the risk rules around it. The full setup is inside the program.</p></details>
+      <details class="mod"><summary><span class="mn">14</span><b>The auto-trading bot</b></summary><p>How my bot takes my trades for me, and what automation can and can&#x27;t do.</p></details>
+      <details class="mod"><summary><span class="mn">15</span><b>The money loop and your plan</b></summary><p>Where profits go, when to pay yourself, and your own one-page plan.</p></details>
+    </div>
+  </section>
+
+  <!-- WHAT YOU GET / FIT -->
+  <section class="box" id="inside">
+    <h2>What's inside the group mentorship</h2>
+    <p class="center mute">I hold your hand through all of it.</p>
+    <ul class="check">
+      <li>I go through your trades with you</li>
+      <li>What to front-run, when, and which narratives to watch</li>
+      <li>Becoming a better trader on FOMO and meme coins, and understanding the market</li>
+      <li>How meme coins lead into real trading with leverage</li>
+      <li>Timing tops and bottoms with the PRNTR Crossover system</li>
+      <li>Access to my bot: it scans the market 24/7 and sends signals to take</li>
+      <li>Live group calls and the students' Discord</li>
+    </ul>
+    <p class="small mute">Prefer 1-on-1? Choose it in the application. Education only, not financial advice; no results are promised.</p>
+  </section>
   <section class="fitgrid">
     <div class="box"><h3>This is for you if</h3><ul class="check">
-      <li>You've traded for 6 months or more</li><li>You've lost money on leverage, or made gains and given them back</li>
-      <li>You're ready to follow rules, even when it's boring</li><li>You can invest in getting this right</li></ul></div>
+      <li>You're already in meme coins and want rules instead of chaos</li><li>You want to build a name on X and Telegram</li>
+      <li>You'll follow a process, journal and review</li><li>You can invest in getting this right</li></ul></div>
     <div class="box"><h3>It's not for you if</h3><ul class="cross">
-      <li>You want guaranteed returns</li><li>You'd be trading money you can't afford to lose</li>
-      <li>You've never placed a trade</li><li>You want someone to trade for you</li></ul></div>
+      <li>You want guaranteed returns</li><li>You'd be using money you can't afford to lose</li>
+      <li>You want to launch coins to dump on followers</li><li>You want undisclosed paid promos</li></ul></div>
   </section>
 
-  <!-- WHY TRADING -->
-  <section class="box">
-    <h2>Why trading, and not betting or a store</h2>
-    <p>I've seen people try all of it: sports betting, dropshipping, ecom stores. Here's how trading compares, honestly.</p>
-    <div class="tablewrap">
-      <table class="compare why">
-        <tr><th></th><th class="us">Trading with rules</th><th>Sports betting</th><th>Dropshipping / ecom</th></tr>
-        <tr><td><b>Who you answer to</b></td><td class="us">You and your rules</td><td>The sportsbook sets the odds</td><td>Customers, suppliers, ad platforms, payment processors</td></tr>
-        <tr><td><b>What you control</b></td><td class="us">Entry, stop loss, size and exit, before the trade starts</td><td>Only the pick. The game decides the rest</td><td>Product, ads, shipping, refunds, support tickets</td></tr>
-        <tr><td><b>The built-in cost</b></td><td class="us">Fees and funding on each trade</td><td>The book's margin is in every line you bet</td><td>Ad spend, product cost, returns and chargebacks</td></tr>
-        <tr><td><b>Loss on one bad call</b></td><td class="us">Set by your stop loss, decided in advance</td><td>The whole stake</td><td>Ad budget and stock already spent</td></tr>
-        <tr><td><b>Who else is involved</b></td><td class="us">Nobody. No inventory, no employees, no customers</td><td>The book, which profits when you lose</td><td>Customers and suppliers, every day</td></tr>
-        <tr><td><b>Hours</b></td><td class="us">The bot watches. You act when a setup confirms</td><td>Game schedules</td><td>Whenever something breaks</td></tr>
-      </table>
+  <!-- LIFESTYLE -->
+  <section id="life">
+    <h2>Outside the charts</h2>
+    <div class="strip">
+<img src="proof/v2/life_04.jpg" alt="Life outside the charts" width="647" height="1400" loading="lazy" decoding="async" data-zoom data-group="life" data-cap="Life outside the charts">
+<img src="proof/v2/life_36.jpg" alt="Life outside the charts" width="659" height="1400" loading="lazy" decoding="async" data-zoom data-group="life" data-cap="Life outside the charts">
+<img src="proof/v2/life_13.jpg" alt="Life outside the charts" width="1050" height="1400" loading="lazy" decoding="async" data-zoom data-group="life" data-cap="Life outside the charts">
+<img src="proof/v2/life_14.jpg" alt="Life outside the charts" width="1050" height="1400" loading="lazy" decoding="async" data-zoom data-group="life" data-cap="Life outside the charts">
+<img src="proof/v2/life_00.jpg" alt="Life outside the charts" width="1050" height="1400" loading="lazy" decoding="async" data-zoom data-group="life" data-cap="Life outside the charts">
+<img src="proof/v2/life_11.jpg" alt="Life outside the charts" width="1050" height="1400" loading="lazy" decoding="async" data-zoom data-group="life" data-cap="Life outside the charts">
+<img src="proof/v2/life_12.jpg" alt="Life outside the charts" width="1050" height="1400" loading="lazy" decoding="async" data-zoom data-group="life" data-cap="Life outside the charts">
+<img src="proof/v2/life_01.jpg" alt="Life outside the charts" width="1050" height="1400" loading="lazy" decoding="async" data-zoom data-group="life" data-cap="Life outside the charts">
+<img src="proof/v2/life_06.jpg" alt="Life outside the charts" width="1050" height="1400" loading="lazy" decoding="async" data-zoom data-group="life" data-cap="Life outside the charts">
+<img src="proof/v2/life_10.jpg" alt="Life outside the charts" width="1050" height="1400" loading="lazy" decoding="async" data-zoom data-group="life" data-cap="Life outside the charts">
+<img src="proof/v2/life_05.jpg" alt="Life outside the charts" width="807" height="1400" loading="lazy" decoding="async" data-zoom data-group="life" data-cap="Life outside the charts">
+<img src="proof/v2/life_18.jpg" alt="Life outside the charts" width="1050" height="1400" loading="lazy" decoding="async" data-zoom data-group="life" data-cap="Life outside the charts">
+<img src="proof/v2/life_24.jpg" alt="Life outside the charts" width="1050" height="1400" loading="lazy" decoding="async" data-zoom data-group="life" data-cap="Life outside the charts">
+<img src="proof/v2/life_22.jpg" alt="Life outside the charts" width="1050" height="1400" loading="lazy" decoding="async" data-zoom data-group="life" data-cap="Life outside the charts">
+<img src="proof/v2/life_07.jpg" alt="Life outside the charts" width="907" height="1400" loading="lazy" decoding="async" data-zoom data-group="life" data-cap="Life outside the charts">
+<img src="proof/v2/life_33.jpg" alt="Life outside the charts" width="1050" height="1400" loading="lazy" decoding="async" data-zoom data-group="life" data-cap="Life outside the charts">
+<img src="proof/v2/life_35.jpg" alt="Life outside the charts" width="1050" height="1400" loading="lazy" decoding="async" data-zoom data-group="life" data-cap="Life outside the charts">
+<img src="proof/v2/life_26.jpg" alt="Life outside the charts" width="1050" height="1400" loading="lazy" decoding="async" data-zoom data-group="life" data-cap="Life outside the charts">
+<img src="proof/v2/life_03.jpg" alt="Life outside the charts" width="1050" height="1400" loading="lazy" decoding="async" data-zoom data-group="life" data-cap="Life outside the charts">
+<img src="proof/v2/life_08.jpg" alt="Life outside the charts" width="1050" height="1400" loading="lazy" decoding="async" data-zoom data-group="life" data-cap="Life outside the charts">
+<img src="proof/v2/life_17.jpg" alt="Life outside the charts" width="1050" height="1400" loading="lazy" decoding="async" data-zoom data-group="life" data-cap="Life outside the charts">
+<img src="proof/v2/life_21.jpg" alt="Life outside the charts" width="1050" height="1400" loading="lazy" decoding="async" data-zoom data-group="life" data-cap="Life outside the charts">
+<img src="proof/v2/life_23.jpg" alt="Life outside the charts" width="1050" height="1400" loading="lazy" decoding="async" data-zoom data-group="life" data-cap="Life outside the charts">
     </div>
-    <h3>What I like about it</h3>
-    <ul class="check">
-      <li>It's just you. Every result, good or bad, is yours to own, and nobody else can be blamed</li>
-      <li>Every trade has its risk decided before you enter, so a loss is a cost you accepted, not a surprise</li>
-      <li>No customers to answer, no stock to sell, no ad account to get banned</li>
-      <li>There's a quiet in it: you follow the plan, then you step away</li>
-    </ul>
-    <p class="mute small">To be straight with you: trading isn't easier or safer than these. Most people who trade lose money, and leverage makes losses bigger as well as wins. What it gives you is control and accountability, if you follow the rules.</p>
   </section>
-
-  <!-- PROOF (nurture.links()["results"] points here: prntru.com/#results) -->
-  <section id="results">
-    <h2>Real results</h2>
-    <div class="grid-2">
-      <div class="box"><h3>A student's result</h3><p>He followed the same framework and the PRNTR signals. His result, not typical: most traders lose money.</p>
-        <img class="proof-img" src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/ije.jpg?v=1778517168" alt="Student result" data-zoom></div>
-      <div class="box"><h3>A member: $33 → $504.23 in 4 days</h3><p>He started with pocket change and followed the signals.</p>
-        <div class="thumbs">
-          <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/sz1.jpg?v=1777131150" alt="Member result" data-zoom>
-          <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/sz2.jpg?v=1777131150" alt="Member result" data-zoom>
-          <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/sz4.jpg?v=1777131150" alt="Member result" data-zoom>
-          <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/sz5.jpg?v=1777131150" alt="Member result" data-zoom>
-        </div></div>
-    </div>
-    <div class="box" style="margin-top:1rem;"><h3>My own trades, live account</h3><div class="thumbs">
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/entry3.jpg?v=1776876346" alt="Trade" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/entry1.jpg?v=1776876346" alt="Trade" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/entry6.jpg?v=1776876345" alt="Trade" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/entry2.jpg?v=1776876345" alt="Trade" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/entry5.jpg?v=1776876345" alt="Trade" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/susdt.webp?v=1776949812" alt="Trade" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/aave.webp?v=1776949810" alt="Trade" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/bch.webp?v=1776949800" alt="Trade" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/btc.webp?v=1776949799" alt="Trade" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/xrp.webp?v=1776949797" alt="Trade" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/sol.webp?v=1776949795" alt="Trade" loading="lazy" data-zoom>
-    </div></div>
-  </section>
-
-  <!-- the offers (no prices until Whop checkout, owner 2026-11-24) are in #pricing above -->
 
   <!-- HOW IT WORKS -->
-  <section class="box">
-    <h2>How to join</h2>
+  <section class="box" id="apply">
+    <h2>How the application works</h2>
     <div class="steps">
-      <div class="step"><b class="n">1</b><div><b>Apply.</b> Five short questions about where you are and where you want to be.</div></div>
-      <div class="step"><b class="n">2</b><div><b>Book a call.</b> If it looks like a fit, you pick a time in the next few days.</div></div>
-      <div class="step"><b class="n">3</b><div><b>We talk.</b> 45 minutes on your trading, your goal and what's stopping you. If I can help, I'll show you exactly how. If I can't, I'll tell you.</div></div>
-      <div class="step"><b class="n">4</b><div><b>Start.</b> Onboarding the same week, your first call with me, and the signals on day one.</div></div>
+      <div class="step"><b class="n">1</b><div><b>Apply.</b> A few short questions, and you pick group or 1-on-1.</div></div>
+      <div class="step"><b class="n">2</b><div><b>Book a call.</b> If it looks like a fit, you pick a time.</div></div>
+      <div class="step"><b class="n">3</b><div><b>We talk.</b> Where you are, where you want to be, and whether I can help. If I can't, I'll tell you.</div></div>
+      <div class="step"><b class="n">4</b><div><b>Start.</b> Onboarding the same week.</div></div>
     </div>
-    <div class="row-btns"><a href="apply.html" class="btn btn-main">Start your application</a></div>
-  </section>
-
-  <!-- FREE GUIDE -->
-  <section class="box glow center">
-    <h2>Not ready yet? Get the free trade plan</h2>
-    <p>How I size a leveraged trade, where the stop goes, and how I avoid getting liquidated. Free.</p>
-    <p><b>Comment PRINTER</b> on any of my reels or <b>DM me PRINTER</b> on <a class="ig-link ig-handle" href="#" target="_blank" rel="noopener">@instagram</a> and I'll send it to you.</p>
-  </section>
-
-  <!-- TESTIMONIALS -->
-  <section>
-    <h2>From real members</h2>
-    <p class="center mute small">Screenshots from real members, from our #results channel. Many are from the memecoin side of our community, and most used far more leverage than we teach. Their results, not typical. Tap any to see it full size.</p>
-    <div class="thumbs">
-      <img src="proof/m_shell_bot.jpg" alt="Member result" loading="lazy" data-zoom>
-      <img src="proof/m_starry_quote.jpg" alt="Member result" loading="lazy" data-zoom>
-      <img src="proof/m_near683.jpg" alt="Member result" loading="lazy" data-zoom>
-      <img src="proof/m_fet371.jpg" alt="Member result" loading="lazy" data-zoom>
-      <img src="proof/m_op285.jpg" alt="Member result" loading="lazy" data-zoom>
-      <img src="proof/m_near160.jpg" alt="Member result" loading="lazy" data-zoom>
-      <img src="proof/m_jto249.jpg" alt="Member result" loading="lazy" data-zoom>
-      <img src="proof/m_move252.jpg" alt="Member result" loading="lazy" data-zoom>
-      <img src="proof/m_ldo126.jpg" alt="Member result" loading="lazy" data-zoom>
-      <img src="proof/r_btc150.jpg" alt="Member result" loading="lazy" data-zoom>
-      <img src="proof/r_btc50.jpg" alt="Member result" loading="lazy" data-zoom>
-      <img src="proof/r_bome75.jpg" alt="Member result" loading="lazy" data-zoom>
-      <img src="proof/r_ondo146.jpg" alt="Member result" loading="lazy" data-zoom>
-      <img src="proof/r_grid.jpg" alt="Member result" loading="lazy" data-zoom>
-      <img src="proof/r_40k.jpg" alt="Member result" loading="lazy" data-zoom>
-      <img src="proof/r_pumping.jpg" alt="Member result" loading="lazy" data-zoom>
-      <img src="proof/r_wth.jpg" alt="Member result" loading="lazy" data-zoom>
-      <img src="proof/r_starry_jun2.jpg" alt="Member result" loading="lazy" data-zoom>
-      <img src="proof/r_good_day.jpg" alt="Member result" loading="lazy" data-zoom>
-      <img src="proof/r_starry_pnls.jpg" alt="Member result" loading="lazy" data-zoom>
-      <img src="proof/r_btc_last.jpg" alt="Member result" loading="lazy" data-zoom>
-      <img src="proof/r_shpread.jpg" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/J.jpg?v=1776827512" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/I.png?v=1776827502" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/C.webp?v=1776827493" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/A.png?v=1776827392" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/Q.jpg?v=1776827351" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/p.jpg?v=1776827351" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/O.jpg?v=1776827351" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/B.jpg?v=1776827351" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/F.jpg?v=1776827351" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/G.jpg?v=1776827351" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/D.jpg?v=1776827351" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/K.webp?v=1776827351" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R1.jpg?v=1776870146" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R2.jpg?v=1776870146" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R3.jpg?v=1776870146" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R4.jpg?v=1776870146" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R5.jpg?v=1776870145" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R6.jpg?v=1776870145" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R7.jpg?v=1776870145" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R8.jpg?v=1776870145" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R9.jpg?v=1776870145" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R10.jpg?v=1776870145" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R12.jpg?v=1776870145" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R13.jpg?v=1776870146" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R14.jpg?v=1776870146" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R15.jpg?v=1776870145" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R16.jpg?v=1776870146" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R17.jpg?v=1776870146" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R18.jpg?v=1776870146" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R19.jpg?v=1776870146" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R20.jpg?v=1776870145" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R21.jpg?v=1776870146" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R22.jpg?v=1776870145" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R23.jpg?v=1776870146" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R24.jpg?v=1776870145" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R25.jpg?v=1776870146" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R26.jpg?v=1776870146" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R27.jpg?v=1776870146" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R28.jpg?v=1776870146" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R29.jpg?v=1776870146" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R30.jpg?v=1776870146" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R31.jpg?v=1776870145" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R32.jpg?v=1776870146" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R33.jpg?v=1776870146" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R34.jpg?v=1776870146" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R35.jpg?v=1776870146" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R36.jpg?v=1776870145" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R37.jpg?v=1776870145" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R38.jpg?v=1776870146" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R39.jpg?v=1776870146" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R40.jpg?v=1776870145" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R41.jpg?v=1776870145" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R42.jpg?v=1776870146" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R43.jpg?v=1776870146" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R44.jpg?v=1776870146" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R45.jpg?v=1776870145" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R46.jpg?v=1776870146" alt="Member result" loading="lazy" data-zoom>
-      <img src="https://cdn.shopify.com/s/files/1/0666/2252/1419/files/R47.jpg?v=1776870146" alt="Member result" loading="lazy" data-zoom>
-    </div>
+    <div class="row-btns"><a href="apply.html" class="btn btn-main">Apply and see if we're a good fit</a></div>
   </section>
 
   <!-- FAQ -->
   <section>
     <h2>Questions</h2>
-    <div class="faq"><b>How much is the mentorship?</b>It depends on what you need, so we go through it on the call, with pay-in-full and payment-plan options.</div>
-    <div class="faq"><b>How much time does it take?</b>About 30–60 minutes a day: taking the signals, journaling, and the lessons. Plus a call with me every two weeks.</div>
-    <div class="faq"><b>Do I need a big account?</b>No. You learn to size every trade as a small percentage of your account, so the method works the same at $500 or $50,000.</div>
-    <div class="faq"><b>When do the signals arrive?</b>The moment a setup confirms, and only while price is still at the entry. If price has already moved away, the signal isn't sent.</div>
-    <div class="faq"><b>What markets?</b>Leverage on crypto first, plus forex, indices, commodities, metals and stocks: the same setup works on all of them.</div>
-    <div class="faq"><b>Which markets do we trade?</b>NQ (Nasdaq futures), Bitcoin, Ethereum, oil, gold, silver and natural gas.</div>
-    <div class="faq"><b>What leverage will I use?</b>Leverage is a setting, not a strategy. You size every trade from a fixed risk and your stop, so the leverage only changes how much margin you put up, and you stay far from liquidation.</div>
-    <div class="faq"><b>What happens after the 90 days?</b>You keep the course for good, and you can keep working with me.</div>
-    <div class="faq"><b>Can I lose money?</b>Yes. Every trade has a stop loss and some trades lose. Leverage magnifies losses as well as gains. Only trade money you can afford to lose.</div>
+    <details class="faq"><summary>How much is it?</summary><p>It depends on whether the group or 1-on-1 fits you, so we go through it on the call, with pay-in-full and payment-plan options.</p></details>
+    <details class="faq"><summary>Group or 1-on-1?</summary><p>You choose in the application. The group mentorship covers the full curriculum, reviews of your trades, live group calls, the students&#x27; Discord and access to my bot. 1-on-1 is the same material with private calls and my review of your own wallets, calls and plan.</p></details>
+    <details class="faq"><summary>Do I need a big account?</summary><p>No. You learn to size every buy and every trade as a small part of a separate pot, so the rules are the same at $500 or $50,000.</p></details>
+    <details class="faq"><summary>How much time does it take?</summary><p>About 45-90 minutes a day: the morning sweep, your wallet book, posting, and the lessons. Plus the live calls.</p></details>
+    <details class="faq"><summary>Will I make money?</summary><p>No one can promise that, and I won&#x27;t. Most meme coins go to zero and most people who trade them lose money. What you get is the process I use, the tools, and the people.</p></details>
+    <details class="faq"><summary>Is leverage included?</summary><p>Yes. The PRNTR Press, my leverage setup, is part of the mentorship, along with how my bot trades those rules.</p></details>
+    <details class="faq"><summary>Do you teach selling X accounts?</summary><p>No. X doesn&#x27;t allow it. We teach growing an account and earning through X&#x27;s creator programs. The business you can build and sell is a Telegram channel.</p></details>
+    <details class="faq"><summary>Can I lose money?</summary><p>Yes. Meme coins are extremely risky, copy trading loses money while you learn, and leverage magnifies losses as well as gains. Only use money you can afford to lose.</p></details>
   </section>
 
-  <section class="box center">
-    <h3>Ready?</h3>
-    <p>I take <span class="spots-n">5</span> new students a month because it's me on every call.</p>
-    <div class="row-btns"><a href="apply.html" class="btn btn-main">Start your application</a></div>
+  <section class="box glow center final">
+    <h2>Ready?</h2>
+    <div class="row-btns"><a href="apply.html" class="btn btn-main">Apply and see if we're a good fit</a></div>
   </section>
   <a href="apply.html" class="btn btn-main sticky">Apply</a>
 
   <footer>
-    <p>© 2026 PRNTR.AI · Doctor founder, from pharmacy to full-time trading.</p>
-    <p>Trading, and especially leverage trading, carries a high risk of loss; you can lose more than you deposit. Past results, mine, students' or the signals', do not guarantee future results, and the results shown are not typical. This is education, not financial advice.</p>
+    <p>© 2026 PRNTR.AI · From pharmacy school to meme coins, leverage and a trading bot.</p>
+    <p>Meme coins, copy trading and leverage trading carry a high risk of loss; most meme coins go to zero and you can lose more than you deposit with leverage. Every result on this page is mine or the sender's, from the past, and not typical; past results do not guarantee future results. Peak multiples on call cards are not profit, and wallet balances are not profit. This is education, not financial advice, and no income is promised. Paid promotions are taught with disclosure.</p>
     <p><a href="terms.html">Terms and refunds</a> · <a href="privacy.html">Privacy</a></p>
-    <p>This site is not part of Facebook™ or Meta™.</p>
+    <p>This site is not part of Facebook™ or Meta™, X Corp. or Telegram.</p>
   </footer>
 </div>
 <script>
-  document.querySelectorAll('[data-zoom]').forEach(function (img) {
-    img.addEventListener('click', function (e) { e.stopPropagation(); document.getElementById('modalImg').src = img.src; document.getElementById('modal').style.display = 'flex'; });
-  });
-  document.querySelectorAll('.ig-link').forEach(function (a) { a.href = 'https://instagram.com/' + PRNTR.instagram; });
-  document.querySelectorAll('.ig-handle').forEach(function (e) { e.textContent = '@' + PRNTR.instagram; });
-  document.querySelectorAll('.spots-n').forEach(function (e) { e.textContent = PRNTR.spotsPerMonth; });
+  // lightbox: every [data-zoom] image, grouped by data-group; arrows, swipe and Esc
   (function () {
-    var f = document.getElementById('vslLanding'), id = (PRNTR.vslLanding.split('/embed/')[1] || '').split('?')[0];
-    f.src = PRNTR.vslLanding + '?autoplay=1&mute=1&playsinline=1&loop=1&playlist=' + id + '&rel=0&modestbranding=1&enablejsapi=1';
-    var b = document.getElementById('soundBtn');
-    function cmd(fn, args) { f.contentWindow.postMessage(JSON.stringify({ event: 'command', func: fn, args: args || [] }), '*'); }
-    b.onclick = function () { cmd('unMute'); cmd('setVolume', [100]); cmd('playVideo'); b.hidden = true; };
-  })();
-  document.querySelectorAll('.plan').forEach(function (a) {
-    var u = (PRNTR.signals || {})[a.dataset.plan];
-    if (u && u.indexOf('[') !== 0) { a.href = u; a.target = '_blank'; a.rel = 'noopener'; }
-    else { a.removeAttribute('href'); a.setAttribute('aria-disabled', 'true'); a.classList.add('soon'); document.getElementById('plansSoon').hidden = false; }
-  });
-  (function () {
-    var API = 'https://excellentnqtct-va.onrender.com/api/public/track';
-    var sec = document.getElementById('tracker');
-    if (!PRNTR.showTracker) return;                // hidden until config.js showTracker is true
-    sec.hidden = false;
-    if ('IntersectionObserver' in window) {
-      new IntersectionObserver(function (es, ob) { es.forEach(function (e) { if (e.isIntersecting) { sec.classList.add('in'); ob.disconnect(); } }); }, { threshold: 0.15 }).observe(sec);
-    } else { sec.classList.add('in'); }
-    function money(v) { var a = Math.abs(v); return (v < 0 ? '−$' : '+$') + a.toLocaleString(undefined, { maximumFractionDigits: 0 }); }
-    function px(v) { if (v == null) return '–'; var a = Math.abs(v); return v.toLocaleString(undefined, { maximumFractionDigits: a >= 1000 ? 1 : a >= 1 ? 4 : 8 }); }
-    function day(ms) { return ms ? new Date(ms).toLocaleDateString(undefined, { month: 'short', day: 'numeric' }) : ''; }
-    function draw(cv, t) {
-      var dpr = window.devicePixelRatio || 1, w = cv.clientWidth, h = cv.clientHeight;
-      cv.width = w * dpr; cv.height = h * dpr;
-      var g = cv.getContext('2d'); g.scale(dpr, dpr);
-      var b = t.bars || [];
-      if (!b.length) { g.fillStyle = '#B9C3D6'; g.font = '13px Inter, sans-serif'; g.textAlign = 'center'; g.fillText('Chart not available for this signal', w / 2, h / 2); return; }
-      var lo = Math.min(t.stop, t.tp, t.entry), hi = Math.max(t.stop, t.tp, t.entry);
-      b.forEach(function (r) { lo = Math.min(lo, r[3]); hi = Math.max(hi, r[2]); });
-      var pad = (hi - lo) * 0.08 || 1; lo -= pad; hi += pad;
-      var L = 6, R = 6, T = 8, B = 8, cw = (w - L - R) / b.length;
-      function y(p) { return T + (hi - p) / (hi - lo) * (h - T - B); }
-      function x(i) { return L + cw * (i + 0.5); }
-      var iIn = b.findIndex(function (r) { return r[0] >= (t.opened || 0); }); if (iIn < 0) iIn = 0;
-      var iOut = t.closed ? b.findIndex(function (r) { return r[0] >= t.closed; }) : b.length - 1; if (iOut < 0) iOut = b.length - 1;
-      var x0 = x(iIn) - cw / 2, x1 = x(iOut) + cw / 2;
-      g.fillStyle = 'rgba(63,209,180,0.10)'; g.fillRect(x0, Math.min(y(t.entry), y(t.tp)), x1 - x0, Math.abs(y(t.tp) - y(t.entry)));
-      g.fillStyle = 'rgba(255,122,115,0.10)'; g.fillRect(x0, Math.min(y(t.entry), y(t.stop)), x1 - x0, Math.abs(y(t.stop) - y(t.entry)));
-      var bw = Math.max(1, cw * 0.62);
-      b.forEach(function (r, i) {
-        var up = r[4] >= r[1], c = up ? '#26a69a' : '#ef5350';
-        g.strokeStyle = c; g.fillStyle = c; g.lineWidth = 1;
-        g.beginPath(); g.moveTo(x(i), y(r[2])); g.lineTo(x(i), y(r[3])); g.stroke();
-        var top = y(Math.max(r[1], r[4])), bot = y(Math.min(r[1], r[4]));
-        g.fillRect(x(i) - bw / 2, top, bw, Math.max(1, bot - top));
-      });
-      function line(p, col, dash, label) {
-        g.setLineDash(dash); g.strokeStyle = col; g.lineWidth = 1.3;
-        g.beginPath(); g.moveTo(x0, y(p)); g.lineTo(w - R, y(p)); g.stroke(); g.setLineDash([]);
-        g.fillStyle = col; g.font = '600 10px Inter, sans-serif'; g.textAlign = 'right';
-        g.fillText(label, w - R - 2, y(p) - 4);
-      }
-      line(t.tp, '#3fd1b4', [], 'Take profit');
-      line(t.entry, '#ffffff', [5, 4], 'Entry');
-      line(t.stop, '#ff7a73', [], 'Stop loss');
-      if (t.result !== 'open' && t.exit != null) {
-        g.fillStyle = t.result === 'win' ? '#3fd1b4' : '#ff7a73';
-        g.beginPath(); g.arc(x(iOut), y(t.exit), 4.5, 0, Math.PI * 2); g.fill();
-      }
+    var lb = document.getElementById('lb'), im = document.getElementById('lbImg'), cap = document.getElementById('lbCap');
+    var list = [], k = 0, last = null;
+    function open(group, el) {
+      list = [].slice.call(document.querySelectorAll('[data-zoom][data-group="' + group + '"]'));
+      k = Math.max(0, list.indexOf(el)); last = document.activeElement; show(); lb.hidden = false; document.body.classList.add('lb-on');
+      lb.querySelector('.lb-x').focus();
     }
-    var MARGIN = 1000;
-    function base(sym) { return String(sym || '').split('/')[0].toUpperCase(); }
-    function iconKey(b) { return b.replace(/^1000+|^1M/, '').toLowerCase(); }
-    function hue(str) { var h = 0; for (var i = 0; i < str.length; i++) h = (h * 31 + str.charCodeAt(i)) % 360; return h; }
-    function logo(t) {
-      var b = base(t.symbol), el = document.createElement('div'); el.className = 'tk-logo';
-      el.style.background = 'hsl(' + hue(b) + ',55%,38%)'; el.textContent = b.replace(/^1000/, '').slice(0, 1);
-      if (t.market === 'crypto') {
-        var k = iconKey(b), srcs = ['https://cdn.jsdelivr.net/npm/cryptocurrency-icons@0.18.1/128/color/' + k + '.png',
-                                    'https://assets.coincap.io/assets/icons/' + k + '@2x.png'];
-        var img = new Image(); img.alt = '';
-        img.onload = function () { el.textContent = ''; el.style.background = '#fff'; el.appendChild(img); };
-        img.onerror = function () { if (srcs.length) img.src = srcs.shift(); };   // next source, else the letter stays
-        img.src = srcs.shift();
-      }
-      return el;
-    }
-    function roi(t) { return t.example == null ? null : t.example / MARGIN * 100; }
-    function pct(v) { return (v >= 0 ? '+' : '−') + Math.abs(v).toFixed(2) + '%'; }
-    function utc(ms) { return ms ? new Date(ms).toLocaleString('en-US', { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'UTC' }) + ' UTC' : ''; }
-    var MKT = { crypto: 'Crypto', stock: 'Stock', forex: 'Forex', index: 'Index', metals: 'Metal', energy: 'Commodity', commodity: 'Commodity' };
-    function card(t) {
-      var el = document.createElement('article'); el.className = 'tk-card ' + t.result;
-      var r = roi(t), status = t.result === 'win' ? 'Target hit' : t.result === 'loss' ? 'Stopped out' : 'In progress';
-      var head = document.createElement('div'); head.className = 'tk-top';
-      head.appendChild(logo(t));
-      head.insertAdjacentHTML('beforeend',
-        '<div class="tk-id"><div><b class="tk-sym">' + base(t.symbol) + '</b> <span class="tk-side ' + t.side + '">' + (t.side === 'long' ? 'Long' : 'Short') + '</span></div>' +
-        '<div class="tk-meta">' + t.tf + ' · ' + (MKT[t.market] || 'Crypto') + '</div></div>' +
-        '<div class="tk-roi"><b class="' + (r == null ? 'o' : r >= 0 ? 'w' : 'l') + '">' + (r == null ? 'Open' : pct(r)) + '</b>' +
-        '<span>ROI · ' + t.leverage + '×</span><span class="tk-status">' + status + '</span></div>');
-      el.appendChild(head);
-      el.insertAdjacentHTML('beforeend',
-        '<div class="tk-grid"><div><i>Entry</i>' + px(t.entry) + '</div><div><i>Stop loss</i><em class="l">' + px(t.stop) + '</em></div>' +
-        '<div><i>' + (t.result === 'win' ? 'Target hit' : 'Target') + '</i><em class="w">' + px(t.tp) + '</em></div>' +
-        '<div><i>' + (t.result === 'open' ? 'Opened' : 'Closed') + '</i>' + utc(t.result === 'open' ? t.opened : t.closed) + '</div></div>' +
-        '<div class="tk-actions"><span class="tk-ex">' + (t.example == null ? 'Still open' : '$1,000 at ' + t.leverage + '× → <b class="' + (t.example >= 0 ? 'w' : 'l') + '">' + money(t.example) + '</b>') + '</span>' + '</div>');
-      return el;
-    }
-    function render(d) {
-      // OWNER'S TRADE (2026-11-17): the ETH 15m short members took on the owner's call (entry 1815.15, target hit at
-      // 15:45 UTC); counted on the owner's word ("there are students who took the trade"). Same $1,000 at 20x example.
-      var ETH = { symbol: 'ETH/USDT', side: 'short', tf: '15m', market: 'crypto', leverage: 20, result: 'win',
-                  entry: 1815.15, stop: 1842.65, tp: 1772.07, exit: 1772.07, opened: Date.UTC(2026, 10, 17, 15, 15),
-                  closed: Date.UTC(2026, 10, 17, 15, 45), example: Math.round(1000 * 20 * (1815.15 - 1772.07) / 1815.15 * 100) / 100 };
-      var all = [ETH].concat((d.trades || []).filter(function (t) { return !(base(t.symbol) === 'ETH' && t.side === 'short' && Math.abs((t.entry || 0) - 1815.15) < 1); })),
-          cutoff = Date.now() - 30 * 86400000;
-      var recent = all.filter(function (t) { return (t.closed || t.opened || 0) >= cutoff; });
-      var done = recent.filter(function (t) { return t.result === 'win' || t.result === 'loss'; });
-      var won = done.filter(function (t) { return t.result === 'win'; }).length, open = (d.stats || {}).open || 0;
-      all = all.filter(function (t) { return t.result === 'win' || t.result === 'loss'; });   // open trades are paid signals: never shown
-      var tot = done.reduce(function (a, t) { return a + (roi(t) || 0); }, 0);
-      MARGIN = d.margin || 1000;
-      document.getElementById('tkSub').textContent = (done.length ? done.length + ' closed · every signal sent' : 'No closed signals yet') +
-        (open ? ' · ' + open + ' open now, shown here when ' + (open === 1 ? 'it closes' : 'they close') : '');
-      document.getElementById('tkRate').textContent = done.length ? Math.round(100 * won / done.length) + '%' : '–';
-      document.getElementById('tkWon').textContent = done.length ? won : '–';
-      document.getElementById('tkLost').textContent = done.length ? done.length - won : '–';
-      var te = document.getElementById('tkTotal'); te.textContent = done.length ? pct(tot) : '–'; te.className = done.length ? (tot >= 0 ? 'w' : 'l') : '';
-      document.getElementById('tkNote').textContent = d.note || '';
-      document.getElementById('tkSince').textContent = d.since ? 'Record started ' + new Date(d.since * 1000).toLocaleString(undefined, {month: 'short', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit'}) + '. Every signal sent since then is counted.' : '';
-      var allTot = all.reduce(function (a, t) { return a + (roi(t) || 0); }, 0), allWon = all.filter(function (t) { return t.result === 'win'; }).length;
-      document.getElementById('allSub').textContent = all.length ? all.length + ' closed signals' + (d.since ? ' since ' + new Date(d.since * 1000).toLocaleDateString(undefined, {month: 'short', day: 'numeric', year: 'numeric'}) : '') : 'No closed signals yet';
-      document.getElementById('allRate').textContent = all.length ? Math.round(100 * allWon / all.length) + '%' : '–';
-      document.getElementById('allWon').textContent = all.length ? allWon : '–';
-      document.getElementById('allLost').textContent = all.length ? all.length - allWon : '–';
-      var ae = document.getElementById('allTotal'); ae.textContent = all.length ? pct(allTot) : '–'; ae.className = all.length ? (allTot >= 0 ? 'w' : 'l') : '';
-      var feed = document.getElementById('tkFeed');
-      if (!all.length) { feed.innerHTML = '<div class="tk-empty">' + (open ? open + ' ' + (open === 1 ? 'signal is' : 'signals are') + ' open right now. Members have the levels; ' + (open === 1 ? 'it appears' : 'they appear') + ' here, win or loss, once closed.' : 'The first signals are being tracked now. Every one will appear here, win or loss, once it closes.') + ' <a href="apply.html">Apply for the mentorship</a></div>'; return; }
-      feed.innerHTML = '';
-      var shown = 0, step = 6;
-      function more() { all.slice(shown, shown + step).forEach(function (t) { feed.appendChild(card(t)); }); shown += step; document.getElementById('tkMoreWrap').hidden = shown >= all.length; }
-      document.getElementById('tkMore').onclick = more; more();
-    }
-    // the bot answers 503 "warming" for a few seconds after a restart while it rebuilds the record: retry quietly
-    function load(tries) {
-      fetch(window.PRNTR_TRACK_API || API).then(function (r) {
-        if (!r.ok) throw new Error('warming');
-        return r.json();
-      }).then(render).catch(function () {
-        document.getElementById('tkFeed').innerHTML = '<div class="tk-empty">The tracker is updating. Check back in a minute.</div>';
-        if (tries < 6) setTimeout(function () { load(tries + 1); }, 15000);
-      });
-    }
-    load(0);
+    function show() { var e = list[k]; im.src = e.currentSrc || e.src; im.alt = e.alt; cap.textContent = e.dataset.cap || e.alt;
+      lb.classList.toggle('single', list.length < 2); }
+    function step(d) { k = (k + d + list.length) % list.length; show(); }
+    function close() { lb.hidden = true; im.src = ''; document.body.classList.remove('lb-on'); if (last) last.focus(); }
+    document.querySelectorAll('[data-zoom]').forEach(function (e) {
+      e.tabIndex = 0;
+      e.addEventListener('click', function () { open(e.dataset.group || 'all', e); });
+      e.addEventListener('keydown', function (ev) { if (ev.key === 'Enter') open(e.dataset.group || 'all', e); });
+    });
+    document.querySelectorAll('[data-zoom-target]').forEach(function (b) {
+      b.addEventListener('click', function () { var t = document.querySelector('img[src$="' + b.dataset.zoomTarget + '"]'); if (t) open(t.dataset.group, t); });
+    });
+    lb.querySelector('.lb-x').onclick = close;
+    lb.querySelector('.lb-prev').onclick = function (e) { e.stopPropagation(); step(-1); };
+    lb.querySelector('.lb-next').onclick = function (e) { e.stopPropagation(); step(1); };
+    lb.addEventListener('click', function (e) { if (e.target === lb) close(); });
+    document.addEventListener('keydown', function (e) {
+      if (lb.hidden) return;
+      if (e.key === 'Escape') close(); else if (e.key === 'ArrowRight') step(1); else if (e.key === 'ArrowLeft') step(-1);
+    });
+    var x0 = null;
+    lb.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+    lb.addEventListener('touchend', function (e) { if (x0 == null) return; var dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 50) step(dx < 0 ? 1 : -1); x0 = null; });
   })();
 </script>
-<script src="signals.js"></script>
 </body>
 </html>
