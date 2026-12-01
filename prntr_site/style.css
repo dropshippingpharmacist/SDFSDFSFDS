@@ -311,3 +311,4 @@ body.lb-on { overflow: hidden; }
 .micro { text-align: center; font-size: 0.78rem; color: var(--mute); margin-top: 0.5rem; }
 .faq-proof { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 0.6rem; }
 .faq-proof img { height: 120px; width: auto; max-width: 46%; object-fit: cover; object-position: top; border-radius: 10px; border: 1px solid var(--line); cursor: zoom-in; }
+.wall.one { grid-template-columns: minmax(0, 520px); justify-content: center; }
