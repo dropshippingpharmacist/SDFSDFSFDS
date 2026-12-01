@@ -73,7 +73,7 @@ Every program checkout asks the buyer to type their full legal name to sign the 
 
 | Product (hidden, link-only) | Id | Plans |
 |---|---|---|
-| PRNTR 1-on-1 Mentorship (90 days) | prod_hj7tEFYpRMh59 | $2,997 plan_vjcaQPnt6QhXy · 2×$1,597 plan_mnFXkM79at3WF · 3×$1,097 plan_yboVpKOkPQl5H |
+| PRNTR 1-on-1 Mentorship | prod_hj7tEFYpRMh59 | (2026-12-01) 3 months $10,000 plan_MvYYyB1dSDFrC or 3×$3,700 plan_Xo9WfAf773XTp · 12 months $20,000 plan_Mf06mxAxn3QT2 or 12×$1,850 plan_EJnMkSZDQKyz4. Old $2,997 plans archived |
 | PRNTR Group Mentorship | prod_TbE9DOrAk1Yni | (2026-12-01) 2 months $5,000 plan_GeF5PzofNeQYv or 2×$2,750 plan_fre5D5fXSoeg6 · 6 months $10,000 plan_Fa3rSmZepSYgK or 6×$1,850 plan_Pu1smzlf9kpOW. Old $1,997 plans archived |
 | PRNTR Course | prod_LMiXeRqOtkHZc | $997 plan_aavYuuldKpAHf · 2×$547 plan_kuML1BzRcltD7 |
 | PRNTR Signals | prod_aYHeN67sVN6Yl | $199/month plan_qZhOsWsXKotvW |

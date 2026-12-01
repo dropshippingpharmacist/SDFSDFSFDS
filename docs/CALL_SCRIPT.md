@@ -18,7 +18,8 @@ and let them decide. If you can't, you say so. That honesty is what makes people
 
 | Offer | Pay in full | 2 payments | 3 payments |
 |---|---|---|---|
-| 1-on-1, 90 days | $2,997 `plan_vjcaQPnt6QhXy` | 2 × $1,597 `plan_mnFXkM79at3WF` | 3 × $1,097 `plan_yboVpKOkPQl5H` |
+| 1-on-1, 3 months | $10,000 `plan_MvYYyB1dSDFrC` | 3 × $3,700 `plan_Xo9WfAf773XTp` | — |
+| 1-on-1, 12 months | $20,000 `plan_Mf06mxAxn3QT2` | 12 × $1,850 `plan_EJnMkSZDQKyz4` | — |
 | Group, 2 months | $5,000 `plan_GeF5PzofNeQYv` | 2 × $2,750 `plan_fre5D5fXSoeg6` | — |
 | Group, 6 months | $10,000 `plan_Fa3rSmZepSYgK` | 6 × $1,850 `plan_Pu1smzlf9kpOW` | — |
 | Course | $997 `plan_aavYuuldKpAHf` | 2 × $547 `plan_kuML1BzRcltD7` | |
@@ -88,7 +89,7 @@ Whatever they say, deal with it **now**, not after the price:
 
 > *"OK. Based on everything you said, here's what I'd do with you.*
 >
-> *It's 90 days 1-on-1 with me. We get on a call every two weeks, six calls, and we go through your actual trades.
+> *It's 1-on-1 with me, 3 months or the full year. We get on calls and go through your actual trades, I show you what to front-run and when.
 > You can message me in between. You get the full PRNTR course: the memecoin side (security, the rug check, judging
 > wallets, the profit ladder) and the leverage side (position size, the checklist, risk rules, paying yourself).
 > And you get every signal my bot sends for the 90 days, so you see the system work in real time while you learn it.*
@@ -105,16 +106,16 @@ Screen-share if it helps: the bot's public track record (losing trades included)
 
 ## 6. The price — start at their tier, step down only on a "no"
 
-> *"The 1-on-1 is $2,997, or you can split it into two payments of $1,597 or three of $1,097. Which works better
-> for you?"*
+> *"The 1-on-1 is $10,000 for 3 months, or three payments of $3,700. The full year is $20,000, or twelve payments
+> of $1,850. Which works better for you?"*
 
 Then **stop talking**. Let the silence sit.
 
 **The downsell ladder** — only when they genuinely can't do the level above, one step at a time:
 
-1. **Group, $1,997** (2 × $1,097 / 3 × $747):
-   > *"If the 1-on-1 isn't doable right now, there's the group mentorship. Same course, same signals, same 90 days,
-   > but the calls are group calls with me instead of 1-on-1. That's $1,997, or split in two or three."*
+1. **Group: 2 months $5,000 (2 × $2,750) · 6 months $10,000 (6 × $1,850):**
+   > *"If the 1-on-1 isn't doable right now, there's the group mentorship. Same course, same signals, same bot,
+   > but the calls are group calls with me instead of 1-on-1. That's $5,000 for 2 months or $10,000 for 6 months, and both can be split."*
 2. **Course, $997** (2 × $547):
    > *"The other option is the course on its own, $997. No calls and no signals, but it's the full system at your own
    > pace, and you can move up later."*
