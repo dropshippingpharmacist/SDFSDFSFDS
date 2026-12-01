@@ -1,6 +1,6 @@
 /* PRNTR.AI — the only file to edit when a link changes. */
 window.PRNTR = {
-  calendly: "https://calendly.com/milesjpetersen/mentorship-call",     // the closer's 45-min call event (Miles, owner 2026-11-19)
+  calendly: "https://calendly.com/veritymonitor/veritymonitor-demo",     // owner's own call event (PRNTR Mentorship Call, 2026-12-01)
   // Whop checkout (owner 2026-11-15; owner 2026-11-17: every tier is listed with its checkout link on index.html#pricing):
   //   NEW PRICES (owner 2026-11-19; the bot made these plans in Whop, see /api/public/plans):
   //   1-on-1 $4,997 plan_wwwM0nv4YmXiP (2x$2,647 plan_05qKhVMoSEXPL, 3x$1,797 plan_ZD7oCYBJBkeEg)
