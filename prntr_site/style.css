@@ -254,6 +254,11 @@ ul.check.cols { display: grid; grid-template-columns: 1fr; gap: 0 1rem; }
 @media (min-width: 700px) { .wall.pnl { grid-template-columns: repeat(3, 1fr); } }
 .wall.wallets { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
 .wall.net { grid-template-columns: 1fr 1fr; }
+.wall.tst { grid-template-columns: 1fr 1fr; }
+@media (min-width: 700px) { .wall.tst { grid-template-columns: repeat(3, 1fr); } }
+.wall.tst .shot img { max-height: 360px; object-fit: cover; object-position: top; }
+.wall.stack { grid-template-columns: repeat(2, minmax(0, 220px)); justify-content: center; }
+.wall.stack .shot img { aspect-ratio: auto; }
 @media (min-width: 700px) { .wall.net { grid-template-columns: repeat(3, 1fr); } }
 .shot { margin: 0; background: var(--card); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; }
 .shot img { width: 100%; height: auto; display: block; background: #0b0b16; }
@@ -295,3 +300,14 @@ ul.check.cols { display: grid; grid-template-columns: 1fr; gap: 0 1rem; }
 .lb.single .lb-nav { display: none; }
 body.lb-on { overflow: hidden; }
 .ch-shots:has(img.wide) { flex-direction: column; overflow: visible; }
+
+/* trust strip, who-am-I, micro-copy, objection proof (testimonials pass) */
+.trust { display: flex; align-items: center; gap: 0.9rem; flex-wrap: wrap; justify-content: center; margin: 0 0 0.8rem; }
+.trust-face { width: 76px; height: 76px; border-radius: 50%; object-fit: cover; object-position: 50% 18%; border: 2px solid var(--cyan); cursor: zoom-in; flex: none; }
+.trust-chips { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; justify-content: center; flex: 1 1 220px; }
+.trust-chips li a { display: inline-block; padding: 0.3rem 0.7rem; border-radius: 999px; border: 1px solid var(--line); background: rgba(42,171,227,0.08); color: #E7ECF5; font-size: 0.8rem; font-weight: 700; }
+.trust-final { margin-bottom: 0.4rem; }
+.whoami p { margin-top: 0.6rem; line-height: 1.6; }
+.micro { text-align: center; font-size: 0.78rem; color: var(--mute); margin-top: 0.5rem; }
+.faq-proof { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 0.6rem; }
+.faq-proof img { height: 120px; width: auto; max-width: 46%; object-fit: cover; object-position: top; border-radius: 10px; border: 1px solid var(--line); cursor: zoom-in; }
