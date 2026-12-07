@@ -312,3 +312,19 @@ body.lb-on { overflow: hidden; }
 .faq-proof { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 0.6rem; }
 .faq-proof img { height: 120px; width: auto; max-width: 46%; object-fit: cover; object-position: top; border-radius: 10px; border: 1px solid var(--line); cursor: zoom-in; }
 .wall.one { grid-template-columns: minmax(0, 520px); justify-content: center; }
+/* PRNTR Signals tiers (index.html#pricing, owner 2026-12-07) */
+.tier-grid { display: grid; grid-template-columns: 1fr; gap: 1rem; margin-top: 1rem; }
+@media (min-width: 720px) { .tier-grid { grid-template-columns: repeat(3, 1fr); gap: 0.8rem; } }
+.sig-tier { position: relative; text-align: center; display: flex; flex-direction: column; gap: 0.4rem; padding: 1.4rem 1.1rem 1.2rem; }
+.sig-tier h3 { margin: 0; font-size: 1.05rem; }
+.sig-tier .amt { font-size: 2.2rem; font-weight: 900; line-height: 1.1; }
+.sig-tier .amt span { font-size: 0.85rem; font-weight: 600; color: var(--mute); }
+.sig-tier .sig-perks { flex: 1; align-content: start; font-size: 0.9rem; margin: 0.4rem 0 0.6rem; }
+.sig-tier .btn { text-align: center; width: 100%; }
+.sig-tier [data-sig][hidden], .sig-tier .sig-opt[hidden], .sig-tier .sig-more[hidden], .sig-tier .sig-soon[hidden] { display: none; }
+.sig-tier .sig-more { margin-top: 0.5rem; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.4rem; line-height: 1.3; }
+.sig-tier .sig-more .sig-opt + .sig-opt::before { content: none; }
+.sig-tier .sig-more a { display: inline-block; border: 1px solid var(--line); border-radius: 40px; padding: 0.35rem 0.8rem; font-size: 0.85rem; }
+.sig-tier .sig-more a:hover, .sig-tier .sig-more a:focus-visible { border-color: var(--cyan); }
+.sig-tier .sig-soon { text-align: center; color: var(--mute); font-size: 0.85rem; margin: 0; }
+.sig-tier .badge { align-self: center; margin: -0.5rem 0 0.2rem; white-space: nowrap; background: var(--grad-1); color: var(--ink); font-weight: 800; font-size: 0.72rem; letter-spacing: .05em; padding: 0.25rem 0.8rem; border-radius: 40px; }

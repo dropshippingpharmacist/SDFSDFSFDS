@@ -12,7 +12,7 @@ window.PRNTR = {
   applyEndpoint: "https://excellentnqtct-va.onrender.com/api/apply",    // every application is kept by the bot (see /pipeline)
   eventEndpoint: "https://excellentnqtct-va.onrender.com/api/event",    // "call booked" (stops the book-your-call reminders)
   formEndpoint: "",                                                      // optional extra copy: Formspree / Make / Zapier webhook
-  signalsPlans: {},                                                      // signals Whop plan ids by key (signals.js): normally made by the bot in Whop; set here to override, e.g. { signals_month_147: "plan_..." }
+  signalsPlans: {},                                                      // signals Whop plan ids by key (signals.js): normally made by the bot in Whop; set here to override, e.g. { sig_cs_month_8999: "plan_..." }
   signalsDownsell: "https://whop.com/checkout/plan_qZhOsWsXKotvW",      // $199/month signals (Whop): on index.html#pricing with the course and the mentorship (owner 2026-11-24)
   instagram: "dropshippingpharmacist",                                  // without the @
   discord: "",                                                           // the free Discord is closed (owner 2026-11-28)

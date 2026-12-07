@@ -1,34 +1,36 @@
-/* PRNTR Signals: the price ladder and the Whop checkout pop-up (Whop Elements), shared by index.html and the DM
-   trade-plan page. Owner 2026-11-28: $147/month is the best value; every shorter plan costs more per day.
-   Any element with data-sig="<plan key>" opens the checkout for that plan. Plan ids come from
-   PRNTR.signalsPlans (config.js, wins) or the bot's /api/public/plans (it makes them in Whop). A plan that doesn't
-   exist yet is hidden; until the $147 monthly exists, the monthly button sells the existing $199 plan at $199. */
+/* PRNTR Signals: the three tiers and the Whop checkout pop-up (Whop Elements), used by index.html#pricing.
+   Owner 2026-12-07: Crypto $49.99 / Crypto + Stocks $89.99 / Crypto + Stocks + Forex $129 a month, or by the
+   2 weeks or the week (each shorter plan costs more per day). Any element with data-sig="<plan key>" opens the
+   checkout for that plan. Plan ids come from PRNTR.signalsPlans (config.js, wins) or the bot's /api/public/plans
+   (it makes them in Whop). A button whose plan doesn't exist yet is hidden. Older plans (the $147 ladder, $199)
+   are no longer shown; members who have them keep them. */
 (function () {
   var LADDER = {
-    signals_month_147: { price: 147, label: '$147 / month' },
-    signals_2wk_89:    { price: 89,  label: '$89 every 2 weeks' },
-    signals_week_49:   { price: 49,  label: '$49 / week' },
-    signals_day_14:    { price: 14,  label: '$14 · 1 day' },
-    signals_3mo_397:   { price: 397, label: '$397 / 3 months' },
-    signals_year_1297: { price: 1297, label: '$1,297 / year' }
+    sig_crypto_month_4999: { label: 'Crypto · $49.99 / month' },
+    sig_crypto_2wk_2999:   { label: 'Crypto · $29.99 / 2 weeks' },
+    sig_crypto_week_1799:  { label: 'Crypto · $17.99 / week' },
+    sig_cs_month_8999:     { label: 'Crypto + Stocks · $89.99 / month' },
+    sig_cs_2wk_5399:       { label: 'Crypto + Stocks · $53.99 / 2 weeks' },
+    sig_cs_week_3199:      { label: 'Crypto + Stocks · $31.99 / week' },
+    sig_all_month_129:     { label: 'Crypto + Stocks + Forex · $129 / month' },
+    sig_all_2wk_7799:      { label: 'Crypto + Stocks + Forex · $77.99 / 2 weeks' },
+    sig_all_week_4599:     { label: 'Crypto + Stocks + Forex · $45.99 / week' }
   };
-  var OLD_MONTH = 'plan_qZhOsWsXKotvW';                    // the existing $199/month plan
   var buttons = [].slice.call(document.querySelectorAll('[data-sig]'));
   if (!buttons.length) return;
   var plans = {}, own = (window.PRNTR && PRNTR.signalsPlans) || {};
 
   function apply() {
     buttons.forEach(function (b) {
-      var k = b.getAttribute('data-sig');
-      if (!plans[k] && k === 'signals_month_147') {        // fallback: sell the $199 plan, at $199
-        plans[k] = OLD_MONTH; LADDER[k] = { price: 199, label: '$199 / month' };
-        [].forEach.call(document.querySelectorAll('.sigPrice'), function (s) { s.textContent = '$199'; });
-      }
       var li = b.closest('.sig-opt') || b;
-      li.hidden = !plans[k];
+      li.hidden = !plans[b.getAttribute('data-sig')];
     });
     [].forEach.call(document.querySelectorAll('.sig-more'), function (m) {
       m.hidden = !m.querySelector('.sig-opt:not([hidden])');
+    });
+    [].forEach.call(document.querySelectorAll('.sig-tier'), function (c) {      // no plan on this card yet
+      var soon = c.querySelector('.sig-soon');
+      if (soon) soon.hidden = !!c.querySelector('[data-sig]:not([hidden]), .sig-opt:not([hidden])');
     });
   }
   Object.keys(own).forEach(function (k) { if (own[k]) plans[k] = String(own[k]).trim(); });
