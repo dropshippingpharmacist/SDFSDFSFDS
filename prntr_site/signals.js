@@ -1,5 +1,5 @@
 /* PRNTR Signals: the three tiers and the Whop checkout pop-up (Whop Elements), used by index.html#pricing.
-   Owner 2026-12-07: Crypto $49.99 / Crypto + Stocks $89.99 / Crypto + Stocks + Forex $129 a month, or by the
+   Owner 2026-12-07: Crypto $49.99 / Crypto + Stocks $89.99 / All Markets $129 a month, or by the
    2 weeks or the week (each shorter plan costs more per day). Any element with data-sig="<plan key>" opens the
    checkout for that plan. Plan ids come from PRNTR.signalsPlans (config.js, wins) or the bot's /api/public/plans
    (it makes them in Whop). A button whose plan doesn't exist yet is hidden. Older plans (the $147 ladder, $199)
@@ -12,9 +12,9 @@
     sig_cs_month_8999:     { label: 'Crypto + Stocks · $89.99 / month' },
     sig_cs_2wk_5399:       { label: 'Crypto + Stocks · $53.99 / 2 weeks' },
     sig_cs_week_3199:      { label: 'Crypto + Stocks · $31.99 / week' },
-    sig_all_month_129:     { label: 'Crypto + Stocks + Forex · $129 / month' },
-    sig_all_2wk_7799:      { label: 'Crypto + Stocks + Forex · $77.99 / 2 weeks' },
-    sig_all_week_4599:     { label: 'Crypto + Stocks + Forex · $45.99 / week' }
+    sig_all_month_129:     { label: 'All Markets · $129 / month' },
+    sig_all_2wk_7799:      { label: 'All Markets · $77.99 / 2 weeks' },
+    sig_all_week_4599:     { label: 'All Markets · $45.99 / week' }
   };
   var buttons = [].slice.call(document.querySelectorAll('[data-sig]'));
   if (!buttons.length) return;
@@ -49,10 +49,10 @@
     'display:none;align-items:flex-start;justify-content:center;overflow-y:auto;padding:max(16px,env(safe-area-inset-top)) 12px 24px';
   modal.innerHTML =
     '<div role="dialog" aria-modal="true" aria-label="Checkout" style="position:relative;width:100%;max-width:520px;background:#fff;' +
-    'border-radius:20px;padding:44px 12px 12px;margin:auto 0;box-shadow:0 20px 60px rgba(0,0,0,.5)">' +
+    'border-radius:20px;padding:56px 12px 12px;margin:auto 0;box-shadow:0 20px 60px rgba(0,0,0,.5)">' +
     '<button type="button" id="whopClose" aria-label="Close checkout" style="position:absolute;top:8px;right:10px;border:0;' +
     'background:#eef0f4;color:#111;width:34px;height:34px;border-radius:50%;font-size:20px;line-height:1;cursor:pointer">×</button>' +
-    '<div id="whopTitle" style="position:absolute;top:14px;left:16px;font:700 14px system-ui,sans-serif;color:#111"></div>' +
+    '<div id="whopTitle" style="position:absolute;top:10px;left:16px;right:54px;min-height:34px;display:flex;align-items:center;font:700 14px/1.25 system-ui,sans-serif;color:#111;overflow-wrap:anywhere"></div>' +
     '<div id="whopCheckout" style="min-height:420px"></div>' +
     '<p id="whopFallback" hidden style="font:14px system-ui,sans-serif;color:#333;text-align:center;margin:12px 0 4px">' +
     'Checkout didn\'t load. <a id="whopFallbackLink" href="#" target="_blank" rel="noopener">Open it on Whop</a></p></div>';

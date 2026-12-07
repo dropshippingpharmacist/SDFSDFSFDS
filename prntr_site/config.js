@@ -15,6 +15,8 @@ window.PRNTR = {
   signalsPlans: {},                                                      // signals Whop plan ids by key (signals.js): normally made by the bot in Whop; set here to override, e.g. { sig_cs_month_8999: "plan_..." }
   signalsDownsell: "https://whop.com/checkout/plan_qZhOsWsXKotvW",      // $199/month signals (Whop): on index.html#pricing with the course and the mentorship (owner 2026-11-24)
   instagram: "dropshippingpharmacist",                                  // without the @
+  youtube: "DrMarcusBright",                                            // YouTube handle without the @ (youtube.com/@DrMarcusBright)
+  tiktok: "",                                                            // TikTok handle without the @: the TikTok link shows on index.html only when this is set
   discord: "",                                                           // the free Discord is closed (owner 2026-11-28)
   vslLanding: "https://www.youtube.com/embed/dkllBVYwXZA",              // replace with the 5-8 min "apply" video when recorded
   vslBooked: "",                                                         // the 10-15 min "before our call" video
