@@ -1,4 +1,4 @@
-/* PRNTR Signals: the three tiers and the Whop checkout pop-up (Whop Elements), used by index.html#pricing.
+/* PRNTR Signals: the three tiers (the first one market of your choice, owner 2026-12-08) and the Whop checkout pop-up (Whop Elements), used by index.html#pricing.
    Owner 2026-12-07: Crypto $49.99 / Crypto + Stocks $89.99 / All Markets $129 a month, or by the
    2 weeks or the week (each shorter plan costs more per day). Any element with data-sig="<plan key>" opens the
    checkout for that plan. Plan ids come from PRNTR.signalsPlans (config.js, wins) or the bot's /api/public/plans
@@ -16,11 +16,48 @@
     sig_all_2wk_7799:      { label: 'All Markets · $77.99 / 2 weeks' },
     sig_all_week_4599:     { label: 'All Markets · $45.99 / week' }
   };
+  // owner 2026-12-08: the first card is one market of the buyer's choice, all at the Crypto prices. A market shows in
+  // the picker only once the bot has made its plans (on that market's own Whop product, so the Discord role matches).
+  var MKTS = { crypto: 'Crypto', stocks: 'Stocks', indices: 'Indices', metals: 'Metals', commodities: 'Commodities' };
+  var TERMS = { month: ['$49.99 / month', '4999'], '2wk': ['$29.99 / 2 weeks', '2999'], week: ['$17.99 / week', '1799'] };
+  Object.keys(MKTS).forEach(function (m) {
+    if (m === 'crypto') return;
+    Object.keys(TERMS).forEach(function (t) {
+      LADDER['sig_' + m + '_' + t + '_' + TERMS[t][1]] = { label: MKTS[m] + ' · ' + TERMS[t][0] };
+    });
+  });
   var buttons = [].slice.call(document.querySelectorAll('[data-sig]'));
   if (!buttons.length) return;
   var plans = {}, own = (window.PRNTR && PRNTR.signalsPlans) || {};
 
+  var card = document.getElementById('oneMarket');
+  function pickMarket(m) {
+    if (!card) return;
+    [].forEach.call(card.querySelectorAll('[data-sig]'), function (b) {
+      b.setAttribute('data-sig', b.getAttribute('data-sig').replace(/^sig_[a-z]+_/, 'sig_' + m + '_'));
+    });
+    [].forEach.call(card.querySelectorAll('[data-mkt]'), function (b) {
+      b.setAttribute('aria-checked', String(b.getAttribute('data-mkt') === m));
+    });
+    [].forEach.call(card.querySelectorAll('[data-ch]'), function (li) {
+      var on = li.getAttribute('data-ch') === m, lock = li.querySelector('i');
+      li.className = on ? 'on' : 'off';
+      if (on && lock) lock.remove();
+      if (!on && !lock) li.insertAdjacentHTML('beforeend', '<i aria-label="not included">locked</i>');
+    });
+    card.querySelector('[data-mkt-name]').textContent = MKTS[m];
+    card.querySelector('[data-mkt-perk]').textContent = MKTS[m] + ' signals';
+    apply();
+  }
   function apply() {
+    if (card) {                                                   // the market picker: only markets on sale
+      var live = 0;
+      [].forEach.call(card.querySelectorAll('[data-mkt]'), function (b) {
+        var ok = b.getAttribute('data-mkt') === 'crypto' || !!plans['sig_' + b.getAttribute('data-mkt') + '_month_4999'];
+        b.hidden = !ok; live += ok ? 1 : 0;
+      });
+      card.querySelector('.mkt-pick').hidden = live < 2;
+    }
     buttons.forEach(function (b) {
       var li = b.closest('.sig-opt') || b;
       li.hidden = !plans[b.getAttribute('data-sig')];
@@ -94,6 +131,9 @@
       } catch (err) { clearTimeout(timer); fallback(plan); }
     }, plan);
   }
+  if (card) [].forEach.call(card.querySelectorAll('[data-mkt]'), function (b) {
+    b.addEventListener('click', function () { pickMarket(b.getAttribute('data-mkt')); });
+  });
   buttons.forEach(function (b) {
     b.addEventListener('click', function (e) { e.preventDefault(); open(b.getAttribute('data-sig')); });
   });

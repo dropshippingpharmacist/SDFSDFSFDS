@@ -115,20 +115,27 @@
       <p class="nt">A setup is not a promise. Some signals lose, results are never guaranteed and you can lose money. Signals are education, not financial advice: you decide and place your own trades.</p>
     </div>
 
-    <!-- PRNTR SIGNALS: three tiers (owner 2026-12-07); signals.js opens the Whop checkout for each data-sig plan -->
+    <!-- PRNTR SIGNALS: three tiers (owner 2026-12-07); the first card is one market of your choice at $49.99 (owner 2026-12-08); signals.js opens the Whop checkout for each data-sig plan -->
     <div id="pricing">
     <h3 class="center tiers-h">Pick your markets</h3>
     <div class="tier-grid">
-      <div class="box sig-tier">
-        <h3>Crypto</h3>
+      <div class="box sig-tier" id="oneMarket">
+        <h3 data-mkt-name>Crypto</h3>
+        <div class="mkt-pick" role="radiogroup" aria-label="Pick your market" hidden>
+          <button type="button" role="radio" aria-checked="true" data-mkt="crypto">Crypto</button>
+          <button type="button" role="radio" aria-checked="false" data-mkt="stocks" hidden>Stocks</button>
+          <button type="button" role="radio" aria-checked="false" data-mkt="indices" hidden>Indices</button>
+          <button type="button" role="radio" aria-checked="false" data-mkt="metals" hidden>Metals</button>
+          <button type="button" role="radio" aria-checked="false" data-mkt="commodities" hidden>Commodities</button>
+        </div>
         <div class="amt">$49.99 <span>/ month</span></div>
         <ul class="sig-perks">
-          <li><b>Crypto signals</b></li>
+          <li><b data-mkt-perk>Crypto signals</b></li>
           <li>Discord access with the entry, the stop loss and the take profits for every signal</li>
           <li>The bot scans the markets 24/7, so you don't have to</li>
           <li>Renews monthly · cancel any time</li>
         </ul>
-        <div class="chans"><span class="chans-h">Your Discord channels</span><ul><li class="on"><span>#crypto</span></li><li class="off"><span>#stocks</span><i aria-label="not included">locked</i></li><li class="off"><span>#indices</span><i aria-label="not included">locked</i></li><li class="off"><span>#metals</span><i aria-label="not included">locked</i></li><li class="off"><span>#energy/commodities</span><i aria-label="not included">locked</i></li></ul></div>
+        <div class="chans" data-mkt-chans><span class="chans-h">Your Discord channels</span><ul><li class="on" data-ch="crypto"><span>#crypto</span></li><li class="off" data-ch="stocks"><span>#stocks</span><i aria-label="not included">locked</i></li><li class="off" data-ch="indices"><span>#indices</span><i aria-label="not included">locked</i></li><li class="off" data-ch="metals"><span>#metals</span><i aria-label="not included">locked</i></li><li class="off" data-ch="commodities"><span>#energy/commodities</span><i aria-label="not included">locked</i></li></ul></div>
         <a class="btn btn-main" data-sig="sig_crypto_month_4999" href="#" role="button" hidden>Join monthly</a>
         <div class="sig-more" hidden>
           <span class="mute small">or</span>

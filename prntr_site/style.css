@@ -326,6 +326,11 @@ body.lb-on { overflow: hidden; }
 .sig-tier .sig-more .sig-opt + .sig-opt::before { content: none; }
 .sig-tier .sig-more a { display: inline-block; border: 1px solid var(--line); border-radius: 40px; padding: 0.35rem 0.8rem; font-size: 0.85rem; }
 .sig-tier .sig-more a:hover, .sig-tier .sig-more a:focus-visible { border-color: var(--cyan); }
+.mkt-pick { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.35rem; margin: 0.2rem 0 0.1rem; }
+.mkt-pick[hidden], .mkt-pick button[hidden] { display: none; }
+.mkt-pick button { font: inherit; font-size: 0.8rem; font-weight: 700; color: var(--mute); background: transparent; border: 1px solid var(--line); border-radius: 40px; padding: 0.3rem 0.75rem; cursor: pointer; }
+.mkt-pick button[aria-checked="true"] { color: var(--ink); background: var(--grad-1); border-color: transparent; }
+.mkt-pick button:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
 .sig-tier .sig-soon { text-align: center; color: var(--mute); font-size: 0.85rem; margin: 0; }
 .sig-tier .badge { align-self: center; margin: -0.5rem 0 0.2rem; white-space: nowrap; background: var(--grad-1); color: var(--ink); font-weight: 800; font-size: 0.72rem; letter-spacing: .05em; padding: 0.25rem 0.8rem; border-radius: 40px; }
 
