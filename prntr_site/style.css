@@ -315,6 +315,7 @@ body.lb-on { overflow: hidden; }
 /* PRNTR Signals tiers (index.html#pricing, owner 2026-12-07) */
 .tier-grid { display: grid; grid-template-columns: 1fr; gap: 1rem; margin-top: 1rem; }
 @media (min-width: 720px) { .tier-grid { grid-template-columns: repeat(3, 1fr); gap: 0.8rem; } }
+.tier-grid.one-plan { grid-template-columns: 1fr; max-width: 520px; margin-left: auto; margin-right: auto; }
 .sig-tier { position: relative; text-align: center; display: flex; flex-direction: column; gap: 0.4rem; padding: 1.4rem 1.1rem 1.2rem; }
 .sig-tier h3 { margin: 0; font-size: 1.05rem; }
 .sig-tier .amt { font-size: 2.2rem; font-weight: 900; line-height: 1.1; }

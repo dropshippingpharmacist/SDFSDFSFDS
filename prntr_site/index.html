@@ -36,7 +36,7 @@
     <h2 class="pick-h">What are you here for?</h2>
     <div class="pick">
       <a class="pick-btn pick-uni" href="#university"><span class="kick">Path 1 · Mentorship</span><b>I want to learn to trade</b><span>I hold your hand. By application.</span><i aria-hidden="true">→</i></a>
-      <a class="pick-btn pick-sig" href="#signals"><span class="kick">Path 2 · Signals only</span><b>I just want the signals</b><span>Discord signals, start today. From $49.99/month.</span><i aria-hidden="true">→</i></a>
+      <a class="pick-btn pick-sig" href="#signals"><span class="kick">Path 2 · Signals only</span><b>I just want the signals</b><span>Discord signals, every market, start today. $97/month.</span><i aria-hidden="true">→</i></a>
     </div>
     <p class="small mute center">Education, not financial advice. No guarantee: you can lose money. My results are not typical.</p>
   </header>
@@ -84,29 +84,16 @@
     <div class="box">
       <h3>What you get</h3>
       <ul class="check">
-        <li>Access to the private PRNTR Signals Discord, with the channels for your plan</li>
+        <li>Access to the private PRNTR Signals Discord, with every market channel</li>
         <li>Every signal: the market, long or short, the entry (market or limit order), the stop loss, the take profits and the extended take profit when there is one</li>
-        <li>Each signal posts into its own market channel (#crypto, #stocks, #metals...), so you only see what you trade</li>
-        <li>New signals every day the bot finds setups in the markets on your plan</li>
+        <li>Each signal posts into its own market channel (#crypto, #stocks, #indices, #metals...), so you can follow just what you trade</li>
+        <li>New signals every day the bot finds setups, in every market</li>
         <li>I pop into the Discord to look at trades and answer questions</li>
-        <li>Month to month: cancel any time in Whop</li>
+        <li>Monthly or yearly: cancel any time in Whop. Or lifetime access, one payment</li>
       </ul>
       <div class="mkts" aria-label="Markets">
-        <span>Crypto</span><span>Stocks</span><span>Indices</span><span>Metals</span><span>Energy</span>
+        <span>Crypto</span><span>Stocks</span><span>Indices · NQ</span><span>Metals</span><span>Energy</span>
       </div>
-    </div>
-
-    <div class="box chan-table-box">
-      <h3>What each plan unlocks in the Discord</h3>
-      <div class="chan-table" role="table" aria-label="Discord channels by plan">
-        <div class="ct-row ct-head" role="row"><span role="columnheader">Channel</span><span role="columnheader">Crypto<small>$49.99</small></span><span role="columnheader">Crypto + Stocks<small>$89.99</small></span><span role="columnheader">All Markets<small>$129</small></span></div>
-        <div class="ct-row" role="row"><span role="rowheader">#crypto</span><span role="cell" class="y">✓</span><span role="cell" class="y">✓</span><span role="cell" class="y">✓</span></div>
-        <div class="ct-row" role="row"><span role="rowheader">#stocks</span><span role="cell" class="n">–</span><span role="cell" class="y">✓</span><span role="cell" class="y">✓</span></div>
-        <div class="ct-row" role="row"><span role="rowheader">#indices</span><span role="cell" class="n">–</span><span role="cell" class="n">–</span><span role="cell" class="y">✓</span></div>
-        <div class="ct-row" role="row"><span role="rowheader">#metals</span><span role="cell" class="n">–</span><span role="cell" class="n">–</span><span role="cell" class="y">✓</span></div>
-        <div class="ct-row" role="row"><span role="rowheader">#energy/&#8203;commodities</span><span role="cell" class="n">–</span><span role="cell" class="n">–</span><span role="cell" class="y">✓</span></div>
-      </div>
-      <p class="small mute">Prices per month; 2-week and weekly plans unlock the same channels.</p>
     </div>
 
     <div class="box bot">
@@ -115,75 +102,32 @@
       <p class="nt">A setup is not a promise. Some signals lose, results are never guaranteed and you can lose money. Signals are education, not financial advice: you decide and place your own trades.</p>
     </div>
 
-    <!-- PRNTR SIGNALS: three tiers (owner 2026-12-07); the first card is one market of your choice at $49.99 (owner 2026-12-08); signals.js opens the Whop checkout for each data-sig plan -->
+    <!-- PRNTR SIGNALS: one plan, every market (owner 2026-12-08: "make the crypto stocks metals indices and NQ all one
+         big thing ... 97 a month or yearly is $970 or lifetime" $1,800). signals.js opens the Whop checkout for each data-sig plan -->
     <div id="pricing">
-    <h3 class="center tiers-h">Pick your markets</h3>
-    <div class="tier-grid">
-      <div class="box sig-tier" id="oneMarket">
-        <h3 data-mkt-name>Crypto</h3>
-        <div class="mkt-pick" role="radiogroup" aria-label="Pick your market" hidden>
-          <button type="button" role="radio" aria-checked="true" data-mkt="crypto">Crypto</button>
-          <button type="button" role="radio" aria-checked="false" data-mkt="stocks" hidden>Stocks</button>
-          <button type="button" role="radio" aria-checked="false" data-mkt="indices" hidden>Indices</button>
-          <button type="button" role="radio" aria-checked="false" data-mkt="metals" hidden>Metals</button>
-          <button type="button" role="radio" aria-checked="false" data-mkt="commodities" hidden>Commodities</button>
-        </div>
-        <div class="amt">$49.99 <span>/ month</span></div>
-        <ul class="sig-perks">
-          <li><b data-mkt-perk>Crypto signals</b></li>
-          <li>Discord access with the entry, the stop loss and the take profits for every signal</li>
-          <li>The bot scans the markets 24/7, so you don't have to</li>
-          <li>Renews monthly · cancel any time</li>
-        </ul>
-        <div class="chans" data-mkt-chans><span class="chans-h">Your Discord channels</span><ul><li class="on" data-ch="crypto"><span>#crypto</span></li><li class="off" data-ch="stocks"><span>#stocks</span><i aria-label="not included">locked</i></li><li class="off" data-ch="indices"><span>#indices</span><i aria-label="not included">locked</i></li><li class="off" data-ch="metals"><span>#metals</span><i aria-label="not included">locked</i></li><li class="off" data-ch="commodities"><span>#energy/commodities</span><i aria-label="not included">locked</i></li></ul></div>
-        <a class="btn btn-main" data-sig="sig_crypto_month_4999" href="#" role="button" hidden>Join monthly</a>
-        <div class="sig-more" hidden>
-          <span class="mute small">or</span>
-          <span class="sig-opt" hidden><a href="#" data-sig="sig_crypto_2wk_2999">$29.99 / 2 weeks</a></span>
-          <span class="sig-opt" hidden><a href="#" data-sig="sig_crypto_week_1799">$17.99 / week</a></span>
-        </div>
-        <p class="sig-soon" hidden>Checkout opens shortly. Check back soon.</p>
-      </div>
+    <h3 class="center tiers-h">One plan. Every market.</h3>
+    <div class="tier-grid one-plan">
       <div class="box sig-tier glow">
-        <span class="badge">MOST POPULAR</span>
-        <h3>Crypto + Stocks</h3>
-        <div class="amt">$89.99 <span>/ month</span></div>
+        <h3>PRNTR Signals · All Markets</h3>
+        <p class="tier-sub">Crypto + Stocks + Indices (NQ, ES) + Metals + Energy</p>
+        <div class="amt">$97 <span>/ month</span></div>
         <ul class="sig-perks">
-          <li><b>Crypto and stocks signals</b></li>
+          <li><b>Every market the bot covers</b>: crypto, stocks, indices (NQ and ES), metals, energy and commodities</li>
           <li>Discord access with the entry, the stop loss and the take profits for every signal</li>
           <li>The bot scans the markets 24/7, so you don't have to</li>
-          <li>Renews monthly · cancel any time</li>
-        </ul>
-        <div class="chans"><span class="chans-h">Your Discord channels</span><ul><li class="on"><span>#crypto</span></li><li class="on"><span>#stocks</span></li><li class="off"><span>#indices</span><i aria-label="not included">locked</i></li><li class="off"><span>#metals</span><i aria-label="not included">locked</i></li><li class="off"><span>#energy/commodities</span><i aria-label="not included">locked</i></li></ul></div>
-        <a class="btn btn-main" data-sig="sig_cs_month_8999" href="#" role="button" hidden>Join monthly</a>
-        <div class="sig-more" hidden>
-          <span class="mute small">or</span>
-          <span class="sig-opt" hidden><a href="#" data-sig="sig_cs_2wk_5399">$53.99 / 2 weeks</a></span>
-          <span class="sig-opt" hidden><a href="#" data-sig="sig_cs_week_3199">$31.99 / week</a></span>
-        </div>
-        <p class="sig-soon" hidden>Checkout opens shortly. Check back soon.</p>
-      </div>
-      <div class="box sig-tier">
-        <h3>All Markets</h3>
-        <p class="tier-sub">Crypto + Stocks + Indices + Metals + Energy</p>
-        <div class="amt">$129 <span>/ month</span></div>
-        <ul class="sig-perks">
-          <li><b>Every market the bot covers</b>: crypto, stocks, indices, metals, energy and commodities</li>
-          <li>Discord access with the entry, the stop loss and the take profits for every signal</li>
-          <li>The bot scans the markets 24/7, so you don't have to</li>
-          <li>Renews monthly · cancel any time</li>
+          <li>Monthly or yearly: cancel any time · or lifetime, one payment</li>
         </ul>
         <div class="chans"><span class="chans-h">Your Discord channels</span><ul><li class="on"><span>#crypto</span></li><li class="on"><span>#stocks</span></li><li class="on"><span>#indices</span></li><li class="on"><span>#metals</span></li><li class="on"><span>#energy/commodities</span></li></ul></div>
-        <a class="btn btn-main" data-sig="sig_all_month_129" href="#" role="button" hidden>Join monthly</a>
+        <a class="btn btn-main" data-sig="sig_one_month_97" href="#" role="button" hidden>Join monthly · $97</a>
         <div class="sig-more" hidden>
           <span class="mute small">or</span>
-          <span class="sig-opt" hidden><a href="#" data-sig="sig_all_2wk_7799">$77.99 / 2 weeks</a></span>
-          <span class="sig-opt" hidden><a href="#" data-sig="sig_all_week_4599">$45.99 / week</a></span>
+          <span class="sig-opt" hidden><a href="#" data-sig="sig_one_year_970">$970 / year (2 months free)</a></span>
+          <span class="sig-opt" hidden><a href="#" data-sig="sig_one_life_1800">$1,800 lifetime · one payment</a></span>
         </div>
         <p class="sig-soon" hidden>Checkout opens shortly. Check back soon.</p>
       </div>
     </div>
-    <p class="small mute center">Checkout is on Whop. Shorter plans renew every 2 weeks or every week. Signals are education, not financial advice: you decide and place your own trades, results are never guaranteed and you can lose money. <a href="terms.html#prices">Terms and refunds</a></p>
+    <p class="small mute center">Checkout is on Whop. Monthly and yearly renew until you cancel; lifetime is one payment. Signals are education, not financial advice: you decide and place your own trades, results are never guaranteed and you can lose money. <a href="terms.html#prices">Terms and refunds</a></p>
     </div>
 
     <div class="box startsmall">
@@ -634,14 +578,14 @@
     <p class="center mute">The objections people bring me most, answered straight. Each one ends with the path that fits.</p>
 
     <h3 class="sub-h">Both paths</h3>
-    <details class="faq obj" open><summary>I don't have a lot of money.</summary><p>You don't need a lot. I started in crypto with about 7K while carrying 6 figures of student debt. Signals start at $49.99 a month (or $17.99 a week), and you can size each trade small. Or skip risking your own capital: trade with a prop firm's capital, e.g. Breakout (a Kraken company), where evaluations are low-cost; you trade their funded account once you pass. Some members shared results that started from $60 or $100. Never use money you can't afford to lose.</p><div class="faq-proof"><img src="proof/testimonials/student_60_to_2140.jpg" alt="&quot;Started with $60.&quot; Now $2,140." width="871" height="1600" loading="lazy" decoding="async" data-zoom data-group="faq" data-cap="&quot;Started with $60.&quot; Now $2,140."><img src="proof/testimonials/student_third_world_100_to_900.jpg" alt="&quot;Made damn near 900 dollars from 100 dollars.&quot;" width="591" height="1066" loading="lazy" decoding="async" data-zoom data-group="faq" data-cap="&quot;Made damn near 900 dollars from 100 dollars.&quot;"></div><p class="small mute">Individual results vary. Not typical. <a href="#signals">Start small with signals or a prop firm</a></p><p class="faq-cta"><a class="btn btn-main" href="#pricing">See the signal plans</a><a class="btn btn-ghost" href="apply.html">Or apply to learn</a></p></details>
+    <details class="faq obj" open><summary>I don't have a lot of money.</summary><p>You don't need a lot. I started in crypto with about 7K while carrying 6 figures of student debt. Signals are $97 a month for every market, and you can size each trade small. Or skip risking your own capital: trade with a prop firm's capital, e.g. Breakout (a Kraken company), where evaluations are low-cost; you trade their funded account once you pass. Some members shared results that started from $60 or $100. Never use money you can't afford to lose.</p><div class="faq-proof"><img src="proof/testimonials/student_60_to_2140.jpg" alt="&quot;Started with $60.&quot; Now $2,140." width="871" height="1600" loading="lazy" decoding="async" data-zoom data-group="faq" data-cap="&quot;Started with $60.&quot; Now $2,140."><img src="proof/testimonials/student_third_world_100_to_900.jpg" alt="&quot;Made damn near 900 dollars from 100 dollars.&quot;" width="591" height="1066" loading="lazy" decoding="async" data-zoom data-group="faq" data-cap="&quot;Made damn near 900 dollars from 100 dollars.&quot;"></div><p class="small mute">Individual results vary. Not typical. <a href="#signals">Start small with signals or a prop firm</a></p><p class="faq-cta"><a class="btn btn-main" href="#pricing">See the signal plans</a><a class="btn btn-ghost" href="apply.html">Or apply to learn</a></p></details>
     <details class="faq obj"><summary>I don't have time. I have a 9-5.</summary><p>Then let the bot do the watching. It scans the markets day and night and the signals land in the Discord with the entry, the stop and the targets already worked out, so you're not staring at charts. If you want to learn, the mentorship is about 45-90 minutes a day plus the live calls, and plenty of members fit it around work, some at night.</p><div class="faq-proof"><img src="proof/testimonials/student_copied_up_10.jpg" alt="&quot;Got everything set up last night... up 10% this morning.&quot;" width="591" height="1066" loading="lazy" decoding="async" data-zoom data-group="faq" data-cap="&quot;Got everything set up last night... up 10% this morning.&quot;"><img src="proof/testimonials/student_firststring_set_and_forget.jpg" alt="&quot;Took all the signals from the bot today and pretty much all them are high green.&quot;" width="1104" height="1164" loading="lazy" decoding="async" data-zoom data-group="faq" data-cap="&quot;Took all the signals from the bot today and pretty much all them are high green.&quot;"></div><p class="small mute">Individual results vary. Not typical.</p><p class="faq-cta"><a class="btn btn-main" href="#pricing">See the signal plans</a><a class="btn btn-ghost" href="apply.html">Or apply to learn</a></p></details>
     <details class="faq obj"><summary>There's free content everywhere. Why pay?</summary><p>Free content shows you what's possible. It doesn't give you a signal with the entry, the stop and the targets the moment the bot finds it, and it can't look at your trades. Signals give you the trades; the mentorship gives you the how: I go through your trades with you, the full curriculum, live calls, and my bot's signals so you see the system work while you learn it.</p><p class="faq-cta"><a class="btn btn-main" href="apply.html">Apply to learn</a><a class="btn btn-ghost" href="#pricing">Start with signals</a></p></details>
     <details class="faq obj"><summary>Is this a scam? Who are you?</summary><p>Fair question, there's a lot of that out there. Here's what you can check: my real name and face, my Doctor of Pharmacy degree and graduation photo, a DM from Luke Belmar (495K followers) who remembers me from 2021, KOLs with up to 80.2K followers in my DMs, my wallet screenshots, and my rank on FOMO's public leaderboard (#358 over 30 days). Payments go through Whop, and the refund and cancellation terms are in writing.</p><div class="faq-proof"><img src="proof/testimonials/dm_pharmacist_31_years.jpg" alt="&quot;I am a pharmacist of 31 years... I&#x27;m so proud of you and your vision!!&quot;" width="1170" height="430" loading="lazy" decoding="async" data-zoom data-group="faq" data-cap="&quot;I am a pharmacist of 31 years... I&#x27;m so proud of you and your vision!!&quot;"><img src="proof/testimonials/dm_scammed_500_other_brand.jpg" alt="&quot;Ended up getting scammed out of 500 dollars with this other brand.&quot;" width="1170" height="520" loading="lazy" decoding="async" data-zoom data-group="faq" data-cap="&quot;Ended up getting scammed out of 500 dollars with this other brand.&quot;"><img src="proof/testimonials/owner_doctor_graduation.jpg" alt="Graduation day: PharmD" width="827" height="1017" loading="lazy" decoding="async" data-zoom data-group="faq" data-cap="Graduation day: PharmD"><img src="proof/v2/luke_belmar_dm.jpg" alt="Luke Belmar, 495K followers: &quot;I tweeted about you a few years ago.&quot;" width="982" height="1600" loading="lazy" decoding="async" data-zoom data-group="faq" data-cap="Luke Belmar, 495K followers: &quot;I tweeted about you a few years ago.&quot;"><img src="proof/v2/x_ape_capital.jpg" alt="Ape Capital, 80.2K followers on X: friends since the 2021 cycle" width="1198" height="1108" loading="lazy" decoding="async" data-zoom data-group="faq" data-cap="Ape Capital, 80.2K followers on X: friends since the 2021 cycle"><img src="proof/v2/fomo_rank_30d.jpg" alt="FOMO leaderboard, 30d: rank #358, +$6,645.70" width="1169" height="546" loading="lazy" decoding="async" data-zoom data-group="faq" data-cap="FOMO leaderboard, 30d: rank #358, +$6,645.70"></div><p class="small mute"><a href="#about">Who I am</a> · <a href="#proof">Proof</a> · <a href="terms.html#refunds">Refund and cancellation terms</a></p><p class="faq-cta"><a class="btn btn-main" href="apply.html">Apply to learn</a><a class="btn btn-ghost" href="#pricing">Start with signals</a></p></details>
     <details class="faq obj"><summary>Do I need experience?</summary><p>No. Signals come with the entry, the stop loss and the take profits, and you can ask me in the Discord. The mentorship starts from zero, with setup and security, and goes step by step. One member went from knowing nothing about crypto to a full portfolio.</p><div class="faq-proof"><img src="proof/testimonials/student_knowing_nothing.jpg" alt="&quot;Went from knowing nothing about crypto to having a full portfolio.&quot;" width="470" height="800" loading="lazy" decoding="async" data-zoom data-group="faq" data-cap="&quot;Went from knowing nothing about crypto to having a full portfolio.&quot;"><img src="proof/testimonials/dm_pharmacy_student.jpg" alt="&quot;Crypto and NFTs are literally foreign to me.&quot;" width="800" height="688" loading="lazy" decoding="async" data-zoom data-group="faq" data-cap="&quot;Crypto and NFTs are literally foreign to me.&quot;"></div><p class="faq-cta"><a class="btn btn-main" href="apply.html">Apply to learn</a><a class="btn btn-ghost" href="#pricing">Start with signals</a></p></details>
-    <details class="faq obj"><summary>What markets?</summary><p>Signals: <b>Crypto</b> ($49.99/month), <b>Crypto + Stocks</b> ($89.99/month), or <b>All Markets</b> ($129/month: crypto, stocks, indices, metals and energy/commodities). Each market has its own Discord channel, and each signal posts into the matching one. The mentorship covers meme coins and leverage trading on crypto and stocks.</p><p class="faq-cta"><a class="btn btn-main" href="apply.html">Apply to learn</a><a class="btn btn-ghost" href="#pricing">Start with signals</a></p></details>
+    <details class="faq obj"><summary>What markets?</summary><p>Signals: one plan, <b>All Markets</b>: crypto, stocks, indices (NQ and ES), metals and energy/commodities, for $97 a month, $970 a year or $1,800 for lifetime access. Each market has its own Discord channel, and each signal posts into the matching one. The mentorship covers meme coins and leverage trading on crypto and stocks.</p><p class="faq-cta"><a class="btn btn-main" href="apply.html">Apply to learn</a><a class="btn btn-ghost" href="#pricing">Start with signals</a></p></details>
     <details class="faq obj"><summary>How fast can I start?</summary><p>Signals: today. Check out on Whop, Whop emails you the Discord access, and you see the channels for your plan. Mentorship: a 2-minute application, a call if it looks like a fit, and onboarding the same week.</p><p class="faq-cta"><a class="btn btn-main" href="apply.html">Apply to learn</a><a class="btn btn-ghost" href="#pricing">Start with signals</a></p></details>
-    <details class="faq obj"><summary>Can I cancel?</summary><p>Signals: yes, any time, in Whop. It's month to month (or every 2 weeks or every week), you're not charged again, and you keep access until the end of the period you paid for. Mentorship: group and 1-on-1 come with a written refund window: a full refund if you ask within 14 days of your first payment and before your second call.</p><p class="small mute"><a href="terms.html#refunds">Full refund and cancellation terms</a></p><p class="faq-cta"><a class="btn btn-main" href="apply.html">Apply to learn</a><a class="btn btn-ghost" href="#pricing">Start with signals</a></p></details>
+    <details class="faq obj"><summary>Can I cancel?</summary><p>Signals: yes, any time, in Whop. Monthly or yearly: you're not charged again, and you keep access until the end of the period you paid for. Lifetime is one payment, nothing to cancel. Mentorship: group and 1-on-1 come with a written refund window: a full refund if you ask within 14 days of your first payment and before your second call.</p><p class="small mute"><a href="terms.html#refunds">Full refund and cancellation terms</a></p><p class="faq-cta"><a class="btn btn-main" href="apply.html">Apply to learn</a><a class="btn btn-ghost" href="#pricing">Start with signals</a></p></details>
     <details class="faq obj"><summary>Can I lose money? Is this financial advice?</summary><p>Yes, you can lose money, and no, it's not financial advice. Everything here is education: you make your own trades and you're responsible for them. Meme coins are extremely risky, some signals lose, and leverage magnifies losses as well as gains. Only use money you can afford to lose.</p><p class="small mute"><a href="terms.html#edu">Education only, no guarantee</a></p><p class="faq-cta"><a class="btn btn-main" href="apply.html">Apply to learn</a><a class="btn btn-ghost" href="#pricing">Start with signals</a></p></details>
 
     <h3 class="sub-h">About the mentorship</h3>
@@ -672,7 +616,7 @@
     <h2>Pick your path</h2>
     <div class="paths final-paths">
       <div><span class="kick">Learn to trade</span><a href="apply.html" class="btn btn-main">Apply for the mentorship</a><p class="micro">2-minute application · I read every one myself</p></div>
-      <div><span class="kick">Just the signals</span><a href="#pricing" class="btn btn-ghost">Join the signals today</a><p class="micro">From $49.99/month · cancel any time</p></div>
+      <div><span class="kick">Just the signals</span><a href="#pricing" class="btn btn-ghost">Join the signals today</a><p class="micro">$97/month · cancel any time</p></div>
     </div>
   </section>
 

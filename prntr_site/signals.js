@@ -1,4 +1,4 @@
-/* PRNTR Signals: the three tiers (the first one market of your choice, owner 2026-12-08) and the Whop checkout pop-up (Whop Elements), used by index.html#pricing.
+/* PRNTR Signals: one plan, every market ($97 / month, $970 / year, $1,800 lifetime; owner 2026-12-08) and the Whop checkout pop-up (Whop Elements), used by index.html#pricing.
    Owner 2026-12-07: Crypto $49.99 / Crypto + Stocks $89.99 / All Markets $129 a month, or by the
    2 weeks or the week (each shorter plan costs more per day). Any element with data-sig="<plan key>" opens the
    checkout for that plan. Plan ids come from PRNTR.signalsPlans (config.js, wins) or the bot's /api/public/plans
@@ -14,7 +14,11 @@
     sig_cs_week_3199:      { label: 'Crypto + Stocks · $31.99 / week' },
     sig_all_month_129:     { label: 'All Markets · $129 / month' },
     sig_all_2wk_7799:      { label: 'All Markets · $77.99 / 2 weeks' },
-    sig_all_week_4599:     { label: 'All Markets · $45.99 / week' }
+    sig_all_week_4599:     { label: 'All Markets · $45.99 / week' },
+    // owner 2026-12-08: one plan, every market (the only plans the site shows now)
+    sig_one_month_97:      { label: 'All Markets · $97 / month' },
+    sig_one_year_970:      { label: 'All Markets · $970 / year' },
+    sig_one_life_1800:     { label: 'All Markets · $1,800 lifetime' }
   };
   // owner 2026-12-08: the first card is one market of the buyer's choice, all at the Crypto prices. A market shows in
   // the picker only once the bot has made its plans (on that market's own Whop product, so the Discord role matches).
