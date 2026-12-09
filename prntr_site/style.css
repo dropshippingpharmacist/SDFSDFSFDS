@@ -315,6 +315,7 @@ body.lb-on { overflow: hidden; }
 /* PRNTR Signals tiers (index.html#pricing, owner 2026-12-07) */
 .tier-grid { display: grid; grid-template-columns: 1fr; gap: 1rem; margin-top: 1rem; }
 @media (min-width: 720px) { .tier-grid { grid-template-columns: repeat(3, 1fr); gap: 0.8rem; } }
+.tier-grid.one-plan { grid-template-columns: 1fr; max-width: 520px; margin-left: auto; margin-right: auto; }
 .sig-tier { position: relative; text-align: center; display: flex; flex-direction: column; gap: 0.4rem; padding: 1.4rem 1.1rem 1.2rem; }
 .sig-tier h3 { margin: 0; font-size: 1.05rem; }
 .sig-tier .amt { font-size: 2.2rem; font-weight: 900; line-height: 1.1; }
@@ -326,6 +327,11 @@ body.lb-on { overflow: hidden; }
 .sig-tier .sig-more .sig-opt + .sig-opt::before { content: none; }
 .sig-tier .sig-more a { display: inline-block; border: 1px solid var(--line); border-radius: 40px; padding: 0.35rem 0.8rem; font-size: 0.85rem; }
 .sig-tier .sig-more a:hover, .sig-tier .sig-more a:focus-visible { border-color: var(--cyan); }
+.mkt-pick { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.35rem; margin: 0.2rem 0 0.1rem; }
+.mkt-pick[hidden], .mkt-pick button[hidden] { display: none; }
+.mkt-pick button { font: inherit; font-size: 0.8rem; font-weight: 700; color: var(--mute); background: transparent; border: 1px solid var(--line); border-radius: 40px; padding: 0.3rem 0.75rem; cursor: pointer; }
+.mkt-pick button[aria-checked="true"] { color: var(--ink); background: var(--grad-1); border-color: transparent; }
+.mkt-pick button:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
 .sig-tier .sig-soon { text-align: center; color: var(--mute); font-size: 0.85rem; margin: 0; }
 .sig-tier .badge { align-self: center; margin: -0.5rem 0 0.2rem; white-space: nowrap; background: var(--grad-1); color: var(--ink); font-weight: 800; font-size: 0.72rem; letter-spacing: .05em; padding: 0.25rem 0.8rem; border-radius: 40px; }
 
@@ -546,3 +552,52 @@ html.motion .rv.in { opacity: 1; transform: none; }
   *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
   html.motion .rv { opacity: 1; transform: none; }
 }
+
+/* ---- Signals: How it works + the phone mockup (owner 2026-12-08) ---- */
+.how-grid { display: grid; grid-template-columns: 1fr; gap: 1.4rem; align-items: center; }
+@media (min-width: 820px) { .how-grid { grid-template-columns: 1.1fr 0.9fr; } }
+.how-steps { margin: 0; padding-left: 1.3rem; display: grid; gap: 0.8rem; }
+.how-steps li { padding-left: 0.2rem; line-height: 1.5; }
+.how-steps li::marker { color: var(--cyan); font-weight: 900; }
+.phone { margin: 0 auto; max-width: 300px; width: 100%; text-align: center; }
+.ph-body { position: relative; border-radius: 42px; padding: 14px 12px 18px; text-align: left; overflow: hidden;
+  background: radial-gradient(120% 80% at 30% 0%, #233a7a 0%, #10163a 45%, #05050c 100%);
+  border: 3px solid #2a2f3d; box-shadow: 0 0 0 8px #0b0d14, 0 30px 60px -20px rgba(42,171,227,0.45); }
+.ph-notch { width: 34%; height: 22px; border-radius: 0 0 14px 14px; background: #0b0d14; margin: -14px auto 4px; }
+.ph-status { display: flex; justify-content: space-between; font-size: 0.7rem; color: #fff; opacity: .85; padding: 0 10px; }
+.ph-lock { text-align: center; color: #fff; margin: 10px 0 14px; }
+.ph-time { font-size: 3.1rem; font-weight: 300; letter-spacing: -0.02em; line-height: 1; }
+.ph-date { font-size: 0.8rem; opacity: .85; margin-top: 4px; }
+.ph-notif { background: rgba(245,246,250,0.92); color: #111; border-radius: 18px; padding: 10px 12px; font-size: 0.78rem;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.35); animation: phDrop .7s var(--ease, ease) both .2s; }
+.ph-n-top { display: flex; align-items: center; gap: 6px; font-size: 0.72rem; }
+.ph-n-top .ph-n-ch { margin-left: auto; color: #666; }
+.ph-n-title { font-weight: 800; margin-top: 4px; }
+.ph-n-body { color: #333; margin-top: 2px; line-height: 1.35; }
+.ph-app { display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 6px; background: var(--grad-1, #2AABE3);
+  color: #05050c; font-weight: 900; font-size: 0.7rem; flex: none; }
+.ph-msg { margin-top: 12px; background: #313338; border-radius: 16px; padding: 10px 10px 12px; color: #dbdee1; font-size: 0.76rem;
+  animation: phRise .7s var(--ease, ease) both .7s; }
+.ph-m-head { display: flex; align-items: center; gap: 6px; }
+.ph-m-head b { color: #fff; }
+.ph-m-head .ph-n-ch { color: #949ba4; font-size: 0.66rem; }
+.ph-bot { background: #5865f2; color: #fff; font-size: 0.55rem; font-weight: 800; padding: 1px 4px; border-radius: 4px; }
+.ph-embed { margin-top: 8px; background: #2b2d31; border-left: 4px solid #22c55e; border-radius: 6px; padding: 9px 10px; }
+.ph-e-title { color: #fff; font-weight: 800; font-size: 0.82rem; }
+.ph-e-desc { color: #b5bac1; margin-top: 5px; line-height: 1.35; font-size: 0.7rem; }
+.ph-embed dl { margin: 8px 0 0; display: grid; grid-template-columns: 1fr; gap: 1px; }
+.ph-embed dt { color: #fff; font-weight: 700; font-size: 0.7rem; margin-top: 5px; }
+.ph-embed dd { margin: 0; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.76rem; color: #dbdee1; }
+.ph-e-foot { margin-top: 8px; color: #949ba4; font-size: 0.6rem; }
+.phone figcaption { margin-top: 0.8rem; }
+@keyframes phDrop { from { opacity: 0; transform: translateY(-18px) scale(.97); } to { opacity: 1; transform: none; } }
+@keyframes phRise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .ph-notif, .ph-msg { animation: none; } }
+.vs-table { display: grid; gap: 0; margin-top: 0.8rem; border: 1px solid var(--edge, rgba(255,255,255,.09)); border-radius: 14px; overflow: hidden; }
+.vs-row { display: grid; grid-template-columns: 0.8fr 1fr 1.3fr; gap: 0.6rem; padding: 0.65rem 0.8rem; font-size: 0.86rem;
+  border-top: 1px solid var(--edge, rgba(255,255,255,.09)); }
+.vs-row:first-child { border-top: 0; }
+.vs-head { background: rgba(42,171,227,0.08); font-weight: 800; font-size: 0.8rem; }
+.vs-row [role=rowheader] { font-weight: 700; }
+.vs-row .y { color: #fff; }
+.vs-row [role=cell]:not(.y) { color: var(--mute); }
