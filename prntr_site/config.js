@@ -22,6 +22,9 @@ window.PRNTR = {
   vslBooked: "",                                                         // the 10-15 min "before our call" video
   minBudget: 1000,                                                       // '$1,000–$3,000' and up get a call (course $997 · group $2,997 · 1-on-1 $4,997); under -> next.html
   spotsPerMonth: 5,
+  // Google Ads (learn.html, the ad landing page): the tag id "AW-..." and the "Lead" conversion label from Google Ads >
+  // Goals > Conversions. Empty = no Google tag loads at all.
+  googleAds: { id: "", leadLabel: "" },
   showTracker: false                                                    // the public signal track record (index.html#tracker): off (owner 2026-11-19); true shows it again
 };
 
