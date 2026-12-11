@@ -4,7 +4,7 @@ There are four ads, and each comes in two sizes. 9:16 runs on YouTube Shorts and
 
 | Ad | Length | What it shows |
 |---|---|---|
-| A · FOMC week | ~30 s | All three trades (the main ad) |
+| A · FOMC week | ~36 s | All three trades (the main ad) |
 | B · NQ | ~20 s | The NQ short, Dec 10 |
 | C · ETH long | ~20 s | The ETH long from the hidden order block, Dec 9 |
 | D · ETH short | ~20 s | The ETH short, Dec 10 |
@@ -25,15 +25,15 @@ The trades are real and come from the bot's own records:
 
 Speak calmly and plainly, like you are teaching. Don't hype. The words are written to pass review, so keep to them.
 
-### A · FOMC week (~30 s)
+### A · FOMC week (~36 s)
 
 | Time | On screen | You say |
 |---|---|---|
 | 0:00–0:03 | "FOMC week. Three setups. One plan." | "FOMC week. Three setups, and every one was planned the same way." |
-| 0:03–0:10 | NQ replay | "NQ futures. Entry, stop and target written down before the order went in. Ten minutes later, target." |
-| 0:10–0:18 | ETH long replay | "ETH, the night before the Fed. A hidden order block inside the third tap of the range. Limit order at the block, stop just beyond it." |
-| 0:18–0:26 | ETH short replay | "The day after, the other side. Same process: entry, stop, target, then wait." |
-| 0:26–0:30 | End card, prntru.com | "I teach this method step by step. Get the free trade plan at prntru.com." |
+| 0:03–0:12.5 | NQ replay | "NQ futures. Entry, stop and target written down before the order went in. Ten minutes later, target." |
+| 0:12.5–0:22.5 | ETH long replay | "ETH, the night before the Fed. A hidden order block inside the third tap of the range. Limit order at the block, stop just beyond it." |
+| 0:22.5–0:32 | ETH short replay | "The day after, the other side. Same process: entry, stop, target, then wait." |
+| 0:32–0:36.5 | End card, prntru.com | "I teach this method step by step. Get the free trade plan at prntru.com." |
 
 ### B · NQ (~20 s)
 
