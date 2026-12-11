@@ -812,7 +812,53 @@ So take a second. Which column are you in?
 
 If you're in the left one... keep listening.
 
-## Slide 35: Apply for a call
+## Slide 35: “I’ve been burned before. Why is this different?”
+
+[Slow down. Look at the camera. This is the most honest moment of the whole training.]
+
+I want to answer the question a lot of you are thinking but won't type in the chat.
+
+"I've been burned before. Why would this be any different?"
+
+And honestly, if you've been burned, I'm not going to tell you you're wrong to be careful. You should be.
+
+So let me just show you the difference.
+
+[Click.] Maybe you joined a signal group. Someone told you what to buy, every day. And the day they stopped, or the day the calls went bad, you had nothing. Because you never learned to do it yourself.
+
+Here, you learn to make your own plan. The four numbers you learned tonight, those are yours forever. Whether you work with me or not.
+
+[Click.] Maybe you bought a course. Watched the first few videos, got stuck, and never finished it. Nobody was there when you had a question.
+
+Here, we get on a call every single week. One-on-one. And we look at your real trades. Not theory. Yours.
+
+[Click.] And maybe you followed someone who only ever posted wins. Lambos and screenshots, never a loss.
+
+Tonight I showed you my losses. I showed you that ninety-five percent of traders lose. I told you most meme coins go to zero. That's not going to change after you join. I'll tell you the truth about your trades too, even when it's not what you want to hear.
+
+[Pause.]
+
+And you don't have to take my word for any of this. The call is where we figure out together if it's actually right for you. If it's not, I'll tell you.
+
+## Slide 36: Three reasons not to wait
+
+[Energy up a little here, but stay calm. You're giving reasons, not pushing.]
+
+Now, I'm going to be straight with you about timing, because I don't do fake countdown timers.
+
+[Point at one.] Number one. Spots are limited, and here's the real reason. Every single student gets a one-on-one call with me, every week. There's only one of me. So I can only take a few new people each month. When those spots are gone, the next opening is next month.
+
+[Point at two.] Number two. Calls get booked in order. So if you apply tonight, you get first pick of the call times this week, before everyone who watches the replay.
+
+[Point at three.] And number three, a bonus for the people who are here with me. If you apply before the replay comes down, in forty-eight hours, our first call starts with me going through your last ten trades. Every entry, every exit, what you did right, and the one thing costing you the most money. And if you've never traded, we build your stage-one plan together, right there on the call.
+
+[Pause.]
+
+And look, no pressure. Applying doesn't commit you to anything. We get on a call, we look at where you are, and if it's not a fit, I'll tell you. I'd rather tell you no than take someone I can't help.
+
+So if you're in that left column from earlier... let's go.
+
+## Slide 37: Apply for a call
 
 [Post the link in the chat now: prntru.com/apply]
 
@@ -830,7 +876,7 @@ prntru.com/apply. It's in the chat.
 
 And while people do that, let's get to your questions.
 
-## Slide 36: Before you ask
+## Slide 38: Before you ask
 
 Two questions I get every single time, so let me answer them before you even ask.
 
@@ -850,7 +896,7 @@ And honestly, the people who spend the least time staring at charts usually do b
 
 [Then go straight to the apply slide.]
 
-## Slide 37: Your questions
+## Slide 39: Your questions
 
 [Answer 5 to 8 questions. Re-post prntru.com/apply in the chat every few minutes.]
 
