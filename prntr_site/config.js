@@ -27,8 +27,8 @@ window.PRNTR = {
   googleAds: { id: "", leadLabel: "" },
   // Free live training funnel: webinar.html -> webinar-bump.html -> webinar-booked.html
   webinar: {
-    when: "2026-12-17T20:00:00-05:00",           // ISO time with offset; the countdown and date line read this
-    label: "Thursday, December 17 · 8 PM ET",     // shown on the page
+    when: "2026-12-20T19:30:00-05:00",           // ISO time with offset; the countdown and date line read this
+    label: "Sunday, December 20 · 7:30 PM ET",     // shown on the page
     bumpCheckout: "",                             // leave empty: the page uses the $27 plan the bot made in Whop (playbook_27); set a link here only to override
     room: "",                                     // the live link (Zoom / YouTube Live / StreamYard); emailed to registrants
     replay: "",                                   // embed URL of the recording (webinar-replay.html shows it for replayHours)
