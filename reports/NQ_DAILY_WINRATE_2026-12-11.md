@@ -40,3 +40,24 @@ The best of the six:
 - **High win rate (~67%, every day).** The 10:30 follow version gets there, but it's break-even. Over 18 months it made +8R in total, inside the noise.
 - **The only one that earned consistently** is the 5-minute opening-range break. It made money in all three periods (+30R in total over 411 days), but it wins only 42–46% of the time.
 - **Nothing here is safe for an auto-trader on a real-money account.** That's the same conclusion as the earlier NQ research notes (EDGE.md).
+
+## Added: a Silver Bullet that trades every day (`nq_sb_everyday_2026-12-11.py`)
+
+**The rule:**
+- Take the first 1m FVG whose 3rd candle closes 10:00–10:59 ET (candle 1 from 09:59). There's no draw or RR filter; the first gap is the trade.
+- Entry: a limit at the gap's near edge (or its midpoint), good until 11:00.
+- Stop: beyond candle 1, plus a buffer.
+- Target: a fixed multiple of the risk.
+
+**Tested:** 108 versions, with the same data, costs and periods as above. 30 of them made money in all three periods, far more than the 6 of 300 for the simple setups.
+
+| Version | Days traded | Win rate (P1 / P2 / P3) | Net R (P1 / P2 / P3) | Total |
+|---|---|---|---|---|
+| Any gap, midpoint entry, stop 10 pts past candle 1, target 1R | 81–87% | 54% / 53% / 54% | +5.1 / +3.9 / +5.5 | +14.5R |
+| Gap ≥ 2 pts, near-edge entry, stop +10 pts, target 1R | 72–79% | 54% / 54% / 66% | +5.5 / +4.6 / +27.9 | +38R |
+| **Any gap, near-edge entry, stop +10 pts, target 1.5R** | **88–91%** | 43% / 44% / 51% | +6.9 / +7.6 / +28.6 | **+43R** |
+| Gap ≥ 2 pts, midpoint entry, stop +10 pts, target 2R | 67–75% | 39% / 39% / 44% | +14.3 / +13.4 / +24.9 | +52.6R |
+
+**Caveats:**
+- These were ranked after looking at all three periods. The consistency across the whole family of versions is the evidence, not the single best row.
+- The 10-point stop buffer is the bot's standing order buffer (STOP_WIDEN_PTS).
