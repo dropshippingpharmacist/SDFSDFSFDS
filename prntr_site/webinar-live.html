@@ -41,7 +41,13 @@
       document.getElementById('link').href = W.room; document.getElementById('go').style.display = '';
       if (/^https:\/\//.test(W.room)) setTimeout(function () { location.href = W.room; }, 1200);
     }
-    show(); setInterval(show, 30000);
+    var u = new URLSearchParams(location.search).get('u'), sent = false;
+    function seen() {                         // tell the team you made it, so the AI assistant doesn't call you
+      if (!u || sent || !PRNTR.leadEndpoint || (!isNaN(t) && Date.now() < t - 15 * 60e3)) return;
+      sent = true;
+      fetch(PRNTR.leadEndpoint.replace(/\/api\/lead$/, '/api/joined'), { method: 'POST', keepalive: true, body: new URLSearchParams({ u: u }) }).catch(function () {});
+    }
+    show(); seen(); setInterval(function () { show(); seen(); }, 30000);
   })();
 </script>
 </body>
