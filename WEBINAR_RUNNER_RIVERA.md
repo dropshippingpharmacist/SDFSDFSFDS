@@ -2,6 +2,10 @@
 
 Studied from his YouTube transcripts (keynote at Agency Founders, "How to Run a Webinar in 2026", "$650K profit last month", "$1M/month to $1M/week", "$4M month" videos). His numbers below are his claims, as he said them, not checked. Our status column is the PRNTR U funnel as it stands on 2026-12-11.
 
+## Alexis Mai is the same machine
+
+Rivera and Alexis Mai are partners: she is the face of Her Last Call (herlastcall.com), which they co-founded, and he runs the system behind it. So the Alexis Mai webinar we studied earlier is the front of this exact system: weekly Sunday 8 PM ET live, book-a-call pitch, price not revealed ("a four-figure investment"), a $5K-$7.5K offer sold on the phone, an automated Tuesday encore, ~90% of revenue from paid ads, and skit-style ads that don't look like ads. Her deck is what the room sees; this file is what runs behind it. Use both together.
+
 ## The one idea
 
 "You don't make money from traffic. You make money from how fast you turn traffic into belief." A follower takes about 6 months to know, like, trust, compare and prefer you. A webinar does all five in under 2 hours: story, social proof, value, offer. "The longer the conversation, the higher the compensation." He took a $49 course to $1,500 on a webinar, same product, and the conversion rate went up.
