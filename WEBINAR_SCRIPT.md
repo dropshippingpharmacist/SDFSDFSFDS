@@ -674,7 +674,37 @@ Type "size" in the chat if that just clicked for you.
 
 I love that. That right there is the moment most people never get to.
 
-## Slide 27: The daily routine
+## Slide 27: Anything with a market cap, run like a business
+
+[This ties the whole night together. Click once for each box.]
+
+So let me show you where all of this leads. Because this is how the whole system fits together.
+
+[Click.] Where I started was meme coins. The Copier and the Hunter. Following good wallets, finding coins early. That's what taught me to spot opportunity. That's where my first million came from.
+
+[Click.] Where I am now is the Operator. I trade anything with a market cap. Bitcoin. Stocks. Nasdaq futures. With leverage. And with the exact same four numbers you just learned. Entry, stop, target, size. Every single time.
+
+[Pause.]
+
+Now, I know what some of you are thinking. "Wait, you told us leverage was one of the villains." And it is. When you size by feeling, leverage is how people get wiped out in one trade.
+
+But watch what happens when you size from the stop.
+
+[Click.] Same Bitcoin trade from the chart. Stop twelve hundred dollars away. Risking ten dollars.
+
+With no leverage, you put up about six hundred forty dollars. With ten-x leverage, you put up sixty-four.
+
+And if the stop hits? Either way... you lose ten dollars. The same ten dollars you decided on before you clicked buy.
+
+Leverage changes what you put up. It doesn't change what you risk. Your stop decides that.
+
+[Pause.]
+
+That's the complete system. Meme coins teach you to find opportunity. The four numbers let you use leverage without it using you.
+
+And I want to be straight with you: leverage is still risky. Price can jump past your stop, and most people who trade with leverage lose money. That's exactly why you earn your way to stage five instead of starting there.
+
+## Slide 28: The daily routine
 
 So what does an actual day look like? It's simpler than you'd think. Four parts.
 
@@ -690,7 +720,7 @@ And if you think about it, that's the whole pharmacy again. Protocol. Maximum do
 
 It's not exciting. It's not a movie. But it works, and it lets you sleep at night.
 
-## Slide 28: Recap
+## Slide 29: Recap
 
 So let's put it all together. Here's what you learned tonight.
 
@@ -712,7 +742,7 @@ Type "got it" if you're taking at least one thing away tonight.
 
 [Read a few. Genuinely thank them.]
 
-## Slide 29: What happens when people follow the process
+## Slide 30: What happens when people follow the process
 
 But this isn't just about me. Let me show you what happens when other people follow the same process. These are real messages from my community.
 
@@ -732,7 +762,7 @@ But what the winners have in common is this: they stopped gambling and started f
 
 That's what you just learned tonight.
 
-## Slide 30: The messages that keep me doing this
+## Slide 31: The messages that keep me doing this
 
 [Read two or three of these out loud. Let them land.]
 
@@ -750,7 +780,7 @@ And these are the messages that keep me going.
 
 I'm not reading these to impress you. I'm reading them because I want you to know that people just like you, with jobs, with bills, people who've been burned before, have trusted this process. And that trust is something I take very seriously.
 
-## Slide 31: Two ways forward
+## Slide 32: Two ways forward
 
 [Calm. You're offering, not pushing. Lower your energy slightly here.]
 
@@ -768,7 +798,7 @@ If option one is right for you, thank you so much for being here tonight. Stay f
 
 If option two sounds interesting... let me tell you exactly how it works. No pressure. Just so you know what it is.
 
-## Slide 32: I take you through the path, one stage at a time, with your trades in front of me.
+## Slide 33: I take you through the path, one stage at a time, with your trades in front of me.
 
 It's called the PRNTR U Mentorship.
 
@@ -784,7 +814,7 @@ This is a paid program. It's an investment. It isn't for everyone, and honestly,
 
 That's why it starts with a short application and a call. So we can both look at where you are and decide if it's actually a fit, before anybody spends a dollar. There are payment plans, and we go over all of that on the call.
 
-## Slide 33: Inside the mentorship
+## Slide 34: Inside the mentorship
 
 Here's what's inside.
 
@@ -798,7 +828,7 @@ Three. Your plan, written down. Your stage, how many hours you actually have, yo
 
 Four. The private PRNTR U Discord. You're trading alongside other people working the exact same process. So you're not doing this alone at midnight, wondering if you're doing it right.
 
-## Slide 34: Who it’s for, and who it isn’t
+## Slide 35: Who it’s for, and who it isn’t
 
 So let me be really clear about what this is, because you've probably been burned by something that looked similar.
 
@@ -818,7 +848,7 @@ So take a second. Which column are you in?
 
 If you're in the left one... keep listening.
 
-## Slide 35: “I’ve been burned before. Why is this different?”
+## Slide 36: “I’ve been burned before. Why is this different?”
 
 [Slow down. Look at the camera. This is the most honest moment of the whole training.]
 
@@ -846,7 +876,7 @@ Tonight I showed you my losses. I showed you that ninety-five percent of traders
 
 And you don't have to take my word for any of this. The call is where we figure out together if it's actually right for you. If it's not, I'll tell you.
 
-## Slide 36: Three reasons not to wait
+## Slide 37: Three reasons not to wait
 
 [Energy up a little here, but stay calm. You're giving reasons, not pushing.]
 
@@ -864,7 +894,7 @@ And look, no pressure. Applying doesn't commit you to anything. We get on a call
 
 So if you're in that left column from earlier... let's go.
 
-## Slide 37: Apply for a call
+## Slide 38: Apply for a call
 
 [Post the link in the chat now: prntru.com/apply]
 
@@ -884,7 +914,7 @@ prntru.com/apply. It's in the chat.
 
 And while people do that, let's get to your questions.
 
-## Slide 38: Before you ask
+## Slide 39: Before you ask
 
 Two questions I get every single time, so let me answer them before you even ask.
 
@@ -904,7 +934,7 @@ And honestly, the people who spend the least time staring at charts usually do b
 
 [Then go straight to the apply slide.]
 
-## Slide 39: Your questions
+## Slide 40: Your questions
 
 [Answer 5 to 8 questions. Re-post prntru.com/apply in the chat every few minutes.]
 
