@@ -1,0 +1,98 @@
+[
+ {
+  "file": "loss_FIL_30m_1211_0530.png",
+  "sym": "FIL",
+  "tf": "30m",
+  "side": "LONG",
+  "day": "Fri Dec 11",
+  "limit": 0.3864,
+  "stop": 0.38442,
+  "tt": 0.4247,
+  "rr": 19.34,
+  "result": "Still open (7-day cut) \u00b7 -1.04R (after fees)"
+ },
+ {
+  "file": "loss_LTC_5m_1210_2155.png",
+  "sym": "LTC",
+  "tf": "5m",
+  "side": "SHORT",
+  "day": "Thu Dec 10",
+  "limit": 36.3,
+  "stop": 36.388000000000005,
+  "tt": 34.28,
+  "rr": 22.95,
+  "result": "Stopped out \u00b7 -1.49R (after fees)"
+ },
+ {
+  "file": "win_S_10m_1210_1100.png",
+  "sym": "S",
+  "tf": "10m",
+  "side": "SHORT",
+  "day": "Thu Dec 10",
+  "limit": 0.02509,
+  "stop": 0.025255,
+  "tt": 0.02408,
+  "rr": 6.12,
+  "result": "Target hit \u00b7 +5.94R (after fees)"
+ },
+ {
+  "file": "win_ICP_5m_1210_1005.png",
+  "sym": "ICP",
+  "tf": "5m",
+  "side": "SHORT",
+  "day": "Thu Dec 10",
+  "limit": 1.598,
+  "stop": 1.6068,
+  "tt": 1.534,
+  "rr": 7.27,
+  "result": "Target hit \u00b7 +7.05R (after fees)"
+ },
+ {
+  "file": "loss_ICP_1m_1210_0914.png",
+  "sym": "ICP",
+  "tf": "1m",
+  "side": "SHORT",
+  "day": "Thu Dec 10",
+  "limit": 1.607,
+  "stop": 1.6103,
+  "tt": 1.54,
+  "rr": 20.3,
+  "result": "Stopped out \u00b7 -1.58R (after fees)"
+ },
+ {
+  "file": "nofill_GRASS_1m_1210_0850.png",
+  "sym": "GRASS",
+  "tf": "1m",
+  "side": "SHORT",
+  "day": "Thu Dec 10",
+  "limit": 0.287,
+  "stop": 0.28744,
+  "tt": 0.2681,
+  "rr": 42.95,
+  "result": "Not filled: stop traded before the limit filled"
+ },
+ {
+  "file": "loss_PUMP_5m_1210_0350.png",
+  "sym": "PUMP",
+  "tf": "5m",
+  "side": "SHORT",
+  "day": "Thu Dec 10",
+  "limit": 0.002494,
+  "stop": 0.0024995,
+  "tt": 0.00239,
+  "rr": 18.91,
+  "result": "Stopped out \u00b7 -1.54R (after fees)"
+ },
+ {
+  "file": "nofill_SUI_15m_1210_0345.png",
+  "sym": "SUI",
+  "tf": "15m",
+  "side": "SHORT",
+  "day": "Thu Dec 10",
+  "limit": 0.6016,
+  "stop": 0.6046800000000001,
+  "tt": 0.5601,
+  "rr": 13.47,
+  "result": "Not filled: stop traded before the limit filled"
+ }
+]
