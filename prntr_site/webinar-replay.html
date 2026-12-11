@@ -34,7 +34,17 @@
       v.innerHTML = '<div>This replay has come down. <a href="webinar.html" style="color:#2AABE3">Register for the next live training</a>.</div>';
       left.textContent = 'The replay window has closed.'; return;
     }
-    if (!isNaN(t)) { var h = Math.max(1, Math.round((end - Date.now()) / 3600e3)); left.textContent = 'The replay comes down in about ' + h + ' hours.'; }
+    // The encore (Rivera / Her Last Call): the same training replayed 2 days later at the same time, for everyone
+    // who missed the live one. Before it starts the page counts down; while it plays the page says it's on now.
+    var enc = t + (Number(W.encoreHours) || 48) * 3600e3, now = Date.now();
+    var isEncore = /[?&]encore=1/.test(location.search) || (now >= enc - 3600e3 && now <= end);
+    if (!isNaN(t) && isEncore) {
+      document.querySelector('.eyebrow').textContent = 'TRAINING ENCORE';
+      if (now < enc) {
+        var m = Math.max(1, Math.round((enc - now) / 60e3));
+        left.textContent = m > 90 ? 'The encore starts ' + new Date(enc).toLocaleString([], {weekday: 'long', hour: 'numeric', minute: '2-digit'}) + '. Come back then, grab a pen.' : 'The encore starts in about ' + m + ' minutes. Grab a pen.';
+      } else left.textContent = 'The encore is on now. Press play and give it the full hour.';
+    } else if (!isNaN(t)) { var h = Math.max(1, Math.round((end - now) / 3600e3)); left.textContent = 'The replay comes down in about ' + h + ' hours.'; }
     if (W.replay) v.innerHTML = '<iframe src="' + encodeURI(W.replay) + '" allow="autoplay; fullscreen" allowfullscreen title="Training replay"></iframe>';
   })();
 </script>

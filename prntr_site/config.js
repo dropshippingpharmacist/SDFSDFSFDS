@@ -33,7 +33,8 @@ window.PRNTR = {
     room: "",                                     // the live link (Zoom / YouTube Live / StreamYard); emailed to registrants
     replay: "",                                   // embed URL of the recording (webinar-replay.html shows it for replayHours)
     vsl: "",                                      // embed URL of the 2-minute welcome video on the confirm page
-    replayHours: 48                               // replay stays up this long
+    encoreHours: 48,                              // the encore replays the training this many hours after the start
+    replayHours: 50                               // replay stays up this long (through the end of the encore)
   },
   showTracker: false                                                    // the public signal track record (index.html#tracker): off (owner 2026-11-19); true shows it again
 };

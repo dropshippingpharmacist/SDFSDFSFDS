@@ -864,6 +864,8 @@ So if you're in that left column from earlier... let's go.
 
 So here's the next step. I'm putting the link in the chat right now. prntru.com/apply.
 
+And if you gave us your number when you signed up, my team is texting you the same link too. Check your phone, it'll be right there.
+
 Step one. Fill out the application. It takes about two minutes. It just asks where you are, what you want, and what you're able to put toward this.
 
 Step two. On the next page, you pick a time for your call.
