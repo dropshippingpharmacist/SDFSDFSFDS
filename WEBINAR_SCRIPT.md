@@ -148,6 +148,10 @@ The only difference is the process.
 
 [Point right.] The operator trades on a plan. Decides everything before the money moves. Knows exactly where they're wrong. Sizes the trade from the stop, not from a feeling. And every single trade goes on the record.
 
+[Point at the bottom.] And here's why this is even possible. Most people in this market trade like retail. They chase whatever's moving, and they all put their stops in the same obvious places. The big players, the market makers, know exactly where those stops are. They trade the other side of them.
+
+My whole system is built to trade like them, not like retail. I wait for the spot where retail gets trapped, and I take the other side. That's why trading can be a business instead of a casino. In a casino, the house has the edge. When you trade like the house, the edge is yours.
+
 Here's the good news. Nobody is born on the right side. Every operator you've ever seen started on the left.
 
 I did.
@@ -704,7 +708,51 @@ That's the complete system. Meme coins teach you to find opportunity. The four n
 
 And I want to be straight with you: leverage is still risky. Price can jump past your stop, and most people who trade with leverage lose money. That's exactly why you earn your way to stage five instead of starting there.
 
-## Slide 28: The daily routine
+## Slide 28: from two Bitcoin shorts.
+
+[Point at the big number first, then the screenshots. Confident, not cocky.]
+
+And I don't just teach this. This is how I trade now.
+
+[Point at the big number.] Two Bitcoin shorts. Sixty-nine thousand on one. Forty thousand on the other. Over a hundred and nine thousand dollars, on two trades.
+
+[Point at the middle screenshot.] This is a screenshot of my open positions. Ethereum, Solana, Bitcoin. All with leverage. All in profit at the time I took this.
+
+[Point at the small cards.] And these are just a few more. Avalanche, Bitcoin, Pengu, Bitcoin again.
+
+Now, here's what I want you to notice. Every one of these had the same four numbers behind it. An entry. A stop. A target. A size. I knew what I could lose on every single one before I clicked buy.
+
+[Pause.]
+
+And I'll be straight with you, like I've been all night. I take losing trades too. These are my results, they're not typical, and most people who trade with leverage lose money. The difference is my losses are small and planned. That's what lets trades like these pay for everything else.
+
+And it's not just me.
+
+## Slide 29: Members using the same numbers, with leverage
+
+[Point at each one as you go. Let the room read them.]
+
+These are members of my community. Same process. Same four numbers.
+
+[Point.] FirstString. Two hundred fifty-two percent on MOVE.
+
+[Point.] Starry. Three seventy-one on FET. And six eighty-three on NEAR.
+
+[Point.] dsrx. A Bitcoin short, plus ninety-two percent.
+
+[Point.] Another member on BOME. Plus eighty-two.
+
+[Point.] And this one. "Forty K in four days."
+
+Now, one honest thing about those percentages. With leverage, the percentage is on the money you put up for that trade, not your whole account. So I don't want anyone thinking they're going to triple their account next week. That's not how this works.
+
+What I want you to see is this: these are regular people. Some of them started at stage one, copying wallets, not knowing anything. They learned the four numbers, they earned their way to stage five, and now they trade like this.
+
+Their results aren't typical, and some members lose money. But this is what it looks like when people stop gambling and start following a process.
+
+[Then move to the routine.]
+
+## Slide 30: The daily routine
 
 So what does an actual day look like? It's simpler than you'd think. Four parts.
 
@@ -720,7 +768,7 @@ And if you think about it, that's the whole pharmacy again. Protocol. Maximum do
 
 It's not exciting. It's not a movie. But it works, and it lets you sleep at night.
 
-## Slide 29: Recap
+## Slide 31: Recap
 
 So let's put it all together. Here's what you learned tonight.
 
@@ -742,7 +790,7 @@ Type "got it" if you're taking at least one thing away tonight.
 
 [Read a few. Genuinely thank them.]
 
-## Slide 30: What happens when people follow the process
+## Slide 32: What happens when people follow the process
 
 But this isn't just about me. Let me show you what happens when other people follow the same process. These are real messages from my community.
 
@@ -762,7 +810,7 @@ But what the winners have in common is this: they stopped gambling and started f
 
 That's what you just learned tonight.
 
-## Slide 31: The messages that keep me doing this
+## Slide 33: The messages that keep me doing this
 
 [Read two or three of these out loud. Let them land.]
 
@@ -780,7 +828,7 @@ And these are the messages that keep me going.
 
 I'm not reading these to impress you. I'm reading them because I want you to know that people just like you, with jobs, with bills, people who've been burned before, have trusted this process. And that trust is something I take very seriously.
 
-## Slide 32: Two ways forward
+## Slide 34: Two ways forward
 
 [Calm. You're offering, not pushing. Lower your energy slightly here.]
 
@@ -798,7 +846,7 @@ If option one is right for you, thank you so much for being here tonight. Stay f
 
 If option two sounds interesting... let me tell you exactly how it works. No pressure. Just so you know what it is.
 
-## Slide 33: I take you through the path, one stage at a time, with your trades in front of me.
+## Slide 35: I take you through the path, one stage at a time, with your trades in front of me.
 
 It's called the PRNTR U Mentorship.
 
@@ -814,7 +862,7 @@ This is a paid program. It's an investment. It isn't for everyone, and honestly,
 
 That's why it starts with a short application and a call. So we can both look at where you are and decide if it's actually a fit, before anybody spends a dollar. There are payment plans, and we go over all of that on the call.
 
-## Slide 34: Inside the mentorship
+## Slide 36: Inside the mentorship
 
 Here's what's inside.
 
@@ -828,7 +876,7 @@ Three. Your plan, written down. Your stage, how many hours you actually have, yo
 
 Four. The private PRNTR U Discord. You're trading alongside other people working the exact same process. So you're not doing this alone at midnight, wondering if you're doing it right.
 
-## Slide 35: Who it’s for, and who it isn’t
+## Slide 37: Who it’s for, and who it isn’t
 
 So let me be really clear about what this is, because you've probably been burned by something that looked similar.
 
@@ -848,7 +896,7 @@ So take a second. Which column are you in?
 
 If you're in the left one... keep listening.
 
-## Slide 36: “I’ve been burned before. Why is this different?”
+## Slide 38: “I’ve been burned before. Why is this different?”
 
 [Slow down. Look at the camera. This is the most honest moment of the whole training.]
 
@@ -876,7 +924,7 @@ Tonight I showed you my losses. I showed you that ninety-five percent of traders
 
 And you don't have to take my word for any of this. The call is where we figure out together if it's actually right for you. If it's not, I'll tell you.
 
-## Slide 37: Three reasons not to wait
+## Slide 39: Three reasons not to wait
 
 [Energy up a little here, but stay calm. You're giving reasons, not pushing.]
 
@@ -894,7 +942,7 @@ And look, no pressure. Applying doesn't commit you to anything. We get on a call
 
 So if you're in that left column from earlier... let's go.
 
-## Slide 38: Apply for a call
+## Slide 40: Apply for a call
 
 [Post the link in the chat now: prntru.com/apply]
 
@@ -914,7 +962,7 @@ prntru.com/apply. It's in the chat.
 
 And while people do that, let's get to your questions.
 
-## Slide 39: Before you ask
+## Slide 41: Before you ask
 
 Two questions I get every single time, so let me answer them before you even ask.
 
@@ -934,9 +982,9 @@ And honestly, the people who spend the least time staring at charts usually do b
 
 [Then go straight to the apply slide.]
 
-## Slide 40: Your questions
+## Slide 42: Your questions
 
-[Answer 5 to 8 questions. Re-post prntru.com/apply in the chat every few minutes.]
+[Answer 5 to 8 questions. Re-post prntru.com/apply in the chat every few minutes. Leave this slide up the whole Q&A: the wall of member wins behind it keeps working while you talk.]
 
 Ready answers for the questions you'll get most. Read them as they come up.
 
@@ -952,6 +1000,10 @@ Ready answers for the questions you'll get most. Read them as they come up.
 "Do you guarantee results?"
 "No. And nobody honest can. What I can give you is a process, and someone checking that you actually follow it."
 
+"What's your win rate?"
+"Honestly? Win rate on its own is the most misleading number in trading. You can win 90% of your trades and still blow your account if one loss wipes out ten wins. What matters is win rate together with how much you make versus how much you risk. I plan my trades around 3 to 1, and at 3 to 1 you break even winning just 1 trade in 4. When I backtested my rules, about half the trades won, and because the winners were bigger than the losers, it came out to about 39 times what I risked per trade. Small, planned losses. Bigger wins. That's the business."
+[Only say a live number if it comes from your own journal. The backtest figures are from a backtest; call them that.]
+
 "I'm a complete beginner. Is that OK?"
 "Yes. Stage one exists for exactly you."
 
@@ -964,6 +1016,6 @@ Thank you. Really. Thank you for spending this hour with me.
 
 If you remember one thing from tonight, remember the four numbers. Entry. Stop. Target. Size. And decide before money moves.
 
-If you want my help, the link is prntru.com/apply. The replay will be in your inbox, but only for 48 hours.
+If you want my help, the link is prntru.com/apply. If you missed any of it, the replay is in your inbox, and I'm playing the whole thing again as an encore in two days, same time.
 
 Have an amazing night. And I'll see some of you on a call.
