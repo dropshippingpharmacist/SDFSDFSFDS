@@ -750,7 +750,51 @@ Their results aren't typical, and some members lose money. But this is what it l
 
 [Then move to the routine.]
 
-## Slide 30: The daily routine
+## Slide 30: The week the Fed shook everyone out
+
+[This is the "this week" moment. Energy up a little: it just happened.]
+
+Let me show you something from this week. Literally this week.
+
+FOMC week. That's when the Federal Reserve announces interest rates. And if you've traded around it, you know: it's one of the most manipulated times in the whole market. Price whips up, whips down, takes out everybody's stops on both sides, and then goes where it was going anyway.
+
+Retail gets chopped to pieces. Exactly what we talked about earlier.
+
+Here's what my system caught.
+
+[Click.] The night before the Fed. An Ethereum long. Entry, stop and target set in advance, a limit order, then wait. It hit the target before the announcement even came out. Plus five point nine R. Almost six times what was risked.
+
+[Click.] The day after. The other side. An Ethereum short. Plus one point five R.
+
+[Click.] And Nasdaq futures, the same day. A short. Ten minutes from entry to target. Plus three point six R.
+
+[Click.] Notice something. Long ETH one day, short ETH the next. I don't have an opinion about where the market "should" go. I have a plan for where retail gets trapped, and I trade that. Both directions.
+
+And every single one had the four numbers written down before the order went in.
+
+These are signals from my system, tracked to their result. It's this week, it's not a promise of next week. But this is what it looks like when you trade like the house instead of the gambler.
+
+## Slide 31: The biggest wins it found
+
+[Point at each chart. Slow down on the first one.]
+
+And here's what the same system found when I replayed it on real price history.
+
+[Point top left.] Bitcoin. A long off the 2-hour chart, back in March. Ten R. Ten times what was risked on one trade.
+
+[Point top right.] Ethereum. A short on the 4-hour. Almost nine R.
+
+[Point bottom left.] Solana. A short. Seven point eight R.
+
+[Point bottom right.] And Ethereum again. Six R.
+
+Now, I want to be completely honest about what you're looking at. These are the biggest wins, not the average. The same replay has plenty of trades that lost one R. That's normal, and that's the whole point of everything tonight.
+
+You lose one, you lose one, you lose one... and then one of these pays for ten of them.
+
+That only works if your losses are small and planned. Which is exactly what the four numbers do.
+
+## Slide 32: The daily routine
 
 So what does an actual day look like? It's simpler than you'd think. Four parts.
 
@@ -766,7 +810,7 @@ And if you think about it, that's the whole pharmacy again. Protocol. Maximum do
 
 It's not exciting. It's not a movie. But it works, and it lets you sleep at night.
 
-## Slide 31: Recap
+## Slide 33: Recap
 
 So let's put it all together. Here's what you learned tonight.
 
@@ -788,7 +832,7 @@ Type "got it" if you're taking at least one thing away tonight.
 
 [Read a few. Genuinely thank them.]
 
-## Slide 32: What happens when people follow the process
+## Slide 34: What happens when people follow the process
 
 But this isn't just about me. Let me show you what happens when other people follow the same process. These are real messages from my community.
 
@@ -808,7 +852,7 @@ But what the winners have in common is this: they stopped gambling and started f
 
 That's what you just learned tonight.
 
-## Slide 33: The messages that keep me doing this
+## Slide 35: The messages that keep me doing this
 
 [Read two or three of these out loud. Let them land.]
 
@@ -826,7 +870,7 @@ And these are the messages that keep me going.
 
 I'm not reading these to impress you. I'm reading them because I want you to know that people just like you, with jobs, with bills, people who've been burned before, have trusted this process. And that trust is something I take very seriously.
 
-## Slide 34: Two ways forward
+## Slide 36: Two ways forward
 
 [Calm. You're offering, not pushing. Lower your energy slightly here.]
 
@@ -844,7 +888,7 @@ If option one is right for you, thank you so much for being here tonight. Stay f
 
 If option two sounds interesting... let me tell you exactly how it works. No pressure. Just so you know what it is.
 
-## Slide 35: I take you through the path, one stage at a time, with your trades in front of me.
+## Slide 37: I take you through the path, one stage at a time, with your trades in front of me.
 
 It's called the PRNTR U Mentorship.
 
@@ -860,7 +904,7 @@ This is a paid program. It's an investment. It isn't for everyone, and honestly,
 
 That's why it starts with a short application and a call. So we can both look at where you are and decide if it's actually a fit, before anybody spends a dollar. There are payment plans, and we go over all of that on the call.
 
-## Slide 36: Inside the mentorship
+## Slide 38: Inside the mentorship
 
 Here's what's inside.
 
@@ -874,7 +918,7 @@ Three. Your plan, written down. Your stage, how many hours you actually have, yo
 
 Four. The private PRNTR U Discord. You're trading alongside other people working the exact same process. So you're not doing this alone at midnight, wondering if you're doing it right.
 
-## Slide 37: Who it’s for, and who it isn’t
+## Slide 39: Who it’s for, and who it isn’t
 
 So let me be really clear about what this is, because you've probably been burned by something that looked similar.
 
@@ -894,7 +938,7 @@ So take a second. Which column are you in?
 
 If you're in the left one... keep listening.
 
-## Slide 38: “I’ve been burned before. Why is this different?”
+## Slide 40: “I’ve been burned before. Why is this different?”
 
 [Slow down. Look at the camera. This is the most honest moment of the whole training.]
 
@@ -922,7 +966,7 @@ Tonight I showed you my losses. I showed you that ninety-five percent of traders
 
 And you don't have to take my word for any of this. The call is where we figure out together if it's actually right for you. If it's not, I'll tell you.
 
-## Slide 39: Three reasons not to wait
+## Slide 41: Three reasons not to wait
 
 [Energy up a little here, but stay calm. You're giving reasons, not pushing.]
 
@@ -940,7 +984,7 @@ And look, no pressure. Applying doesn't commit you to anything. We get on a call
 
 So if you're in that left column from earlier... let's go.
 
-## Slide 40: Apply for a call
+## Slide 42: Apply for a call
 
 [Post the link in the chat now: prntru.com/apply]
 
@@ -960,7 +1004,7 @@ prntru.com/apply. It's in the chat.
 
 And while people do that, let's get to your questions.
 
-## Slide 41: Before you ask
+## Slide 43: Before you ask
 
 Two questions I get every single time, so let me answer them before you even ask.
 
@@ -980,7 +1024,7 @@ And honestly, the people who spend the least time staring at charts usually do b
 
 [Then go straight to the apply slide.]
 
-## Slide 42: Your questions
+## Slide 44: Your questions
 
 [Answer 5 to 8 questions. Re-post prntru.com/apply in the chat every few minutes. Leave this slide up the whole Q&A: the wall of member wins behind it keeps working while you talk.]
 
