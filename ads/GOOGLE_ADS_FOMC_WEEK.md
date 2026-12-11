@@ -6,7 +6,7 @@ There are four ads, and each comes in two sizes. 9:16 runs on YouTube Shorts and
 |---|---|---|
 | A · FOMC week | ~36 s | All three trades (the main ad) |
 | B · NQ | ~20 s | The NQ short, Dec 10 |
-| C · ETH long | ~20 s | The ETH long from the hidden order block, Dec 9 |
+| C · ETH long | ~20 s | The ETH long, Dec 9 |
 | D · ETH short | ~20 s | The ETH short, Dec 10 |
 
 The trades are real and come from the bot's own records:
@@ -14,8 +14,8 @@ The trades are real and come from the bot's own records:
 | Trade | Entry → exit | Times (UTC) | Result |
 |---|---|---|---|
 | NQ short, 1m | 26,932.25 → 26,641.75 | 15:01 → 15:11, Dec 10 | +3.61R |
-| ETH long, 15m (BEST2) | 1,416.42 → 1,504.14 | 04:29 → 14:46, Dec 9 | +5.92R |
-| ETH short, 30m (BEST2) | 1,473.26 → 1,445.68 | 14:04 → 15:07, Dec 10 | +1.53R |
+| ETH long, 15m | 1,416.42 → 1,504.14 | 04:29 → 14:46, Dec 9 | +5.92R |
+| ETH short, 30m | 1,473.26 → 1,445.68 | 14:04 → 15:07, Dec 10 | +1.53R |
 
 **FOMC timing.** The Fed decision was Dec 9 at 2 PM ET. The ETH long hit its target before the announcement, and the ETH short and the NQ trade came the next day. So say **"FOMC week"** or **"the day after FOMC."** Never say "we traded the announcement."
 
@@ -23,55 +23,55 @@ The trades are real and come from the bot's own records:
 
 ## Voiceover scripts
 
-Speak calmly and plainly, like you are teaching. Don't hype. The words are written to pass review, so keep to them.
+Calm, plain, teaching, not hype. No method words: no block, tap, range, window, sweep or structure. Only the market, the direction, and "entry, stop, target planned first". These are the same scripts the app shows under each video.
 
-### A · FOMC week (~36 s)
-
-| Time | On screen | You say |
-|---|---|---|
-| 0:00–0:03 | "FOMC week. Three setups. One plan." | "FOMC week. Three setups, and every one was planned the same way." |
-| 0:03–0:12.5 | NQ replay | "NQ futures. Entry, stop and target written down before the order went in. Ten minutes later, target." |
-| 0:12.5–0:22.5 | ETH long replay | "ETH, the night before the Fed. A hidden order block inside the third tap of the range. Limit order at the block, stop just beyond it." |
-| 0:22.5–0:32 | ETH short replay | "The day after, the other side. Same process: entry, stop, target, then wait." |
-| 0:32–0:36.5 | End card, prntru.com | "I teach this method step by step. Get the free trade plan at prntru.com." |
-
-### B · NQ (~20 s)
+### Ad A · FOMC week (NQ + ETH long + ETH short)
 
 | Time | You say |
 |---|---|
-| 0:00–0:02.5 | "Ten minutes on NQ. Here's what the chart showed." |
-| 0:02.5–0:15.5 | "One-minute chart, the ten AM window. I don't chase. The entry, the stop and the target are set before the order goes in. Price comes to the level, and the plan does the rest." |
-| 0:15.5–0:20 | "Learn to read the range. The free trade plan is at prntru.com." |
+| 0:00 | "FOMC week. Three setups, and every one was planned the same way." |
+| 0:03 | "NQ futures. Entry, stop and target written down before the order went in. Ten minutes later, target." |
+| 0:12.5 | "ETH, the night before the Fed. A limit order planned in advance, the stop set first. Then wait." |
+| 0:22.5 | "The day after, the other side. Same process: entry, stop, target, then wait." |
+| 0:32 | "I teach this step by step. Get the free trade plan at prntru.com." |
 
-### C · ETH long (~20 s)
-
-| Time | You say |
-|---|---|
-| 0:00–0:02.5 | "This is the block that held." |
-| 0:02.5–0:15.5 | "ETH on the fifteen-minute chart. The range has three taps, and inside the third there's a hidden order block. That's where the limit order sits, with the stop just past the block, so if I'm wrong, I'm wrong small." |
-| 0:15.5–0:20 | "I teach how to find these. Get the free trade plan at prntru.com." |
-
-### D · ETH short (~20 s)
+### Ad B · NQ short (Dec 10)
 
 | Time | You say |
 |---|---|
-| 0:00–0:02.5 | "The day after FOMC." |
-| 0:02.5–0:15.5 | "Same plan, the other side. Thirty-minute chart, limit entry, the stop planned first. No guessing, no chasing the candle." |
-| 0:15.5–0:20 | "Learn the method. Free trade plan at prntru.com." |
+| 0:00 | "Ten minutes on NQ." |
+| 0:02.5 | "I don't chase. The entry, the stop and the target are set before the order goes in. Price comes to my level, and the plan does the rest." |
+| 0:15.5 | "Learn to trade with a plan. The free trade plan is at prntru.com." |
+
+### Ad C · ETH long (Dec 9)
+
+| Time | You say |
+|---|---|
+| 0:00 | "The night before the Fed." |
+| 0:02.5 | "ETH long. The limit order was planned in advance, with the stop set first, so if I'm wrong, I'm wrong small. Then I let price come to me." |
+| 0:15.5 | "I teach how to plan trades like this. Get the free trade plan at prntru.com." |
+
+### Ad D · ETH short (Dec 10)
+
+| Time | You say |
+|---|---|
+| 0:00 | "The day after FOMC." |
+| 0:02.5 | "Same plan, the other side. Limit entry, the stop planned first. No guessing, no chasing the candle." |
+| 0:15.5 | "Learn to trade with a plan. Free trade plan at prntru.com." |
 
 ---
 
 ## Ad text (inside the character limits)
 
 **Headlines (30 characters max):**
-- Learn to Read the Range
+- Trade With a Plan
 - Free Trade Plan for Traders
 - Plan Entry, Stop, Target
 - NQ and Crypto Education
 - The PRNTR Trade Plan
 - Stop Chasing Candles
 
-**Long headline (90 max):** "Learn the range method: plan the entry, stop and target before you trade. Free plan."
+**Long headline (90 max):** "Trade with a plan: set the entry, stop and target before you trade. Free trade plan."
 
 **Descriptions (90 max):**
 - "Free trading education: position size, stop placement and three chart examples explained."
