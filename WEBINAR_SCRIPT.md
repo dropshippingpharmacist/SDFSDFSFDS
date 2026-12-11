@@ -462,6 +462,8 @@ Decide before money moves.
 
 [Pause.]
 
+[Point at the bottom of the slide.] A lot of you came in tonight believing crypto is just gambling. Just luck. And honestly, the way most people do it, it is. But here's the truth: it becomes a business the moment you decide before money moves.
+
 Think about how any real business works. Before a business spends money on anything, it decides three things.
 
 What does it cost us if this goes wrong?
@@ -519,6 +521,8 @@ Now here's the mistake I see almost everyone make, and I made it too.
 They try to start at stage five. Day one, they're trading with leverage, watching one-minute charts, trying to be a pro.
 
 That's like walking into a pharmacy on your first day and asking to fill prescriptions before you've passed a single exam. It's not that you're not capable. It's that you skipped the steps that make you capable.
+
+[Point at the bottom of the slide.] So if you've been thinking "I'm too late" or "I'd need to be a pro to even start," here's the truth: there's a stage for exactly where you are right now. You just can't skip to five.
 
 So grab your pen. As I walk through each stage, I want you to write down which one you're actually in right now. Not where you want to be. Where you are.
 
@@ -613,6 +617,8 @@ Before every single trade I take, I write down four numbers. And if I can't fill
 [Click.] Number three. The target. Where I take profit. And here's the rule: the distance to my target has to be bigger than the distance to my stop. If I'm risking one, I want to make at least one and a half. Ideally two or more.
 
 [Click.] Number four. The size. How much I buy. And this is the one almost nobody does right. Size is worked out from the stop. Never from a feeling. This kills habit three. And I'll show you exactly how in just a second.
+
+[Click.] And this kills the biggest belief in trading. Most people think you have to be right most of the time. You don't. If you make three every time you're right and lose one every time you're wrong, you can be wrong more often than you're right and still come out ahead. I'll show you on a real chart in a second.
 
 Write these four words down right now. Entry. Stop. Target. Size.
 
