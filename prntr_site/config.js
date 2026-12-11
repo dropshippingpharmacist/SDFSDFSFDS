@@ -25,6 +25,15 @@ window.PRNTR = {
   // Google Ads (learn.html, the ad landing page): the tag id "AW-..." and the "Lead" conversion label from Google Ads >
   // Goals > Conversions. Empty = no Google tag loads at all.
   googleAds: { id: "", leadLabel: "" },
+  // Free live training funnel: webinar.html -> webinar-bump.html -> webinar-booked.html
+  webinar: {
+    when: "2026-12-17T20:00:00-05:00",           // ISO time with offset; the countdown and date line read this
+    label: "Thursday, December 17 · 8 PM ET",     // shown on the page
+    bumpCheckout: "",                             // Whop checkout link for the $27 Wallet Finder Playbook (empty = button goes to apply)
+    room: "",                                     // the live link (Zoom / YouTube Live / StreamYard); emailed to registrants
+    vsl: "",                                      // embed URL of the 2-minute welcome video on the confirm page
+    replayHours: 48                               // replay stays up this long
+  },
   showTracker: false                                                    // the public signal track record (index.html#tracker): off (owner 2026-11-19); true shows it again
 };
 

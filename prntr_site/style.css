@@ -601,3 +601,8 @@ html.motion .rv.in { opacity: 1; transform: none; }
 .vs-row [role=rowheader] { font-weight: 700; }
 .vs-row .y { color: #fff; }
 .vs-row [role=cell]:not(.y) { color: var(--mute); }
+
+/* numbered point lists (learn, webinar funnel) */
+.points { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: 0.55rem; }
+.points li { display: flex; gap: 0.7rem; align-items: baseline; }
+.points b.n { color: var(--cyan); min-width: 1.4rem; font-variant-numeric: tabular-nums; }

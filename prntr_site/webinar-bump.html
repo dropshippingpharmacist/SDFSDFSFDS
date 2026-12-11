@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Your Seat Is Saved · PRNTR U</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js"></script>
+  <style>
+    .bar{display:flex;align-items:center;gap:.6rem;padding:.7rem 1rem;border-radius:10px;background:rgba(33,146,136,.1);border:1px solid rgba(33,146,136,.3);font-weight:600}
+    .steps{display:flex;gap:.4rem;font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;margin:1rem 0 .25rem}
+    .steps span{flex:1;text-align:center;padding:.35rem;border-radius:6px;background:rgba(42,171,227,.08);opacity:.6}
+    .steps .on{opacity:1;background:rgba(42,171,227,.2);font-weight:700}
+    .price{display:flex;align-items:baseline;gap:.6rem;margin:.5rem 0 1rem}
+    .price b{font-size:2.4rem}
+    .nothanks{display:block;text-align:center;margin-top:1rem;font-size:.85rem;opacity:.6}
+    .inside{display:grid;gap:.6rem}
+  </style>
+</head>
+<body>
+<div class="container">
+  <div class="steps" aria-label="Progress"><span>1 · Register</span><span class="on">2 · One-time offer</span><span>3 · Confirm</span></div>
+  <p class="bar">✓ <span id="hi">Your seat is saved.</span> Don't close this page yet.</p>
+
+  <span class="eyebrow" style="margin-top:1.25rem">ONE-TIME OFFER · ONLY ON THIS PAGE</span>
+  <h1 style="font-size:1.9rem;">Get the Wallet Finder Playbook before the training</h1>
+  <p class="lead">The training shows you the path. The playbook is the step-by-step for stage one: how to find experienced traders' public wallets, judge whether they're worth following, and copy them with your own size and your own exit.</p>
+
+  <section class="box glow">
+    <h2>What's inside</h2>
+    <ul class="points inside">
+      <li><b class="n">1</b><span><b>The wallet search, step by step:</b> the free tools and the exact clicks to find wallets that bought early</span></li>
+      <li><b class="n">2</b><span><b>The scorecard:</b> seven checks that separate a skilled wallet from a lucky one, or from an insider dumping on followers</span></li>
+      <li><b class="n">3</b><span><b>Copy rules:</b> how much to put in, when to take profit and when to cut, so one bad follow never hurts you</span></li>
+      <li><b class="n">4</b><span><b>Red flags:</b> the scams and fake wallets that target new copy traders, and how to spot them in seconds</span></li>
+      <li><b class="n">5</b><span><b>Tracking sheet:</b> the template I use to log every wallet and every copied trade</span></li>
+    </ul>
+    <div class="price"><b>$27</b><span class="mute">one-time · instant access</span></div>
+    <a id="buy" class="btn btn-main" href="apply.html">Yes, add the playbook for $27</a>
+    <p class="small mute">Arrives by email right after checkout, before the live training. Covered by our <a href="terms.html">refund terms</a>.</p>
+    <a id="skip" class="nothanks" href="webinar-booked.html">No thanks, I'll go in without it</a>
+  </section>
+
+  <footer>
+    <p class="small mute">PRNTR U is trading education, not financial advice. Copy trading carries a high risk of loss; past wallet performance does not predict future results. We make no promise of income or results.</p>
+    <p><a href="terms.html">Terms and refunds</a> · <a href="privacy.html">Privacy</a></p>
+  </footer>
+</div>
+<script>
+  (function () {
+    var n = (new URLSearchParams(location.search).get('n') || '').replace(/[<>"&]/g, '').slice(0, 40);
+    if (n) { document.getElementById('hi').textContent = n + ', your seat is saved.'; document.getElementById('skip').href += '?n=' + encodeURIComponent(n); }
+    var W = (window.PRNTR || {}).webinar || {};
+    if (W.bumpCheckout) document.getElementById('buy').href = W.bumpCheckout;
+    else document.getElementById('buy').href = 'webinar-booked.html' + (n ? '?n=' + encodeURIComponent(n) : '');
+  })();
+</script>
+</body>
+</html>
