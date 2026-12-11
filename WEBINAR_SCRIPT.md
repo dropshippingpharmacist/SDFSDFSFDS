@@ -718,7 +718,7 @@ And I don't just teach this. This is how I trade now.
 
 [Point at the middle screenshot.] This is a screenshot of my open positions. Ethereum, Solana, Bitcoin. All with leverage. All in profit at the time I took this.
 
-[Point at the small cards.] And these are just a few more. Avalanche, Bitcoin, Pengu, Bitcoin again.
+[Point at the small cards.] And these are just a few more. Avalanche, plus eighty-eight. A Bitcoin short, plus ninety-two. Pengu, plus seventy-one. BOME, plus eighty-two. If you're in my Discord, you've seen me post these. I'm dsrx in there.
 
 Now, here's what I want you to notice. Every one of these had the same four numbers behind it. An entry. A stop. A target. A size. I knew what I could lose on every single one before I clicked buy.
 
@@ -738,9 +738,7 @@ These are members of my community. Same process. Same four numbers.
 
 [Point.] Starry. Three seventy-one on FET. And six eighty-three on NEAR.
 
-[Point.] dsrx. A Bitcoin short, plus ninety-two percent.
-
-[Point.] Another member on BOME. Plus eighty-two.
+[Point.] FirstString again. JTO, plus a hundred and four percent. Somebody asked him if he was using an auto trader. He said no, this one was just manual. That's the four numbers.
 
 [Point.] And this one. "Forty K in four days."
 
@@ -1001,8 +999,8 @@ Ready answers for the questions you'll get most. Read them as they come up.
 "No. And nobody honest can. What I can give you is a process, and someone checking that you actually follow it."
 
 "What's your win rate?"
-"Honestly? Win rate on its own is the most misleading number in trading. You can win 90% of your trades and still blow your account if one loss wipes out ten wins. What matters is win rate together with how much you make versus how much you risk. I plan my trades around 3 to 1, and at 3 to 1 you break even winning just 1 trade in 4. When I backtested my rules, about half the trades won, and because the winners were bigger than the losers, it came out to about 39 times what I risked per trade. Small, planned losses. Bigger wins. That's the business."
-[Only say a live number if it comes from your own journal. The backtest figures are from a backtest; call them that.]
+"Honestly? Win rate on its own is the most misleading number in trading. You can win 90% of your trades and still blow your account if one loss wipes out ten wins. What matters is win rate together with how much you make versus how much you risk. I plan my trades around 3 to 1, and at 3 to 1 you break even winning just 1 trade in 4. When I backtested my Silver Bullet rules on 70 trades, about half won, and because the winners were bigger than the losers, the total came out to about 39 times the amount I risk on a single trade. That's more than half a trade's risk made back, on average, every time I take one. Small, planned losses. Bigger wins. That's the business."
+[The 50% and +39R are from a backtest of the Silver Bullet rules, not your live account. If your journal or exchange history shows a higher live win rate, use that instead and say where it comes from.]
 
 "I'm a complete beginner. Is that OK?"
 "Yes. Stage one exists for exactly you."
