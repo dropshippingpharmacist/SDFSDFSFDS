@@ -31,6 +31,7 @@ window.PRNTR = {
     label: "Thursday, December 17 · 8 PM ET",     // shown on the page
     bumpCheckout: "",                             // Whop checkout link for the $27 Wallet Finder Playbook (empty = button goes to apply)
     room: "",                                     // the live link (Zoom / YouTube Live / StreamYard); emailed to registrants
+    replay: "",                                   // embed URL of the recording (webinar-replay.html shows it for replayHours)
     vsl: "",                                      // embed URL of the 2-minute welcome video on the confirm page
     replayHours: 48                               // replay stays up this long
   },

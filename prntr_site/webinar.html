@@ -92,10 +92,11 @@ window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(argu
       <div><label for="fname">First name</label><input id="fname" name="name" autocomplete="given-name" maxlength="80" placeholder="Your first name"></div>
       <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" maxlength="254" placeholder="you@email.com" required></div>
       <div><label for="phone">Phone (for a text reminder)</label><input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="20" placeholder="(555) 555-5555"></div>
+      <label class="small" style="display:flex;gap:.5rem;align-items:flex-start;font-weight:400"><input type="checkbox" name="sms_ok" id="smsok" style="width:auto;margin-top:.2rem"><span>Text me reminders about this training at the number above. Msg &amp; data rates may apply. Reply STOP to opt out.</span></label>
       <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
       <p class="err" id="err" role="alert"></p>
       <button type="submit" class="btn btn-main" id="send">Yes, save my seat</button>
-      <p class="small mute center">Free. By adding your phone you agree to receive reminder texts about this training; reply STOP any time. Unsubscribe from email any time.</p>
+      <p class="small mute center">Free. Unsubscribe from email any time. Texts only if you tick the box.</p>
     </form>
   </section>
 
@@ -135,7 +136,9 @@ window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(argu
       var url = PRNTR.leadEndpoint;
       if (!url) { next(name); return; }
       btn.disabled = true; btn.textContent = 'Saving your seat…';
-      var body = new URLSearchParams({ name: name, email: email, phone: phone, source: src, website: f.website.value });
+      var ev = W.when ? Math.floor(Date.parse(W.when) / 1000) : '';
+      var body = new URLSearchParams({ name: name, email: email, phone: phone, sms_ok: (phone && f.sms_ok.checked) ? '1' : '',
+                                       event_at: isNaN(ev) ? '' : String(ev), source: src, website: f.website.value });
       fetch(url, { method: 'POST', body: body })
         .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, st: r.status, j: j }; }); })
         .then(function (res) {

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Training Replay · PRNTR U</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js"></script>
+  <style>.vsl{aspect-ratio:16/9;width:100%;border-radius:12px;background:#020107;display:grid;place-items:center;color:#fff;padding:1rem;margin:1rem 0}.vsl iframe{width:100%;height:100%;border:0;border-radius:12px}</style>
+</head>
+<body>
+<div class="container">
+  <span class="eyebrow">TRAINING REPLAY</span>
+  <h1 style="font-size:1.9rem">How to stop gambling on crypto and start running it like a business</h1>
+  <p class="lead" id="left">The replay is only up for a short time.</p>
+  <div class="vsl" id="vsl"><div>The replay is being uploaded. Check back in a little while.</div></div>
+  <section class="box glow">
+    <h2>Want my help putting it into practice?</h2>
+    <p>If what you saw made sense and you want a plan built around your time and budget, apply for a call. It takes 2 minutes.</p>
+    <a class="btn btn-main" href="apply.html?src=webinar-replay">Apply for a call</a>
+  </section>
+  <footer>
+    <p class="small mute">PRNTR U is trading education, not financial advice. We make no promise of income or results. Trading carries a high risk of loss.</p>
+    <p><a href="terms.html">Terms and refunds</a> · <a href="privacy.html">Privacy</a></p>
+  </footer>
+</div>
+<script>
+  (function () {
+    var W = (window.PRNTR || {}).webinar || {}, t = W.when ? Date.parse(W.when) : NaN;
+    var end = t + (Number(W.replayHours) || 48) * 3600e3, left = document.getElementById('left'), v = document.getElementById('vsl');
+    if (!isNaN(t) && Date.now() > end) {
+      v.innerHTML = '<div>This replay has come down. <a href="webinar.html" style="color:#2AABE3">Register for the next live training</a>.</div>';
+      left.textContent = 'The replay window has closed.'; return;
+    }
+    if (!isNaN(t)) { var h = Math.max(1, Math.round((end - Date.now()) / 3600e3)); left.textContent = 'The replay comes down in about ' + h + ' hours.'; }
+    if (W.replay) v.innerHTML = '<iframe src="' + encodeURI(W.replay) + '" allow="autoplay; fullscreen" allowfullscreen title="Training replay"></iframe>';
+  })();
+</script>
+</body>
+</html>
