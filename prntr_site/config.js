@@ -29,7 +29,7 @@ window.PRNTR = {
   webinar: {
     when: "2026-12-17T20:00:00-05:00",           // ISO time with offset; the countdown and date line read this
     label: "Thursday, December 17 · 8 PM ET",     // shown on the page
-    bumpCheckout: "",                             // Whop checkout link for the $27 Wallet Finder Playbook (empty = button goes to apply)
+    bumpCheckout: "",                             // leave empty: the page uses the $27 plan the bot made in Whop (playbook_27); set a link here only to override
     room: "",                                     // the live link (Zoom / YouTube Live / StreamYard); emailed to registrants
     replay: "",                                   // embed URL of the recording (webinar-replay.html shows it for replayHours)
     vsl: "",                                      // embed URL of the 2-minute welcome video on the confirm page

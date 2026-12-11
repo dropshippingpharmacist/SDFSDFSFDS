@@ -53,8 +53,14 @@
     var n = (new URLSearchParams(location.search).get('n') || '').replace(/[<>"&]/g, '').slice(0, 40);
     if (n) { document.getElementById('hi').textContent = n + ', your seat is saved.'; document.getElementById('skip').href += '?n=' + encodeURIComponent(n); }
     var W = (window.PRNTR || {}).webinar || {};
-    if (W.bumpCheckout) document.getElementById('buy').href = W.bumpCheckout;
-    else document.getElementById('buy').href = 'webinar-booked.html' + (n ? '?n=' + encodeURIComponent(n) : '');
+    var buy = document.getElementById('buy');
+    buy.href = W.bumpCheckout || ('webinar-booked.html' + (n ? '?n=' + encodeURIComponent(n) : ''));
+    if (!W.bumpCheckout && PRNTR.leadEndpoint) {        // the $27 plan the bot made in Whop (/api/public/plans: playbook_27)
+      fetch(PRNTR.leadEndpoint.replace(/\/api\/lead$/, '/api/public/plans'))
+        .then(function (r) { return r.json(); })
+        .then(function (j) { var p = j && j.playbook_27; if (p && /^https:\/\/whop\.com\//.test(p.url)) buy.href = p.url; })
+        .catch(function () {});
+    }
   })();
 </script>
 </body>
