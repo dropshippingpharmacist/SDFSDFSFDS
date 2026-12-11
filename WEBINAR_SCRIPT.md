@@ -430,7 +430,27 @@ Me? I did all three. For a long time.
 
 And here's the good news. All three have the same fix.
 
-## Slide 17: Decide before money moves.
+## Slide 17: It’s not the market. It’s how you treat it.
+
+[Point at the left column, then the right. Keep this one conversational.]
+
+Before I give you the fix, let me put this another way, because a lot of you have tried other things.
+
+[Point top left.] Sports betting. I know some of you bet on games. Here's the thing about it: the house sets the odds. They keep a cut of every single bet. You can pick a side, but you can't choose your risk. Over time, the house wins. That's how it's built.
+
+[Point top right.] Dropshipping. That's actually how I paid for my car. And it taught me something. A real business has costs: ads, product, refunds. But you plan them. You know what a sale is worth before you spend a dollar on ads.
+
+[Point bottom left.] Now here's what most people do with crypto. No exit. Size by feeling. Hope for the best. That's not investing. That's sports betting with a chart.
+
+[Point bottom right.] But crypto with the four numbers I'm going to give you? That's a business. Every loss is a cost you chose before you clicked buy. Just like an ad budget.
+
+[Pause.]
+
+So the problem was never crypto. It's how people treat it. Same mistake, different app.
+
+And the fix is one habit.
+
+## Slide 18: Decide before money moves.
 
 [This is shift one. Say it: “Here’s the first shift.”]
 
@@ -460,7 +480,7 @@ Now. How do you actually do that, step by step?
 
 First, I need to show you where you're starting from. Because where you start changes everything.
 
-## Slide 18: The three villains
+## Slide 19: The three villains
 
 Now, I want to be fair to you. Those casino habits didn't come from nowhere. There are three villains in this space that keep people stuck on the left side, and you've probably met all three.
 
@@ -476,7 +496,7 @@ If you've been burned by any of these three, type the number in the chat. 1, 2 o
 
 Here's what I want you to hear: that wasn't you being stupid. Those things are designed to keep you on the left side. Tonight is about getting you off it.
 
-## Slide 19: Five stages, in order
+## Slide 20: Five stages, in order
 
 [Shift two. Say it: “Shift number two.”]
 
@@ -502,7 +522,7 @@ That's like walking into a pharmacy on your first day and asking to fill prescri
 
 So grab your pen. As I walk through each stage, I want you to write down which one you're actually in right now. Not where you want to be. Where you are.
 
-## Slide 20: Each stage: what you do, and the trap
+## Slide 21: Each stage: what you do, and the trap
 
 [Walk down the table one row at a time. Point at each row. This replaces five separate slides, so keep each row to about thirty seconds.]
 
@@ -522,7 +542,7 @@ So, quick check. Type your stage number in the chat right now. 1, 2, 3, 4 or 5.
 
 And if you're a one, let me show you what stage one looked like for a friend of mine.
 
-## Slide 21: One copy trade. My friend Dr. Ijeoma, @drijeoma_21.
+## Slide 22: One copy trade. My friend Dr. Ijeoma, @drijeoma_21.
 
 [Slow down. This is a story, not a flex.]
 
@@ -546,9 +566,37 @@ And here's the part that matters. We didn't have a plan back then. No fixed size
 
 The path you just saw, and the four numbers I'm about to show you, are the plan. So you don't need luck.
 
-[Then:] Which brings me to shift three.
+[Then:] Now let me show you what the whole path looks like on one coin you've definitely heard of.
 
-## Slide 22: The four numbers I write before every trade
+## Slide 23: PEPE: from a joke meme coin to a real market
+
+[Click once per card. Tell it like a story.]
+
+Let me show you what the path looks like on one coin. You've probably heard of this one. PEPE.
+
+[Click.] April 2023. It launches as a joke. A frog meme on Ethereum. No product. No roadmap. Just attention.
+
+[Click.] About three weeks later, it's worth around one point six billion dollars. Binance lists it. And here's the part nobody posts about: in the days after that listing, it fell more than sixty percent.
+
+So the people who bought the headline, the day it hit the news? They got wrecked. The Hunters who noticed it early, and decided their exit before they bought, were the ones who walked away with something.
+
+[Click.] Then it didn't die. November 2024, Coinbase lists it, after a year and a half of people asking.
+
+[Click.] And by December 2024 it hits a new all-time high, around eleven billion dollars.
+
+At that point it's not a lottery ticket anymore. It's a real market. Real volume, real charts, real levels. The kind of thing an Operator trades with the four numbers, the same way I trade Bitcoin.
+
+[Pause.]
+
+That's the whole path on one coin. Hunters find it early. Operators trade it once it's a real market.
+
+Now, I have to be honest with you. For every PEPE, there are thousands of meme coins that went straight to zero. Nobody can tell you which one is next. And I'm not telling you to buy this one.
+
+What you can learn is how to tell the difference between a meme that's dying and one that's turning into a real market. The holders, the liquidity, the listings. That's something we go deep on inside the mentorship.
+
+But first, you need the plan. Shift three.
+
+## Slide 24: The four numbers I write before every trade
 
 [Shift three, the big one. Say it: “And here’s shift three.”]
 
@@ -570,7 +618,7 @@ Write these four words down right now. Entry. Stop. Target. Size.
 
 If you forget everything else I say tonight, remember these four words. They are the difference between a gambler and an operator.
 
-## Slide 23: One trade, planned before money moves
+## Slide 25: One trade, planned before money moves
 
 [This is the real chart. Click once for each number and point at the line as it appears.]
 
@@ -596,7 +644,7 @@ Because at three to one, you don't need to be right most of the time. You can be
 
 But I still haven't answered the most important question. How much Bitcoin do I actually buy?
 
-## Slide 24: Size comes from the stop, not from a feeling
+## Slide 26: Size comes from the stop, not from a feeling
 
 Here's how size works. Two steps. And honestly, this is the most important math in all of trading.
 
@@ -620,7 +668,7 @@ Type "size" in the chat if that just clicked for you.
 
 I love that. That right there is the moment most people never get to.
 
-## Slide 25: The daily routine
+## Slide 27: The daily routine
 
 So what does an actual day look like? It's simpler than you'd think. Four parts.
 
@@ -636,7 +684,7 @@ And if you think about it, that's the whole pharmacy again. Protocol. Maximum do
 
 It's not exciting. It's not a movie. But it works, and it lets you sleep at night.
 
-## Slide 26: Recap
+## Slide 28: Recap
 
 So let's put it all together. Here's what you learned tonight.
 
@@ -658,7 +706,7 @@ Type "got it" if you're taking at least one thing away tonight.
 
 [Read a few. Genuinely thank them.]
 
-## Slide 27: What happens when people follow the process
+## Slide 29: What happens when people follow the process
 
 But this isn't just about me. Let me show you what happens when other people follow the same process. These are real messages from my community.
 
@@ -678,7 +726,7 @@ But what the winners have in common is this: they stopped gambling and started f
 
 That's what you just learned tonight.
 
-## Slide 28: The messages that keep me doing this
+## Slide 30: The messages that keep me doing this
 
 [Read two or three of these out loud. Let them land.]
 
@@ -696,7 +744,7 @@ And these are the messages that keep me going.
 
 I'm not reading these to impress you. I'm reading them because I want you to know that people just like you, with jobs, with bills, people who've been burned before, have trusted this process. And that trust is something I take very seriously.
 
-## Slide 29: Two ways forward
+## Slide 31: Two ways forward
 
 [Calm. You're offering, not pushing. Lower your energy slightly here.]
 
@@ -714,7 +762,7 @@ If option one is right for you, thank you so much for being here tonight. Stay f
 
 If option two sounds interesting... let me tell you exactly how it works. No pressure. Just so you know what it is.
 
-## Slide 30: I take you through the path, one stage at a time, with your trades in front of me.
+## Slide 32: I take you through the path, one stage at a time, with your trades in front of me.
 
 It's called the PRNTR U Mentorship.
 
@@ -730,7 +778,7 @@ This is a paid program. It's an investment. It isn't for everyone, and honestly,
 
 That's why it starts with a short application and a call. So we can both look at where you are and decide if it's actually a fit, before anybody spends a dollar. There are payment plans, and we go over all of that on the call.
 
-## Slide 31: Inside the mentorship
+## Slide 33: Inside the mentorship
 
 Here's what's inside.
 
@@ -744,7 +792,7 @@ Three. Your plan, written down. Your stage, how many hours you actually have, yo
 
 Four. The private PRNTR U Discord. You're trading alongside other people working the exact same process. So you're not doing this alone at midnight, wondering if you're doing it right.
 
-## Slide 32: Who it’s for, and who it isn’t
+## Slide 34: Who it’s for, and who it isn’t
 
 So let me be really clear about what this is, because you've probably been burned by something that looked similar.
 
@@ -764,7 +812,7 @@ So take a second. Which column are you in?
 
 If you're in the left one... keep listening.
 
-## Slide 33: Apply for a call
+## Slide 35: Apply for a call
 
 [Post the link in the chat now: prntru.com/apply]
 
@@ -782,7 +830,7 @@ prntru.com/apply. It's in the chat.
 
 And while people do that, let's get to your questions.
 
-## Slide 34: Before you ask
+## Slide 36: Before you ask
 
 Two questions I get every single time, so let me answer them before you even ask.
 
@@ -802,7 +850,7 @@ And honestly, the people who spend the least time staring at charts usually do b
 
 [Then go straight to the apply slide.]
 
-## Slide 35: Your questions
+## Slide 37: Your questions
 
 [Answer 5 to 8 questions. Re-post prntru.com/apply in the chat every few minutes.]
 
