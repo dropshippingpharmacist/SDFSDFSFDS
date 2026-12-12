@@ -56,6 +56,15 @@ Editing rules:
 - Brand language: PRNTR names only (the Box, ceiling, floor, middle, Fake-Out, the Return, the Turn, the trip across). Never use any other trading system's terms in captions or on-screen text; if the speaker says one, cut it or replace the caption word.
 - Honesty: never add on-screen claims the speaker didn't make (no invented profits, no "I traded this" on a chart study). Allegations about real people stay "reported".
 
+## 3b. The "cream card" style (owner 2026-12-12, the Lafs look)
+
+Use it when the owner asks for "her style" / "like the Lafs video", or for story and business videos:
+- **Talking head stays clean:** no captions, no zoom punch-ins, no stickers, no music under the voice. Set `captions.on` false, keep `zooms` empty, `sfx` off.
+- **Every 20–40 s, a full-screen card** whenever a number, a before/after, a list or a key idea comes up, 3–6 s each. Make them with `python3 -m editor cards SPEC.json --out W/cards` (types: stat, compare, ladder, title, list, shot, before_after; see `editor/cards.py`). Put each in `inserts` with `"kenburns": false`.
+- **Screenshot moments:** a `shot` card with red `circles` on the detail; `"pip": true` keeps the speaker small in the corner. A blurred `shot` with tag "Later in this video" works as a teaser in the first 30 s.
+- **Card copy:** labels are 2–4 words; the big text is one idea. A red tag names the moment ("2022", "WHAT CHANGED"). A white pill adds the honest footnote ("My result, not typical").
+- Ready-made specs for the scripts: `prntru/growth/youtube/*.json`; the scripts are `prntru/growth/YOUTUBE_SCRIPTS.md`.
+
 ## 4. Preview, check, fix, render
 
 ```bash

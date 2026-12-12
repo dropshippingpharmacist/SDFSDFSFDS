@@ -24,6 +24,7 @@ def main(argv=None):
     a = sub.add_parser("faces"); a.add_argument("video"); a.add_argument("--work", required=True)
     a = sub.add_parser("thumb"); a.add_argument("--out", required=True); a.add_argument("--line1", default=""); a.add_argument("--line2", default="")
     a.add_argument("--big", default=""); a.add_argument("--face"); a.add_argument("--bg"); a.add_argument("--work")
+    a = sub.add_parser("cards"); a.add_argument("spec"); a.add_argument("--out", required=True)
     a = sub.add_parser("all"); a.add_argument("video"); a.add_argument("--work", required=True); a.add_argument("--title")
     a.add_argument("--zoom", default="auto"); a.add_argument("--model", default="small.en")
     ns = ap.parse_args(argv)
@@ -40,6 +41,9 @@ def main(argv=None):
                      **({"max_pause": ns.max_pause} if hasattr(ns, "max_pause") else {}))
         save(os.path.join(ns.work, "plan.json"), p)
         print("plan:", json.dumps(p["stats"]))
+    if ns.cmd == "cards":
+        from .cards import render as render_cards
+        print(*render_cards(ns.spec, ns.out), sep="\n")
     if ns.cmd == "frames":
         from .frames import sheet
         print(sheet(ns.video, [float(t) for t in ns.times.split(",")], ns.out, grid=not ns.no_grid))
