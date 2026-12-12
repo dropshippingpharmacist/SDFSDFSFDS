@@ -38,8 +38,10 @@
       }
       if (!W.room) { h.textContent = 'The doors open soon'; p.textContent = 'Refresh this page in a minute.'; return; }
       h.textContent = 'We\'re live'; p.textContent = 'Taking you in now…';
-      document.getElementById('link').href = W.room; document.getElementById('go').style.display = '';
-      if (/^https:\/\//.test(W.room)) setTimeout(function () { location.href = W.room; }, 1200);
+      var room = W.room, nm = new URLSearchParams(location.search).get('n');
+      if (nm && /zoom\.us\//.test(room)) room += (room.indexOf('?') < 0 ? '?' : '&') + 'uname=' + encodeURIComponent(nm);
+      document.getElementById('link').href = room; document.getElementById('go').style.display = '';
+      if (/^https:\/\//.test(room)) setTimeout(function () { location.href = room; }, 1200);
     }
     var u = new URLSearchParams(location.search).get('u'), sent = false;
     function seen() {                         // tell the team you made it, so the AI assistant doesn't call you

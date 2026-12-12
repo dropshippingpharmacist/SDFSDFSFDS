@@ -9,7 +9,7 @@ Built 2026-12-11. It does the same job as Eclipse (tryeclipse.com), the AI sette
 | They register | Calls and texts within seconds | Text with their own join link right away (nurture w1). AI call within 15 minutes if they ticked the box |
 | Before the training | Reminders, answers questions | Timed reminder texts and emails. Any reply gets an AI answer |
 | Doors open, they're missing | Calls or texts within seconds | AI call 7–25 minutes after the start, only to people who haven't opened their join link |
-| They drop off mid-training | Calls them back in | Not possible yet: our live room (Zoom/YouTube) doesn't tell us who left. The pitch text at minute 75 and the encore cover it |
+| They drop off mid-training | Calls them back in | With Zoom Webinars: anyone who leaves and isn't back within 2 minutes gets an AI call (up to 95 minutes in), then a text with their link |
 | After the training | Follows up until the call is booked | AI call the next day to anyone who watched but didn't apply. Every reply gets an AI answer. Replay and encore texts |
 | Booked call, not confirmed | Reminder an hour before | AI call 1.5–2 hours before if they haven't replied YES |
 | No-show on the sales call | Follow-up | AI call 10 minutes to 2 hours after the closer marks the no-show, to rebook |
@@ -31,17 +31,18 @@ Built 2026-12-11. It does the same job as Eclipse (tryeclipse.com), the AI sette
 
 ## To turn it on (owner)
 
-Add these four keys on the **excellentnqtct-va** Render service:
+Add these keys on the **excellentnqtct-va** Render service:
 
 1. `TWILIO_ACCOUNT_SID`, `TWILIO_AUTH_TOKEN`, `TWILIO_FROM`. You need these for the reminder texts anyway. `TWILIO_FROM` must be a number that can make **voice** calls.
 2. `ANTHROPIC_API_KEY`, a key from console.anthropic.com. It runs the AI. A text reply costs well under a cent.
+3. `ZOOM_WEBHOOK_SECRET`, for drop-off calls. In the Zoom App Marketplace, choose Develop, then Build App, then Webhook only. Add the events "Webinar participant joined" and "Webinar participant left", set the endpoint to `https://excellentnqtct-va.onrender.com/api/zoom`, and copy its Secret Token into this key. Put your Zoom webinar link in `room` in config.js. Attendees are matched by email or by the name we pass into Zoom from their join link.
 
 Then set up the number in Twilio:
 
-3. **Messaging webhook**: `https://excellentnqtct-va.onrender.com/api/sms` (POST).
-4. **Voice webhook** ("A call comes in"): `https://excellentnqtct-va.onrender.com/api/voice/in` (POST).
-5. Register the number for A2P 10DLC. Use the webinar.html consent text as your opt-in proof: it names calls, texts and AI.
-6. Open `/setter` on the bot. It lists anything still missing. Text the number yourself and watch the reply come in.
+4. **Messaging webhook**: `https://excellentnqtct-va.onrender.com/api/sms` (POST).
+5. **Voice webhook** ("A call comes in"): `https://excellentnqtct-va.onrender.com/api/voice/in` (POST).
+6. Register the number for A2P 10DLC. Use the webinar.html consent text as your opt-in proof: it names calls, texts and AI.
+7. Open `/setter` on the bot. It lists anything still missing. Text the number yourself and watch the reply come in.
 
 You can pause AI texts or AI calls on `/setter` at any time. To switch the whole setter off, set `SETTER=0`.
 
@@ -57,6 +58,5 @@ Eclipse's lowest plan is $997 a month before usage.
 
 ## Not built yet (next)
 
-- **Mid-training drop-off calls.** These need a webinar platform that reports who left (WebinarJam, AEvent or Zoom webinar API). Zoom Webinars is the easy upgrade.
 - **Booking inside the call.** Today the AI texts the booking link. Booking a time directly needs the closer calendar's API (Calendly's scheduling API or iClosed).
 - **A choice of voice.** The voice is `Polly.Joanna-Neural`. Change `VOICE` in setter.py for another one.
